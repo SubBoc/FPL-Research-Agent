@@ -1,5 +1,7 @@
 # Standing instructions
 
+Handoff/milestones: `notes/historical_prototype_handoff.md` (project state, evidence, next actions).
+
 ## Data
 - Never modify anything in `data/raw/`.
 - After every filter, merge or drop, print the number of rows and the reason.
