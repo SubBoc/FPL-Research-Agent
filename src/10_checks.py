@@ -269,6 +269,190 @@ def main() -> None:
     check("C14", "historical prices: no feature uses a value row from GW > d-1 (any decision date)",
           "0 violations each date", c14, lambda o: o[1])
 
+    # ---- Taxonomy-derived checks (fpl_data_taxonomy.json v1.0; wired 2026-11-12 repair stage).
+    # Rule-by-rule statuses: notes/taxonomy_rule_status.md. Enforcing these checks does not
+    # modify data values, scoring, eligibility or missing-value treatment (authorized boundary).
+
+    TAXONOMY_COLS = [
+        "name", "position", "team", "xP", "assists", "bonus", "bps", "clean_sheets",
+        "creativity", "element", "expected_assists", "expected_goal_involvements",
+        "expected_goals", "expected_goals_conceded", "fixture", "goals_conceded",
+        "goals_scored", "ict_index", "influence", "kickoff_time", "minutes", "modified",
+        "opponent_team", "own_goals", "penalties_missed", "penalties_saved", "red_cards",
+        "round", "saves", "selected", "starts", "team_a_score", "team_h_score", "threat",
+        "total_points", "transfers_balance", "transfers_in", "transfers_out", "value",
+        "was_home", "yellow_cards", "clearances_blocks_interceptions",
+        "defensive_contribution", "recoveries", "tackles", "GW",
+    ]
+
+    # V-001: exact column coverage.
+    def v001():
+        obs = []
+        ok = True
+        for season, path in F.SEASON_FILES.items():
+            cols = list(pd.read_csv(path, nrows=0).columns)
+            missing = [c for c in TAXONOMY_COLS if c not in cols]
+            extra = [c for c in cols if c not in TAXONOMY_COLS]
+            obs.append(f"{season}: {len(cols)} cols; missing {missing or 'none'}; extra {extra or 'none'}")
+            ok = ok and len(cols) == 46 and not missing and not extra
+        return ("; ".join(obs), ok)
+    check("V-001", "taxonomy V-001: exact 46-column coverage, both files",
+          "46 labels once each, none missing or extra", v001, lambda o: o[1])
+
+    # V-004: round == GW on every row.
+    def v004():
+        a = int((df26["round"] != df26["GW"]).sum())
+        b = int((df27["round"] != df27["GW"]).sum())
+        return f"25/26 violations {a}; 26/27 violations {b}", a == 0 and b == 0
+    check("V-004", "taxonomy V-004: round == GW on every row, both files",
+          "0 violations in each file", v004, lambda o: o[1])
+
+    # V-005: transfers_balance == transfers_in - transfers_out.
+    def v005():
+        a = int((df26["transfers_balance"] != df26["transfers_in"] - df26["transfers_out"]).sum())
+        bad27 = df27.loc[df27["transfers_balance"] != df27["transfers_in"] - df27["transfers_out"],
+                         ["element", "GW", "fixture", "transfers_balance",
+                          "transfers_in", "transfers_out"]]
+        obs = (f"25/26 mismatches {a} of {len(df26)}; 26/27 mismatches {len(bad27)} of {len(df27)} "
+               f"at {bad27[['element', 'GW']].to_dict('records')}")
+        return obs, a == 0 and len(bad27) == 0
+    check("V-005", "taxonomy V-005: transfers_balance == transfers_in - transfers_out, both files",
+          "0 mismatches in each file", v005, lambda o: o[1],
+          blocked="26/27 transfers_* columns are UNUSED in v1 scoring/evaluation; no saved "
+                  "historical result is affected. Evidence: results/11_taxonomy_v005_evidence.md. "
+                  "Resolution (supplier reporting-window semantics) deferred to the live stage; "
+                  "no data values were changed to make the check pass.")
+
+    # V-006: |xGI - xG - xA| <= 0.02 (independently rounded components).
+    def v006():
+        out = []
+        ok = True
+        for season, df in (("25/26", df26), ("26/27", df27)):
+            dev = (df["expected_goal_involvements"] - df["expected_goals"]
+                   - df["expected_assists"]).abs()
+            n = int((dev > 0.02).sum())
+            out.append(f"{season}: {n} violations, max dev {dev.max():.4f}")
+            ok = ok and n == 0
+        return "; ".join(out), ok
+    check("V-006", "taxonomy V-006: |expected_goal_involvements - xG - xA| <= 0.02, both files",
+          "0 violations in each file", v006, lambda o: o[1])
+
+    # V-007: candidate key season+element+fixture unique after identical-only dedup; every
+    # duplicate group fully identical (Mistake-1 rule: investigate duplicates before dropping).
+    def v007():
+        out = []
+        ok = True
+        for season, path in F.SEASON_FILES.items():
+            raw = pd.read_csv(path)
+            n_dup_rows = int(raw.duplicated(keep=False).sum())
+            n_identical_extra = int(raw.duplicated().sum())
+            deduped = raw.drop_duplicates(keep="first")
+            key_dups = int(deduped.duplicated(subset=["element", "fixture"]).sum())
+            out.append(f"{season}: dup rows {n_dup_rows} (all fully identical: "
+                       f"{n_dup_rows == n_identical_extra}); key collisions after dedup {key_dups}")
+            ok = ok and n_dup_rows == n_identical_extra and key_dups == 0
+        return "; ".join(out), ok
+    check("V-007", "taxonomy V-007: season+element+fixture unique after identical-only dedup; "
+          "every duplicate group fully identical (reconciles the candidate key with the rescrapes)",
+          "all duplicate rows fully identical; 0 key collisions after dedup, both files",
+          v007, lambda o: o[1])
+
+    # V-008: field types and documented limits.
+    def v008():
+        out = []
+        ok = True
+        for season, df in (("25/26", df26), ("26/27", df27)):
+            bad = {
+                "minutes>90": int((df["minutes"] > 90).sum()),
+                "starts not in {0,1}": int((~df["starts"].isin([0, 1])).sum()),
+                "value<1": int((df["value"] < 1).sum()),
+                "selected<0": int((df["selected"] < 0).sum()),
+                "bonus>3": int((df["bonus"] > 3).sum()),
+                "position outside GK/DEF/MID/FWD":
+                    int((~df["position"].isin(["GK", "DEF", "MID", "FWD"])).sum()),
+                "transfers_in<0": int((df["transfers_in"] < 0).sum()),
+                "transfers_out<0": int((df["transfers_out"] < 0).sum()),
+                "element<1": int((df["element"] < 1).sum()),
+                "round<1": int((df["round"] < 1).sum()),
+                "total_points not integer-valued": int((df["total_points"] % 1 != 0).sum()),
+                "red_cards<0": int((df["red_cards"] < 0).sum()),
+            }
+            out.append(f"{season}: {bad}")
+            ok = ok and all(v == 0 for v in bad.values())
+        return " | ".join(out), ok
+    check("V-008", "taxonomy V-008: documented types and limits (minutes, starts, value, "
+          "selected, bonus, position, transfers, ids, total_points integrality)",
+          "0 violations per rule in each file", v008, lambda o: o[1])
+
+    # V-009: within a fixture, kickoff_time and recorded scores agree.
+    def v009():
+        out = []
+        ok = True
+        for season, df in (("25/26", df26), ("26/27", df27)):
+            g = df.groupby("fixture")
+            k = int((g["kickoff_time"].nunique() > 1).sum())
+            h = int((g["team_h_score"].nunique() > 1).sum())
+            a = int((g["team_a_score"].nunique() > 1).sum())
+            out.append(f"{season}: fixtures with >1 kickoff {k}, >1 home score {h}, "
+                       f">1 away score {a}")
+            ok = ok and k == 0 and h == 0 and a == 0
+        return "; ".join(out), ok
+    check("V-009", "taxonomy V-009: shared fixture consistency (kickoff_time, recorded scores)",
+          "0 inconsistent fixtures in each file", v009, lambda o: o[1])
+
+    # V-010: participation interpretation (sub-appearance rows preserved, never removed).
+    def v010():
+        out = []
+        ok = True
+        for season, df, want in (("25/26", df26, 3136), ("26/27", df27, 533)):
+            n_sub = int(((df["minutes"] > 0) & (df["starts"] == 0)).sum())
+            bad = int(((df["starts"] == 1) & (df["minutes"] == 0)).sum())
+            out.append(f"{season}: sub-appearances {n_sub} (expected {want}); "
+                       f"starts=1&minutes=0 rows {bad}")
+            ok = ok and n_sub == want and bad == 0
+        return "; ".join(out), ok
+    check("V-010", "taxonomy V-010: starts=0 with minutes>0 allowed and preserved; no "
+          "starts=1 with minutes=0 (counts per data/README.md audit)",
+          "3,136 (25/26) and 533 (26/27) sub-appearance rows kept; 0 contradictions",
+          v010, lambda o: o[1])
+
+    # V-011: market/xP snapshots repeat or change across same-player same-GW rows (checked
+    # BEFORE aggregation; build_features takes the last row, which is safe only if they agree).
+    def v011():
+        out = []
+        ok = True
+        for season, df in (("25/26", df26), ("26/27", df27)):
+            sizes = df.groupby(["element", "GW"]).size()
+            keys = sizes[sizes > 1].index
+            sub = df.set_index(["element", "GW"]).loc[keys]
+            ndiff = {c: int((sub.groupby(level=[0, 1])[c].nunique() > 1).sum())
+                     for c in ("value", "selected", "xP")}
+            out.append(f"{season}: multi-row player-GWs {len(keys)}, value/selected/xP differing {ndiff}")
+            ok = ok and all(v == 0 for v in ndiff.values())
+        return "; ".join(out), ok
+    check("V-011", "taxonomy V-011: value/selected/xP snapshots compared across same-player "
+          "same-GW fixture rows before aggregation",
+          "0 differing snapshots (then the last-row price choice is immaterial)", v011, lambda o: o[1])
+
+    # T-001: decision-time cutoff internal consistency (25/26 file only; the 26/27 file stops at
+    # GW6 and has no GW d rows for the decision dates). INTERNAL consistency of recorded kickoff
+    # timestamps only — it does NOT prove the export existed before a historical deadline (export
+    # provenance is unverified; see notes/taxonomy_rule_status.md).
+    def t001():
+        obs = []
+        ok = True
+        for d in (7, 13, 19, 25, 31):
+            used = df26.loc[df26["GW"] < d, "kickoff_time"].max()
+            at_d = df26.loc[df26["GW"] == d, "kickoff_time"].min()
+            good = used < at_d
+            obs.append(f"d={d}: latest used {used} < first at GW{d} {at_d}: {good}")
+            ok = ok and good
+        return "; ".join(obs), ok
+    check("T-001", "timing: every row used at decision d (GW <= d-1) kicked off before the first "
+          "GW d kickoff; decision dates 7/13/19/25/31 (25/26 file)",
+          "no violation at any decision date", t001, lambda o: o[1])
+
+
     # Deferred by approved scope: live API behaviour, snapshots and staleness marked UNVERIFIED.
     for cid, name, expected in [
         ("D1", "FPL API endpoints reachable; schema validated", "deferred to live stage"),
