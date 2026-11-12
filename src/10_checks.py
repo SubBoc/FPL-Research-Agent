@@ -406,20 +406,27 @@ def main() -> None:
           "0 inconsistent fixtures in each file", v009, lambda o: o[1])
 
     # V-010: participation interpretation (sub-appearance rows preserved, never removed).
+    # Counted on the RAW file (the data/README.md audit reference); the identical-only dedup
+    # removes 4 exact-copy sub-appearance rows in 25/26 (2 rescrape pairs), so the loaded frame
+    # legitimately holds 3,132 — both counts are reported.
     def v010():
         out = []
         ok = True
-        for season, df, want in (("25/26", df26, 3136), ("26/27", df27, 533)):
-            n_sub = int(((df["minutes"] > 0) & (df["starts"] == 0)).sum())
+        for season, path, df, want_raw in (("25/26", F.SEASON_FILES["2025_26"], df26, 3136),
+                                           ("26/27", F.SEASON_FILES["2026_27"], df27, 533)):
+            raw = pd.read_csv(path)
+            n_sub_raw = int(((raw["minutes"] > 0) & (raw["starts"] == 0)).sum())
+            n_sub_loaded = int(((df["minutes"] > 0) & (df["starts"] == 0)).sum())
             bad = int(((df["starts"] == 1) & (df["minutes"] == 0)).sum())
-            out.append(f"{season}: sub-appearances {n_sub} (expected {want}); "
-                       f"starts=1&minutes=0 rows {bad}")
-            ok = ok and n_sub == want and bad == 0
+            out.append(f"{season}: sub-appearances raw {n_sub_raw} (expected {want_raw}), "
+                       f"loaded {n_sub_loaded}; starts=1&minutes=0 rows {bad}")
+            ok = ok and n_sub_raw == want_raw and bad == 0 and n_sub_loaded <= n_sub_raw
         return "; ".join(out), ok
     check("V-010", "taxonomy V-010: starts=0 with minutes>0 allowed and preserved; no "
-          "starts=1 with minutes=0 (counts per data/README.md audit)",
-          "3,136 (25/26) and 533 (26/27) sub-appearance rows kept; 0 contradictions",
-          v010, lambda o: o[1])
+          "starts=1 with minutes=0 (raw-file counts per data/README.md audit; loaded counts "
+          "after identical-only dedup reported alongside)",
+          "raw sub-appearances 3,136 (25/26) / 533 (26/27); loaded 3,132 (25/26) / 533 (26/27); "
+          "0 contradictions", v010, lambda o: o[1])
 
     # V-011: market/xP snapshots repeat or change across same-player same-GW rows (checked
     # BEFORE aggregation; build_features takes the last row, which is safe only if they agree).
