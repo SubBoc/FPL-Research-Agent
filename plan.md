@@ -49,9 +49,17 @@ Manual claims for the user, each with exact source columns, status UNVERIFIED un
 2. `=SUMIF(A:A,"Erling Haaland",Q:Q)` → expect 27 (season goals).
 3. `=COUNTIF(A:A,"Erling Haaland")` → expect 38 rows (36 gameweeks played + GW33 and GW36 double gameweeks).
 
+Status update (2026-11-12): the owner manually checked the 2025/26 top-ten-xG output
+(`results/01_top10_xg_25_26.csv`) and found it correct — recorded as M2 (VERIFIED) in the suite,
+scope in `notes/human_checks.md`. The three formula checks above (M1) remain UNVERIFIED — the
+owner has not confirmed performing them. The owner has NOT recomputed the evaluation headline
+(method 13.60 vs baseline 12.90), which therefore also remains UNVERIFIED. A locale-safe Excel
+import procedure is in `notes/human_checks.md`.
+
 ## Model calls
 
 - Analysis agent: OpenCode, GLM-5.3 Flash Free (opencode provider, free tier; exact model version metadata unavailable) — sessions on 5 and 6 Nov 2026. No model calls are required inside the numerical pipeline; scoring and evaluation are pure pandas.
+- 2026-11-12: model-call logging has begun (`notes/model_call_log.md`); the harness registry confirms the id `opencode/glm-5.3-flash-free`. Disclosed gap: the 5–6 Nov sessions have no saved prompts/outputs/logs; knowledge of them is limited to what plan.md, data/README.md and the handoff record.
 
 ## Approved changes log
 
