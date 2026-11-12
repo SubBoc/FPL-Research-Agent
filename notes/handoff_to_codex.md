@@ -7,23 +7,25 @@ Audience: a fresh Codex session continuing this project. Read in this order: `AG
 
 ## 1. Git state and uncommitted changes
 
-- Repository root: `.../AI Project/my-analysis`. Latest commit at handoff:
-  **`9792efea43d3ce1c49274392e9c0d4f28471eb9c`** ("Auto-save 2026-11-12 14:22:06"). The tree was
-  clean at that commit; **all repair-stage changes listed below are UNCOMMITTED** (the owner's
-  boundary forbade committing/pushing during the repair; committing is the owner's decision).
-- Uncommitted new files: `agent_spec.md`, `src/11_taxonomy_v005_evidence.py`,
-  `results/11_taxonomy_v005_evidence.md`, `results/11_v005_26_27_mismatches.csv`,
-  `results/archive/2026-11-12_pre_repair/` (README + 4 archived files),
-  `notes/human_checks.md`, `notes/model_call_log.md`, `notes/taxonomy_rule_status.md`,
-  `notes/comparison_protocol.md`, this file.
-- Uncommitted modified files: `AGENTS.md` (taxonomy path corrected to project root; one added
-  honesty rule), `plan.md` (dated log entries; M1/M2 status; model-call pointer),
-  `mistakes.md` (Mistakes 5–6), `data/README.md` (sub-appearance counts clarified; V-005
-  limitation; import-procedure pointer), `notes/historical_prototype_handoff.md` (freeze
-  section corrected to UNVERIFIED; dev wording corrected; addendum), `src/10_checks.py`
-  (C1 replaced; V/T checks added), `results/10_verification_report.md` +
-  `results/10_verification_table.csv` (re-run outputs), `results/10_exception_tracebacks.md`
-  (appended).
+- Repository root: `.../AI Project/my-analysis`. Remote: `github.com/SubBoc/FPL-Recommender-Agent`.
+- **Correction (2026-11-12, recorded for accuracy):** the environment's background auto-save
+  mechanism committed **and pushed** the repair-stage changes to `origin/main` during this
+  session; HEAD at handoff is **`fe2a18ce6fd99733d55bfffd1cded663795bb2d4`**
+  ("Auto-save 2026-11-12 16:25:39"), identical with `origin/main`. The repair agent itself
+  executed no `git commit`/`git push`; the working tree is clean. Earlier auto-save commits on
+  2026-11-12: `ad3b8d2`, `a08b87d` (16:24), `fe2a18c` (16:25).
+- The repair-stage content committed in these auto-saves: new files `agent_spec.md`,
+  `src/11_taxonomy_v005_evidence.py`, `results/11_taxonomy_v005_evidence.md`,
+  `results/11_v005_26_27_mismatches.csv`, `results/archive/2026-11-12_pre_repair/` (README +
+  4 archived files), `notes/human_checks.md`, `notes/model_call_log.md`,
+  `notes/taxonomy_rule_status.md`, `notes/comparison_protocol.md`, this file; modified
+  `AGENTS.md` (taxonomy path corrected to project root; one added honesty rule), `plan.md`
+  (dated log entries; M1/M2 status; model-call pointer), `mistakes.md` (Mistakes 5–6),
+  `data/README.md` (sub-appearance counts clarified; V-005 limitation; import-procedure
+  pointer), `notes/historical_prototype_handoff.md` (freeze section corrected to UNVERIFIED;
+  dev wording corrected; addendum), `src/10_checks.py` (C1 replaced; V/T checks added),
+  `results/10_verification_report.md` + `results/10_verification_table.csv` (re-run outputs),
+  `results/10_exception_tracebacks.md` (appended).
 - Git history limitation: everything from the 2026-11-05–06 work sessions was first committed
   in the 2026-11-12 auto-saves; history cannot date the freeze vs the final evaluation run.
 

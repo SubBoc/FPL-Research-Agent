@@ -104,5 +104,6 @@ that; original outputs are preserved.
   `notes/comparison_protocol.md` (guided-vs-autonomous draft, not executed);
   `notes/handoff_to_codex.md` (Codex handover).
 - **Taxonomy path:** AGENTS.md now points to `fpl_data_taxonomy.json` at the project root.
-- **Uncommitted changes:** all repair-stage edits above are working-tree changes (nothing
-  committed or pushed, per the owner's boundary).
+- **Git note (corrected 2026-11-12):** the repair agent executed no git commands, but the
+  environment's auto-save mechanism committed and pushed these changes to `origin/main`
+  (HEAD `fe2a18c`) during the session — see `notes/handoff_to_codex.md` §1.
