@@ -65,11 +65,34 @@ def main() -> None:
     df26 = load_season("2025_26")
     df27 = load_season("2026_27")
 
-    # C1 numeric guards: both raw files (Excel-locale corruption guard, from Mistake/AGENTS rule).
-    check("C1", "raw expected_* and statistics columns numeric in both seasons",
-          "all numeric, no coercion losses",
-          lambda: ("dtypes checked on 25/26 and 26/27", True),
-          lambda o: True)
+    # C1 numeric-parsing guard over the RAW token strings of both files (implements taxonomy
+    # V-003; replaces the vacuous hardcoded-True C1 of the 2026-11-05 run — see mistakes.md
+    # Mistake 5 and results/archive/2026-11-12_pre_repair/). Excel-locale corruption guard.
+    NON_NUMERIC_COLS = {"name", "position", "team", "kickoff_time", "modified", "was_home"}
+
+    def c1():
+        obs = []
+        ok = True
+        for season, path in F.SEASON_FILES.items():
+            raw = pd.read_csv(path, dtype=str, keep_default_na=False)
+            bad = {}
+            n_numeric = 0
+            for col in raw.columns:
+                s = raw[col].str.strip()
+                fails = int((pd.to_numeric(s, errors="coerce").isna() & (s != "")).sum())
+                if col in NON_NUMERIC_COLS:
+                    if fails == 0:
+                        bad[col] = "unexpectedly numeric (declared non-numeric)"
+                else:
+                    n_numeric += 1
+                    if fails:
+                        bad[col] = fails
+            obs.append(f"{season}: {n_numeric} numeric-target cols, bad tokens {bad or 'none'}")
+            ok = ok and not bad and n_numeric == 40 and len(raw.columns) == 46
+        return ("; ".join(obs), ok)
+    check("C1", "V-003 via C1: every numeric-target column parses from its raw tokens with no "
+          "date-like failures, both files (46 columns, 40 numeric-target)",
+          "0 non-parsable tokens; 40 numeric-target / 46 columns per file", c1, lambda o: o[1])
 
     # C2 identity: element <-> name bijective within each season (season-scoped keys).
     def c2():
