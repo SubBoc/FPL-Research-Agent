@@ -1,25 +1,63 @@
 # Plan
 
+Project: FPL hidden-gem recommendation agent (historical prototype). Status and approved changes are logged at the bottom.
+
 ## Question
 
-<!-- The one question this analysis answers. -->
+Can a transparent current-season xG/xA method identify budget midfielders and forwards who subsequently outperform a recent-points-per-price baseline?
 
 ## Theory
 
-<!-- Why you expect the answer you expect. What is the mechanism? -->
+Underlying attacking performance (xG/xA per 90) is more stable than fantasy points, so a shortlist built from recent per-90 xG/xA should find underpriced players whose subsequent points beat a baseline that ranks by recent points divided by price. A price cap makes the comparison about value picks, not stars.
 
 ## Test
 
-<!-- How you will test it: data you will use, the method, and the key number you will look at. -->
+Historical evaluation on the 2025/26 FPL merged dataset (`data/raw/fpl_25_26_all gw_merged.csv`), both approaches under identical constraints (position MID or FWD, price ≤ £6.0m i.e. `value ≤ 60` inclusive, N = 5, same eligibility, same decision dates). Outcome windows are the 5 gameweeks after each decision date.
 
 ## Result that would prove me wrong
 
-<!-- What result would falsify the theory. Write this down before you see any output. -->
+The method's mean subsequent five-gameweek points ≤ the baseline's on the final decision dates (GW25, GW31), or the method's scores are dominated by low-minutes substitutes promoted by a sampling artifact. Results are interpreted strictly as observed higher/tie/lower performance on two dates — a limited demonstration, not proof of general superiority.
+
+## Frozen specification (before any final evaluation outcome)
+
+- Dataset: 25/26 merged season, 29,757 rows, sha256 prefix `0d09f1f1cb1b5520`. `xP` column excluded (timing uncertainty).
+- Identity: `element` (1:1 with `name` within the season; no cross-season ID matching in v1).
+- Decision dates: development GW7, GW13, GW19; final evaluation GW25, GW31. One run per position per date.
+- Everything about GW d uses only rows with `GW ≤ d-1` (completed information at decision time).
+- Historical availability: a player is eligible only if rows exist for them in `GW ≤ d-1` (they were in the game by then). Player universe is NOT taken from end of season.
+- Historical price: `value` (£0.1m units) from the player's most recent row with `GW ≤ d-1`. If that row is not GW `d-1`, the price is labeled an approximation (stale-by-blank-gameweek). No future prices.
+- Historic selection count (`selected`) is reported as context with its gameweek date; it is the absolute FPL selection count, NOT an ownership percentage, and is not divided by any total. Ownership is omitted from the score.
+- Recency window: L = 5 completed gameweeks (`d-5 … d-1`).
+- Eligibility (hard): position MID or FWD; `value ≤ max`; minutes over the window ≥ 180 (a judgement choice, to be tested in development across alternative thresholds; players excluded by it are counted and explained; selection must not be read as a strong prediction for such small samples).
+- Per-90 values: 90 × aggregate ÷ aggregate minutes; zero minutes → missing, never zero-imputed; a missing component contributes 0 to the score and raises an evidence warning. No aggregation before summation artifacts: double gameweeks are summed per fixture; fully-identical rescrape rows are dropped first (see mistakes.md Mistake 1).
+- Score: min–max normalised within the FINAL constrained pool (constant columns contribute 0). Contribution = weight × normalised value; missing value → 0 with warning.
+- Weights (provisional judgement choices, not learned): xG/90 recent 0.35; xA/90 recent 0.25; xG/90 season-to-date 0.20; xA/90 season-to-date 0.20. Any changes: development dates only, documented here, frozen before final runs.
+- Tie-break: higher recent minutes, then player name (baseline: higher recent points, then name).
+- Output label: "score" only — never predicted points or probabilities. High per-90 scores do not guarantee high total points; playing-time reliability prompts are printed with the interpretation.
+- Fixtures: no historical future-fixture reconstruction. Live fixtures come only from the FPL API in the live stage.
+- Baseline: Σ total_points over the same recent window ÷ `value` (points per £0.1m; per-£1m reported in evaluation), identical pool and top-N.
+- Outcome metric (primary): mean total_points per selected player over `GW d … d+4`; missing gameweek rows count 0 points (player not removed post-selection). Secondary: subsequent points per £1m at selection-time price.
+- Independence caveat: outcome windows do not overlap between decision dates, but recurring players and teams are shared across runs, so runs are dependent in the ordinary sense.
 
 ## Verification plan
 
-<!-- How you will check the agent's work: what to recompute by hand, what another session or model should reproduce. -->
+Automated checks live in `src/10_checks.py`, results in `results/10_verification_report.md`, statuses GREEN / RED / UNVERIFIED per check. Highlights: known-answer aggregation (synthetic mini-dataset with a double gameweek and a zero-minute row); independent recomputation of the `src/01` top-ten-xG output from raw data via a different code path; eligibility boundary inclusive at `value = 60` and exclusive above; empty/unmatched constraints fail loudly without relaxation; cutoff enforcement (features identical when recomputed through an independent `GW < d` mask); **leakage test**: tamper with all rows `GW ≥ d` (scale `total_points`, inflate `expected_goals`) and confirm the pre-GW-d shortlist is byte-identical. Live-API checks (schema validation, staleness) are deferred to the live stage and marked as such rather than manufactured.
+
+Manual claims for the user, each with exact source columns, status UNVERIFIED until checked by hand (open the CSV in Excel read-only and do NOT save it — German-locale Excel turns `0.21` into "Feb 21"; see mistakes.md):
+`data/raw/fpl_25_26_all gw_merged.csv`; column A = `name`, column M = `expected_goals`, column Q = `goals_scored`.
+1. `=SUMIF(A:A,"Erling Haaland",M:M)` → expect 25.5 (season xG, from `src/01_top10_xg.py`).
+2. `=SUMIF(A:A,"Erling Haaland",Q:Q)` → expect 27 (season goals).
+3. `=COUNTIF(A:A,"Erling Haaland")` → expect 38 rows (36 gameweeks played + GW33 and GW36 double gameweeks).
 
 ## Model calls
 
-<!-- The exact model name and version for every model used (write it down before you see any output). -->
+- Analysis agent: OpenCode, GLM-5.3 Flash Free (opencode provider, free tier; exact model version metadata unavailable) — sessions on 5 and 6 Nov 2026. No model calls are required inside the numerical pipeline; scoring and evaluation are pure pandas.
+
+## Approved changes log
+
+- 2026-11-05: Layout created; directory mirrors brief. (agent-assisted)
+- 2026-11-05: `src/01_top10_xg.py` produced season top-10 xG; dedup error found and fixed (mistakes.md Mistake 1).
+- 2026-11-06 (approval): Historical prototype approved with revisions. Registered decisions: ownership omitted from score, `selected` counts reported as context only; revised question (above); historical prices from latest completed row with approximation labeling; availability from `GW ≤ d-1` rows; minutes threshold 180 over the recent window replacing "270 SOT or 90 recent"; no historical future-fixture reconstruction; evaluation dates dev {7,13,19} / final {25,31}; interpreted as higher/tie/lower observed performance; dependence caveat corrected (shared players/teams, not nil); leakage test added; thresholds tested on dev dates only.
+- 2026-11-06 (freeze): specification above frozen; final evaluation runs must use exactly this spec.
+- 2026-11-06 (stage 1 done): `src/02_profile_data.py` audit saved to `results/02_data_audit.md` + per-GW inventories in `data/derived/`; `data/README.md` written.
+- 2026-11-06 (stages 2-3 done): `src/fpl_common.py`, `src/03_shortlist.py` (method + baseline CLI), `src/04_evaluate.py`, `src/05_run_evaluation.py`, `src/10_checks.py`. All 20 shortlist/baseline per-date-position outputs saved in `results/`; dev threshold sensitivity saved (frozen floor = 180 kept); frozen evaluation verdict: method 13.60 mean subsequent points vs baseline 12.90 on final dates GW25/GW31 (higher OBSERVED performance; limited two-date demonstration, dev dates ran the other way). Verification: 14 GREEN, 0 RED, 4 UNVERIFIED (D1-D2 live stage deferred, D3 ownership-% out of scope, M1 user Excel checks pending).

@@ -1,0 +1,21 @@
+kind,decision_gw,position,approach,n_selected,mean_points,mean_points_per_1m,zero_minute_selected,players
+dev,7,MID,method,5,17.8,3.12095531587057,0,Yéremy Pino Santos; David Brooks; Dango Ouattara; Yankuba Minteh; Carlos Henrique Casimiro
+dev,7,MID,baseline,5,16.6,3.101428571428572,0,Jaidon Anthony; Ryan Gravenberch; James Garner; Josh Cullen; Moisés Caicedo Corozo
+dev,7,FWD,method,5,12.4,2.1657983342193865,0,Norberto Bercique Gomes Betuncal; Dominic Calvert-Lewin; Igor Thiago Nascimento Rodrigues; Niclas Füllkrug; Wilson Isidor
+dev,7,FWD,baseline,5,13.6,2.4156228956228953,0,Igor Thiago Nascimento Rodrigues; Wilson Isidor; Lyle Foster; Dominic Calvert-Lewin; Norberto Bercique Gomes Betuncal
+dev,13,MID,method,5,11.4,2.0647644373703944,0,Yéremy Pino Santos; Tomáš Souček; Marcus Tavernier; Curtis Jones; Jhon Arias
+dev,13,MID,baseline,5,18.0,3.494717681240592,0,Carlos Henrique Casimiro; Kiernan Dewsbury-Hall; Mats Wieffer; Elliot Anderson; João Maria Lobo Alves Palhares Costa Palhinha Gonçalves
+dev,13,FWD,method,5,9.4,1.7546465228924,0,Lukas Nmecha; Junior Kroupi; Norberto Bercique Gomes Betuncal; Callum Wilson; Igor Jesus Maciel da Cruz
+dev,13,FWD,baseline,5,8.8,1.683005249396865,0,Junior Kroupi; Zian Flemming; Callum Wilson; Lukas Nmecha; Wilson Isidor
+dev,19,MID,method,5,16.0,2.9154477365742353,0,Tijjani Reijnders; Yéremy Pino Santos; Samuel Chukwueze; Harry Wilson; Diego Gómez Amarilla
+dev,19,MID,baseline,5,19.2,3.6444924123495555,0,Harry Wilson; Anton Stach; Tijjani Reijnders; Ryan Gravenberch; Ethan Ampadu
+dev,19,FWD,method,5,15.6,2.76809065103076,1,Dominic Calvert-Lewin; Igor Jesus Maciel da Cruz; Eddie Nketiah; Armando Broja; Thierno Barry
+dev,19,FWD,baseline,5,15.6,2.76809065103076,1,Dominic Calvert-Lewin; Igor Jesus Maciel da Cruz; Armando Broja; Eddie Nketiah; Thierno Barry
+final,25,MID,method,5,11.0,2.0711444731149165,1,Marcus Tavernier; Yéremy Pino Santos; Mathias Jensen; Carlos Henrique Casimiro; Lewis Miley
+final,25,MID,baseline,5,17.0,3.1978578235182007,0,Yasin Ayari; Crysencio Summerville; Alex Scott; Brenden Aaronson; Elliot Anderson
+final,25,FWD,method,5,13.8,2.6234372712633585,0,Dominic Calvert-Lewin; Mateus Mané; Valentín Castellanos; Junior Kroupi; Tolu Arokodare
+final,25,FWD,baseline,5,10.2,1.9513213318152958,0,Mateus Mané; Brian Brobbey; Junior Kroupi; Thierno Barry; Igor Jesus Maciel da Cruz
+final,31,MID,method,5,9.8,1.7638740934669435,0,Marcus Tavernier; Dango Ouattara; Leon Bailey; Crysencio Summerville; Samuel Chukwueze
+final,31,MID,baseline,5,8.0,1.6003050846994757,0,João Victor Gomes da Silva; Diego Gómez Amarilla; Jaidon Anthony; Hannibal Mejbri; Archie Gray
+final,31,FWD,method,5,19.8,3.8619186263531162,0,Lukas Nmecha; Thierno Barry; Junior Kroupi; Dominic Calvert-Lewin; Norberto Bercique Gomes Betuncal
+final,31,FWD,baseline,5,16.4,3.1584219554030875,0,Zian Flemming; Adam Armstrong; Lukas Nmecha; Norberto Bercique Gomes Betuncal; Valentín Castellanos

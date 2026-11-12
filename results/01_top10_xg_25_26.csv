@@ -1,0 +1,11 @@
+rank,name,team,position,xG,goals,minutes,xA,xGI,gw_played
+1,Erling Haaland,Man City,FWD,25.5,27,2953,2.67,28.17,36
+2,Igor Thiago Nascimento Rodrigues,Brentford,FWD,20.6,22,3282,1.83,22.43,38
+3,Dominic Calvert-Lewin,Leeds,FWD,15.57,14,2721,1.06,16.62,36
+4,Ollie Watkins,Aston Villa,FWD,15.4,16,2833,1.18,16.58,38
+5,João Pedro Junqueira de Jesus,Chelsea,FWD,14.91,15,2658,1.96,16.87,37
+6,Jean-Philippe Mateta,Crystal Palace,FWD,14.42,12,2210,1.32,15.74,37
+7,Danny Welbeck,Brighton,FWD,12.36,13,2249,1.4,13.76,37
+8,Viktor Gyökeres,Arsenal,FWD,12.26,14,2217,1.94,14.19,37
+9,Kevin Schade,Brentford,MID,12.08,8,2744,2.05,14.13,38
+10,Bryan Mbeumo,Man Utd,MID,11.98,11,2611,4.99,16.97,38
