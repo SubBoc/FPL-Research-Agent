@@ -33,3 +33,19 @@
 - Why it went wrong: the script assumed the ranked table always contains score-mode columns (`warnings`, `score`, `*_contrib`) that only exist after `score_pool()`; `baseline_rank()` never passes through it.
 - How I found out: batch-running all 20 CLI combos; the traceback appeared on the first `--baseline` run.
 - Fix and rule added: mode-aware metric column and keep-list; missing `warnings` column now created empty. Rule for AGENTS.md: *after adding a CLI mode, run every mode once before declaring a stage complete.*
+
+## Mistake 5
+
+- What went wrong: verification check C1 was **vacuous** — its observed function returned a constant string with `ok=True` hardcoded, so C1 could never fail. The reported "14 GREEN" therefore overstated real evidence by one check (13 substantive).
+- Where it went wrong (file/step): `src/10_checks.py`, C1, authored in the 2026-11-05 run; found in the 2026-11-12 review.
+- Why it went wrong: the check echoed the load-time dtype assertion in `fpl_common.load_season` instead of performing its own runtime test; the underlying property was only incidentally covered.
+- How I found out: review read the check source and saw the hardcoded verdict.
+- Fix and rule added: C1 replaced with a real raw-token numeric-parsing check (taxonomy V-003 semantics); the previous implementation is archived in `results/archive/2026-11-12_pre_repair/`. Rule for AGENTS.md: *a check that cannot fail is not evidence — every GREEN must come from a runtime comparison; delete or fix any check whose verdict is hardcoded.*
+
+## Mistake 6
+
+- What went wrong: while wiring taxonomy checks (2026-11-12 repair stage), two expectations were encoded against the wrong data frame, producing two false REDs on the first repair-stage suite run: V-007's "all duplicates fully identical" condition compared 20 duplicate-group rows with 10 extra-copy rows (the data was fine; the verdict logic was wrong), and V-010 compared the raw-file audit count (3,136 sub-appearance rows) against a measurement on the deduplicated frame (3,132 — 4 exact-copy rows sit inside the rescrape pairs).
+- Where it went wrong (file/step): `src/10_checks.py`, V-007 and V-010, first repair-stage run.
+- Why it went wrong: a recurrence of Mistake 3's pattern — expectations written from memory without naming the exact frame (raw file vs post-dedup frame) each number refers to.
+- How I found out: the suite itself flagged both RED; comparing each expectation to its named reference frame identified the mismatch.
+- Fix and rule added: V-007 rewritten to test exact 2-row identical pairs and post-dedup key uniqueness; V-010 now reports raw and loaded counts against the correct references. Full suite re-run after the change (23 GREEN / 1 RED / 6 UNVERIFIED / 1 VERIFIED). Rule for AGENTS.md: *derive each verification expectation from its named source frame (raw file vs derived frame), not from memory.*
