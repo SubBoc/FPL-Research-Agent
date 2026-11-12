@@ -66,3 +66,33 @@ files touched.
 - **Scripts executed:** `src/11_taxonomy_v005_evidence.py` (once); `src/10_checks.py` (twice —
   full re-run after each check change per the AGENTS rule; the second run followed fixes to two
   check-authoring errors, see `mistakes.md` Mistake 6).
+
+### 2026-11-12 — §6 revision session (agent_spec.md)
+
+- **Model:** opencode/glm-5.3-flash-free.
+- **Prompt (summary):** owner asked for a revision of `agent_spec.md` §6 before approving
+  implementation: correct scoring rules against current official FPL rules (clean-sheet
+  eligibility/awards, no prorating below 60', GK goal points; record season + source); specify
+  a simple complete calculation (lookbacks, minimum evidence, missing data, exact rate formulas
+  incl. blending, playing-time scenarios, scenario-based appearance points, CS estimator
+  respecting qualification, fixture sums with blanks/doubles); inspect the schema before
+  claiming unavailable data; accurate included/omitted list incl. conceded deductions and
+  penalty saves, no blanket "downward bias" claim, output semantics; clearly defined model
+  probabilities with honest uncertainty; dev/eval windows, baseline, per-position metrics,
+  recommendation checks; preserve GW25/31 disclosure; concrete defaults; list remaining owner
+  decisions. Documentation only — no engine implementation, no live data, no regeneration, no
+  installs, no commit/push.
+- **Web search performed (2 calls):** official FPL scoring rules for 2026/27 — results
+  corroborated GK goals = 10 pts, CS ≥60' with no prorating, MID CS 1 / FWD 0, defcon rule
+  (DEF ≥10 CBIT / MID-FWD ≥12 CBIRT, GK excluded), conceded deduction, appearance 1/2 pts.
+  Sources cited in §6.1 (fantasy.premierleague.com/en/help/rules; premierleague.com explainer),
+  accessed 2026-11-12.
+- **Output (summary):** §6 fully rewritten (§6.1 rules + corrections; §6.2 schema inspection;
+  §6.3 nine-step calculation; §6.4 components table; §6.5 probabilities/uncertainty; §6.6
+  validation plan; §6.7 defaults table; §6.8 owner decisions D1–D8); §5 pointer line added;
+  plan.md dated log entry appended. Returned the revised proposal and remaining decisions in
+  chat.
+- **Interventions:** owner boundaries (documentation only; preserve historical study and
+  `results/`; never modify `data/raw/`; no implementation before approval).
+- **Files touched:** `agent_spec.md` (§5 pointer, §6 rewrite), `plan.md` (log entry), this
+  file. No scripts executed; no engine code written; no git commands run by the agent.
