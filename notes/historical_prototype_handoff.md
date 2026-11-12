@@ -21,7 +21,7 @@ Model metadata: analysis agent = OpenCode harness, GLM-5.3 Flash Free (free tier
 
 - **Verified (automated checks, 14 GREEN / 0 RED):** numeric integrity of `expected_*`/points/minutes/value/`xP`/ICT columns in both files; element↔name 1:1 within seasons; known-answer aggregation incl. double gameweeks (C4); cutoff enforcement (C7); leakage test — tampering all post-decision rows leaves the pre-decision shortlist byte-identical (C8); independent recomputation of the `01` top-ten-xG via a different code path (C9); 409 legitimate DGW player-gameweeks preserved, 20 identical rescrapes dropped (C10); blanks at GW31/34 (C11); boundary inclusivity `value=60` in / `61` out, 179 min out, GK rejected (C6); prices never from future rows (C14).
 - **Reported but NOT independently verified:** the historical evaluation results themselves (below) rest on one model-written pipeline; the user's three Excel checks (M1) are pending; another model agreeing would not count as verification.
-- **Result:** method 13.60 vs baseline 12.90 mean subsequent points on the two final dates (GW25, GW31) → *higher observed performance* per the pre-registered rule. Honest caveat: on dev dates (GW7/13/19) the method was below the baseline at every tested minutes threshold; two final dates are a limited demonstration, and recurring players/teams make date-level results dependent.
+- **Result:** method 13.60 vs baseline 12.90 mean subsequent points on the two final dates (GW25, GW31) → *higher observed performance* per the pre-registered rule. Honest caveat: on dev dates (GW7/13/19) the method was below the baseline on dev-date **averages** at every tested minutes threshold (per-date exceptions at the frozen 180 floor: GW7 MID and GW13 FWD, where the method was equal or higher — wording corrected 2026-11-12, see plan.md log); two final dates are a limited demonstration, and recurring players/teams make date-level results dependent.
 
 ## Unresolved checks and limitations
 
@@ -31,9 +31,28 @@ Model metadata: analysis agent = OpenCode harness, GLM-5.3 Flash Free (free tier
 - **NEW (2026-11-12):** the 26/27 file **fails taxonomy check V-005** (`transfers_balance == transfers_in − transfers_out`); the 25/26 file passes. Reported, not corrected; columns unused in v1 scoring.
 - The taxonomy's DQ-002/003 date-like tokens ("02. Jun" in xP, "01. Aug" in creativity etc.) are **Excel display artifacts, not file content** — both raw files parse fully numeric (verified 2026-11-12). The mitigation remains: never open-and-save raw CSVs from Excel (German locale turns `0.21` into "Feb 21").
 
-## Freeze evidence (specification frozen before final evaluation)
+## Freeze chronology (status: UNVERIFIED — discrepancy documented 2026-11-12)
 
-`plan.md` "Frozen specification" section was written (2026-11-06 approval round) **before** `src/05_run_evaluation.py` ever computed final-date outcomes; the approved-changes log records freeze and completion in order. The minutes-floor sensitivity (90/120/180/270) was computed on **dev dates only** (`results/05_dev_threshold_sensitivity.csv`); final dates were run once with the frozen 180 floor and unchanged weights. The final evaluation was never rerun after that; original outputs preserved.
+The original text of this section asserted that the frozen specification was written before
+`src/05_run_evaluation.py` computed final-date outcomes. That ordering is **not verifiable from
+the preserved record**, and as preserved the record contradicts it:
+
+- All pipeline outputs carry stamps of **2026-11-05 15:20–16:42** (embedded "Generated:" stamps
+  and filesystem mtimes agree), including `results/05_evaluation_summary.md` (2026-11-05
+  16:34:09).
+- The plan.md approved-changes log dates the approval and freeze **2026-11-06**.
+- Git shows no commits between 2026-11-05 14:27 (initial commit, containing a 25-line plan.md
+  without the frozen-specification section) and 2026-11-12; all stage 1–3 work was first
+  committed in the 2026-11-12 auto-saves.
+
+Consequently: **freeze-before-final-outcome is UNVERIFIED, and the final outcomes have already
+been seen.** The plan.md log entries are retained verbatim (dates were not changed); if
+contemporaneous evidence (e.g. session history) resolves the ordering, record it with its
+source in a new dated entry. Until then, any revision of the frozen specification must be
+disclosed as post-hoc and evaluated as such. What the record does support: the minutes-floor
+sensitivity (90/120/180/270) was computed on **dev dates only**
+(`results/05_dev_threshold_sensitivity.csv`), and the final evaluation was never rerun after
+that; original outputs are preserved.
 
 ## Course-workflow comparisons — status: NOT done
 
