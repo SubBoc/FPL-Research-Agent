@@ -78,3 +78,31 @@ that; original outputs are preserved.
 ## Recommended next task
 
 **Review the historical prototype before any live development.** Suggested order: (1) user completes the three Excel checks (M1) and marks them VERIFIED/FAILED in `plan.md`; (2) independent headline recomputation by the user (e.g. recompute one baseline shortlist's mean subsequent points in Excel/pandas without agent code); (3) reconcile `fpl_data_taxonomy.json` checks with `src/10_checks.py` and resolve V-005 in the 26/27 file; (4) fresh-session replication if desired; (5) only then plan the live stage (`src/06_fetch_live.py` with snapshot validation per taxonomy guardrails).
+
+## Addendum — 2026-11-12 repair stage (documentation/verification repairs; historical outputs untouched)
+
+- **Owner human check recorded:** the 2025/26 top-ten-xG output confirmed correct (suite row
+  **M2, VERIFIED**; exact scope and the locale-safe Excel import procedure in
+  `notes/human_checks.md`). M1 and the headline recomputation stay UNVERIFIED.
+- **Verification repairs:** vacuous C1 replaced (mistakes.md Mistake 5; pre-repair suite and
+  code archived in `results/archive/2026-11-12_pre_repair/`); taxonomy rules inspected and
+  wired per `notes/taxonomy_rule_status.md` (V-001/V-004/V-006/V-007/V-008/V-009/V-010/V-011 +
+  T-001 implemented; V-002 sample-scope; V-012 deferred). Full suite re-run:
+  **23 GREEN / 1 RED / 6 UNVERIFIED / 1 VERIFIED**. The one RED is V-005 (26/27 transfers
+  arithmetic, 2 GW2 rows; unused columns; evidence `results/11_taxonomy_v005_evidence.md`;
+  no data values changed).
+- **Timing check T-001:** internal cutoff consistency holds at all five decision dates
+  (kickoffs of used rows precede the first GW-d kickoff). This is internal consistency only —
+  it does not prove information was available before a historical deadline (export provenance
+  unverified).
+- **Chronology and wording corrections:** freeze-before-outcome documented as UNVERIFIED (see
+  the corrected section above); dev-underperformance wording corrected to averages with
+  per-date exceptions; both also recorded in the plan.md log without rewriting old entries.
+- **New artifacts:** `agent_spec.md` (target product spec — future requirements, recorded
+  separately from the historical study); `notes/human_checks.md`; `notes/model_call_log.md`
+  (historical session logs disclosed as missing); `notes/taxonomy_rule_status.md`;
+  `notes/comparison_protocol.md` (guided-vs-autonomous draft, not executed);
+  `notes/handoff_to_codex.md` (Codex handover).
+- **Taxonomy path:** AGENTS.md now points to `fpl_data_taxonomy.json` at the project root.
+- **Uncommitted changes:** all repair-stage edits above are working-tree changes (nothing
+  committed or pushed, per the owner's boundary).

@@ -20,7 +20,7 @@ Identity: `element` ↔ `name` is 1:1 **within each season file** (verified, che
 - `GW`, `round`: gameweek number; verified identical in all rows.
 - `fixture`: numeric fixture id; distinct per match (this is what distinguishes a real double gameweek from a duplicate row).
 - `kickoff_time`: match kickoff (UTC ISO). Row-level timing; earliest/latest per file above. Postponed matches appear under the gameweek in which they were actually played (`round` follows actual play, per the exporter's construction; contrast with `fixture` id which is the original pairing).
-- `minutes`, `starts`: appearance facts (0–90). 3,136 rows in 25/26 have `minutes>0` but `starts=0` (sub-appearances). No rows have `starts=1` with `minutes=0`.
+- `minutes`, `starts`: appearance facts (0–90). 3,136 rows in 25/26 have `minutes>0` but `starts=0` (sub-appearances; raw-file count — 3,132 remain in the loaded frame after the identical-only rescrape dedup, since 4 exact-copy rows sit inside the duplicate pairs). No rows have `starts=1` with `minutes=0`.
 - `xP`: FPL's published expected-points snapshot. **EXCLUDED from all analyses** by approval decision (timing uncertainty).
 - `expected_goals` (xG), `expected_assists` (xA), `expected_goal_involvements` (xGI), `expected_goals_conceded`: per-fixture values in **goal-equivalent counts**; both files verified fully numeric (no Excel date corruption — see Validation below).
 - `goals_scored`, `assists`, `own_goals`, `saves`, `penalties_saved`, `penalties_missed`, `yellow_cards`, `red_cards`, `bonus`, `bps`: counting fantasy statistics per fixture.
