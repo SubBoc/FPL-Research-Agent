@@ -1,7 +1,12 @@
 # 10_checks.py — verification checks with expected/observed/status per check (plan.md verification plan).
 # Output: results/10_verification_table.csv and results/10_verification_report.md
-# Statuses: GREEN ran and passed; RED critical failure (blocks affected output); UNVERIFIED missing
-# evidence or deferred by approved scope (live stage).
+# Statuses: GREEN ran and passed; RED critical failure (must not ship — scope noted in footer);
+# UNVERIFIED missing evidence or deferred by approved scope; VERIFIED recorded user attestation.
+#
+# 2026-11-12 repair stage: vacuous C1 replaced with a real runtime check (old code archived in
+# results/archive/2026-11-12_pre_repair/; see mistakes.md Mistake 5); taxonomy checks V-001…V-011,
+# sample-scope V-002, deferred V-012 and timing check T-001 added per notes/taxonomy_rule_status.md.
+# Enforcing these checks changed no data values, scoring, eligibility or missing-value treatment.
 
 import sys
 from pathlib import Path
