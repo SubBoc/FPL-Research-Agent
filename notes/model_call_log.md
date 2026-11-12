@@ -59,7 +59,10 @@ files touched.
   (new), `results/10_*` (re-run outputs; pre-repair copies archived), `results/11_*` (new
   evidence), `results/archive/2026-11-12_pre_repair/`, `agent_spec.md`, `AGENTS.md`, `plan.md`,
   `mistakes.md`, `data/README.md`, `notes/*` (handoff, human checks, taxonomy status, comparison
-  protocol, model log). Nothing committed or pushed.
+  protocol, model log).
+- **Git disclosure:** the agent executed no git commands; the environment's background auto-save
+  committed and pushed the changes to `origin/main` (HEAD `fe2a18c`, 2026-11-12 16:25) during
+  the session. Recorded here and in the handover for accuracy.
 - **Scripts executed:** `src/11_taxonomy_v005_evidence.py` (once); `src/10_checks.py` (twice —
   full re-run after each check change per the AGENTS rule; the second run followed fixes to two
   check-authoring errors, see `mistakes.md` Mistake 6).
