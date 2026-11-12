@@ -65,6 +65,8 @@ real use remain hypotheses.
   proportionate.
 - **The historical MID/FWD backtest does not validate these methods** for all four positions;
   any such claim requires its own evaluation.
+- How these indicators become estimated points: **§6** (complete proposal awaiting owner
+  approval, with official 2026/27 scoring rules, exact formulas and validation plan).
 
 ## 6. From indicators to estimated points (proposal — to be approved BEFORE implementation)
 
