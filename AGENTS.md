@@ -21,7 +21,7 @@
 
 <!-- Add a rule here every time the agent makes a mistake you do not want repeated. -->
 
-## Dataset taxonomy Hello
+## Dataset taxonomy
 
 Before loading, transforming or analysing FPL data, read
 data/fpl_data_taxonomy.json.
