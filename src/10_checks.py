@@ -461,11 +461,31 @@ def main() -> None:
          "counts reported as context only"),
         ("M1", "user Excel checks: Haaland SUMIF xG=25.5, goals=27, COUNTIF rows=38 (plan.md)",
          "UNVERIFIED until independently checked by the user"),
+        ("V-002", "taxonomy V-002: raw/parsed row alignment of the professor's 2 pasted sample rows",
+         "sample-scope rule; the full files are covered instead by V-001 and C1/V-003"),
+        ("V-012", "taxonomy V-012: defensive_contribution definition vs position-specific "
+         "qualifying-action totals", "needs supplier documentation; not verifiable from the two "
+         "files alone; the column is unused in v1 scoring"),
     ]:
         CHECKS.append({"check_id": cid, "check": name, "expected": expected,
                        "observed": "not run / not available in this stage", "status": "UNVERIFIED",
                        "blocked_output": ""})
         print(f"[UNVERIFIED] {cid} {name}")
+
+    # M2: user attestation recorded 2026-11-12 (exact scope in notes/human_checks.md). This is
+    # the owner's own manual check, not agent evidence; it does NOT extend to the M1 formula
+    # checks or to the evaluation headline, which stay UNVERIFIED until the owner confirms them.
+    CHECKS.append({
+        "check_id": "M2",
+        "check": "user manual check: 2025/26 top-ten-xG output (results/01_top10_xg_25_26.csv) "
+                 "confirmed correct by the project owner",
+        "expected": "owner attestation on record",
+        "observed": "attested 2026-11-12. The owner also observed Excel displaying some xG entries "
+                    "as dates — classified as an Excel import/display artifact (raw tokens are "
+                    "verified numeric by C1/V-003); scope and the locale-safe Excel import "
+                    "procedure: notes/human_checks.md",
+        "status": "VERIFIED", "blocked_output": ""})
+    print("[VERIFIED] M2 user top-ten-xG check (owner attestation 2026-11-12)")
 
     table = pd.DataFrame(CHECKS)
     table.to_csv("results/10_verification_table.csv", index=False)
@@ -475,9 +495,16 @@ def main() -> None:
     for _, r in table.iterrows():
         lines.append(f"| {r['check_id']} | {r['check']} | {r['expected']} | {r['observed']} | "
                      f"{r['status']} |")
-    lines += ["", "Notes: RED status must not ship; the live-stage deferred items remain UNVERIFIED "
-              "until the API stage; manual checks stay UNVERIFIED until independently recomputed "
-              "by the user in Excel (read-only, never saved)."]
+    lines += ["", "Notes: RED status must not ship. The single V-005 RED affects only the 26/27 "
+              "transfers_* columns, which are unused in the historical stage — evidence and "
+              "analytical consequences: results/11_taxonomy_v005_evidence.md; resolution is "
+              "deferred to the live stage and no data values were changed to make it pass. "
+              "VERIFIED marks a recorded user attestation (notes/human_checks.md); it is not "
+              "agent evidence. T-001 and the V-00x checks establish internal dataset consistency "
+              "only — they do not prove that information was available before a historical "
+              "deadline (export provenance unverified). Live-stage and manual items remain "
+              "UNVERIFIED until performed (Excel checks: open read-only, never save; a "
+              "locale-safe import procedure is in notes/human_checks.md)."]
     Path("results/10_verification_report.md").write_text("\n".join(lines), encoding="utf-8")
     n_red = (table["status"] == "RED").sum()
     print(f"\n[saved] results/10_verification_table.csv and .md | RED checks: {n_red}")
