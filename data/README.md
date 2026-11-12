@@ -43,13 +43,14 @@ Identity: `element` ↔ `name` is 1:1 **within each season file** (verified, che
 
 ## Validation performed
 
-- Numeric dtype guard on all statistic columns at every load (`src/fpl_common.py`), prompted by Excel-locale display corruption (e.g. `0.21` shown as "Feb 21" in Excel with German locale). Files verified clean: 0 non-parsable values. **Do not open raw files in Excel and save them.**
+- Numeric dtype guard on all statistic columns at every load (`src/fpl_common.py`), prompted by Excel-locale display corruption (e.g. `0.21` shown as "Feb 21" in Excel with German locale). Files verified clean: 0 non-parsable values (suite check C1, taxonomy V-003). **Do not open raw files in Excel and save them.** A locale-safe Excel import procedure is in `notes/human_checks.md`.
 - Known-answer aggregation with synthetic double gameweek + zero-minute rows (check C4).
 - Cutoff/leakage checks (C7, C8): features at decision date d use only rows with `GW < d`; tampering with all future rows leaves shortlists identical.
 
 ## Limitations
 
 - No historical ownership percentages; `selected` counts are context only.
+- The 26/27 file **fails taxonomy check V-005** (`transfers_balance == transfers_in − transfers_out`) on 2 GW2 rows; the transfers columns are unused in v1, so no historical result is affected. Evidence: `results/11_taxonomy_v005_evidence.md`. Resolution deferred to the live stage; no data values were changed.
 - No historical future-fixture data; live fixtures only from the FPL API in the live stage.
 - 2026/27 file stops at GW6 and is stale relative to the current date; live stage must refresh performance history together with prices and fixtures.
 - `xP` timing semantics unverified → excluded by decision.
