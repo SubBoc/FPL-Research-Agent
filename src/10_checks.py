@@ -338,24 +338,29 @@ def main() -> None:
           "0 violations in each file", v006, lambda o: o[1])
 
     # V-007: candidate key season+element+fixture unique after identical-only dedup; every
-    # duplicate group fully identical (Mistake-1 rule: investigate duplicates before dropping).
+    # duplicate group must be fully identical (Mistake-1 rule: investigate before dropping).
     def v007():
         out = []
         ok = True
         for season, path in F.SEASON_FILES.items():
             raw = pd.read_csv(path)
-            n_dup_rows = int(raw.duplicated(keep=False).sum())
-            n_identical_extra = int(raw.duplicated().sum())
+            dup_sub = raw.loc[raw.duplicated(keep=False)]
+            n_dup_rows = len(dup_sub)
+            grouped = dup_sub.groupby(["element", "fixture", "GW"])
+            n_groups = int(grouped.ngroups)
+            pairs_all_len2 = bool(grouped.size().eq(2).all())
+            all_identical = (n_dup_rows == 2 * n_groups and pairs_all_len2
+                             and len(dup_sub.drop_duplicates()) == n_groups)
             deduped = raw.drop_duplicates(keep="first")
             key_dups = int(deduped.duplicated(subset=["element", "fixture"]).sum())
-            out.append(f"{season}: dup rows {n_dup_rows} (all fully identical: "
-                       f"{n_dup_rows == n_identical_extra}); key collisions after dedup {key_dups}")
-            ok = ok and n_dup_rows == n_identical_extra and key_dups == 0
+            out.append(f"{season}: dup rows {n_dup_rows} in {n_groups} pairs (all fully identical: "
+                       f"{all_identical}); key collisions after dedup {key_dups}")
+            ok = ok and all_identical and key_dups == 0
         return "; ".join(out), ok
     check("V-007", "taxonomy V-007: season+element+fixture unique after identical-only dedup; "
           "every duplicate group fully identical (reconciles the candidate key with the rescrapes)",
-          "all duplicate rows fully identical; 0 key collisions after dedup, both files",
-          v007, lambda o: o[1])
+          "duplicate rows form exact 2-row pairs, no distinct information lost, 0 key collisions "
+          "after dedup, both files", v007, lambda o: o[1])
 
     # V-008: field types and documented limits.
     def v008():
