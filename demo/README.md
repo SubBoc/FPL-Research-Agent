@@ -1,9 +1,45 @@
-# Offline FPL demo data
+# Offline FPL squad explorer
 
-This folder prepares the inputs for a small lecturer demonstration. **It is a data
-scaffold, not a working recommendation interface or an implemented points model.**
-The numerical method in `agent_spec.md` section 6 still needs a revised proposal and
-review. No recommendation or model-performance claim is made by these files.
+This folder contains a working local frontend and saved inputs for a small lecturer
+demonstration. The interface uses a clearly labelled recent-actual-points baseline,
+not a forecasting model. The numerical method in `agent_spec.md` section 6 still
+needs a revised proposal and review; component-point forecasts are not implemented.
+
+## Run the frontend
+
+From the repository root, with an available Python 3.12+ interpreter:
+
+```powershell
+py -3 demo/serve_demo.py
+```
+
+Open `http://127.0.0.1:8765`. Stop the server with Ctrl+C. You can also invoke the
+script with the existing venv if its base interpreter is available, or use another
+Python 3.12+ executable directly. No third-party runtime packages are needed.
+
+The server binds only to localhost and serves a fixed allowlist of frontend files
+and the prepared data payload. No API calls or runtime language-model calls occur.
+Squad edits and CSV import/export stay in the browser; files in the repository are
+not rewritten by the server. Complete squads and partially entered drafts can be
+saved in browser storage where available. Use Load example squad to reset.
+
+The visual direction takes inspiration from the public FPLXI landing page and
+product preview: pill navigation, white cards, purple accents and clear player
+comparisons. Styling, shirt icons and code are original. No FPLXI account or assets
+are required. Automatic screenshot recognition and FPL team-ID import are absent.
+
+### Frontend checks
+
+```powershell
+py -3 demo/serve_demo.py --check
+node demo/test_frontend.cjs
+```
+
+The first command validates inputs/assets without starting a server or writing
+files. The optional Node command tests affordability boundaries, outgoing-player
+club-limit accounting, ownership, positions, value/points ordering, low-evidence
+filtering, quoted CSV parsing and invalid input rejection using built-in assertions.
+Node is not needed to run the application.
 
 ## Files
 
@@ -13,6 +49,9 @@ review. No recommendation or model-performance claim is made by these files.
 - `example_squad.csv`: a fictional, editable squad using real players from the
   scenario. It is not the owner's squad, an optimised squad, or a recommendation.
 - `prepare_demo.py`: standard-library-only snapshot preparation and verification.
+- `serve_demo.py`: a local server with descriptive recent-point aggregation.
+- `web/`: the responsive HTML/CSS/JavaScript interface and pure constraint logic.
+- `test_frontend.cjs`: dependency-free checks for the frontend's business rules.
 - `SESSION.md`: the authorization, decisions and limitations of this setup task.
 - `../data/derived/demo/history.csv`: only fixture records before the decision GW.
 - `../data/derived/demo/players.csv`: a season-specific player catalogue with the
@@ -69,18 +108,27 @@ recognition inside the application, team-ID import and live refresh are not
 implemented by this setup. A screenshot from another season needs a matching
 scenario, not a blind cross-season ID join.
 
-## Intended interface
+## Interface and model status
 
 1. Load the example squad or enter/edit players, bank and selling prices.
 2. Choose a player replacement, a position, or a general squad review.
-3. Show affordable alternatives with selected-component estimates and evidence.
-4. Default to points per purchase-price million, with a total-estimate switch.
+3. Show affordable alternatives with recent actual points and descriptive evidence.
+4. Default to recent actual points per purchase-price million, with a total-points
+   switch. Both labels describe completed historical gameweeks, not forecasts.
 5. Show differences against the existing player, without a transfer/keep verdict.
 6. Hide low-evidence players by default, with an option to include flagged rows.
 
 General review means separate single-transfer comparisons, not a combined transfer
-plan. Each alternative must eventually check position, affordability, existing
-squad membership and club limits. The UI and these calculations are future work.
+plan. Each alternative checks position, affordability, existing squad membership
+and club limits against the entered squad. Complete all slots for full squad
+context; partial entry is labelled incomplete. Try in demo squad simulates one
+change and updates the bank; it does not execute or recommend an actual transfer.
+
+The planned model will estimate selected components with strong recent-form
+influence. Its formulas, evaluation and points-based ranking switch remain future
+work. Actual total FPL points used by this preview baseline must not be confused
+with those planned selected-component estimates. No transfer/keep verdict or
+invented squad rating is displayed.
 
 ## Historical replay limitations
 

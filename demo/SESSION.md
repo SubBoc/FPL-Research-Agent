@@ -55,3 +55,30 @@ this file does not pre-claim a successful push or completed human verification.
 Environment observation: invoking the original `.venv/Scripts/python.exe` reported
 that it could not find its base Python. Verification uses the bundled Python;
 neither the venv nor the OneDrive/uv issue is repaired by this task.
+
+## Frontend pass — 2026-11-16
+
+Owner prompt: "Yes, for the frontend, take this as inspiration" with
+https://fplxi.com/. The public landing page and its product-preview image were
+inspected in the browser. The actual team page required login and was not inspected.
+
+Output: original responsive frontend, local Python server, pure browser constraint
+logic, Node assertion checks and revised demo instructions. No new runtime packages.
+The title Touchline is a working demo name, not a change to the historical study.
+
+The UI supports manual squad entry, selling prices and bank, example reset,
+CSV import/export, player/position/squad exploration, low-evidence filtering,
+comparison details and reversible sandbox substitutions. It shows recent actual
+FPL points and points/price as a descriptive baseline; no forecast engine is
+implemented and no component estimates, injuries or squad ratings are invented.
+
+Agent checks: server input and asset validation; JavaScript syntax; assertion
+checks for constraints/ranking/CSV input; browser checks of manual entry, CSV
+import, ranking/position/evidence changes, squad review, comparison/sandbox update,
+browser persistence and desktop/mobile layout. These are implementation checks,
+not owner verification or evidence of forecasting performance. Browser-found
+issues in stored-state handling and comparison labels were corrected.
+
+Historical raw inputs, saved outputs, plan and points-model proposal are unchanged.
+Model metadata remains as disclosed above; no exact model ID or sampling settings
+became available. Full prompts, tool results and screenshots remain in this chat.
