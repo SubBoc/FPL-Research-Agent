@@ -1,0 +1,88 @@
+{
+  "script": "demo/prepare_demo.py",
+  "scenario": {
+    "schema_version": 1,
+    "name": "2025/26 historical squad demonstration",
+    "mode": "offline_historical_demo",
+    "season": "2025_26",
+    "decision_gameweek": 20,
+    "horizon_gameweeks": 5,
+    "recent_gameweeks": 5,
+    "minimum_recent_minutes": 180,
+    "hide_low_evidence_by_default": true,
+    "bank_millions": 2.0,
+    "example_squad_budget_millions": 100.0,
+    "default_ranking": "component_points_per_million",
+    "available_rankings": [
+      "component_points_per_million",
+      "component_points"
+    ],
+    "transfer_verdict": "none",
+    "planned_scoring": {
+      "status": "not_implemented; calculation proposal still requires review",
+      "emphasis": "strongly_recent_form",
+      "included_components": [
+        "appearance",
+        "goals",
+        "assists",
+        "applicable_clean_sheets",
+        "goalkeeper_defender_goals_conceded_deductions"
+      ],
+      "omitted_components": [
+        "bonus",
+        "saves",
+        "penalty_saves",
+        "penalty_misses",
+        "defensive_contributions",
+        "cards",
+        "own_goals"
+      ],
+      "output_label": "Estimated selected-component points; not total FPL points"
+    },
+    "source_csv": "data/raw/fpl_25_26_all gw_merged.csv",
+    "expected_source_sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+    "derived_directory": "data/derived/demo",
+    "example_squad_csv": "demo/example_squad.csv",
+    "report_json": "results/demo/01_preparation_report.json",
+    "fixture_calendar_provenance": "Realised historical fixtures reconstructed from the supplied season CSV. This does not establish what schedule was known before the historical deadline.",
+    "price_provenance": "Latest row before the decision gameweek; historical market snapshot, not current price or a verified deadline-time price.",
+    "availability_provenance": "Historical injuries and deadline-time availability are unknown; no availability flags are invented.",
+    "evaluation_status": "Demonstration only. Historical outcomes have already been inspected; this is not an unseen final test. Independent owner checks remain pending until after a runnable prototype."
+  },
+  "source_sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "scenario_sha256": "cc36c40ef827be1c29415b82560c16b139fcc37fa80c2b5bbdc8de9f450760ad",
+  "counts": {
+    "raw_rows": 29757,
+    "deduplicated_rows": 29747,
+    "history_rows": 14175,
+    "recent_history_rows": 3844,
+    "catalogue_players": 780,
+    "horizon_fixtures": 50,
+    "squad_players": 15,
+    "assumed_selling_value_millions": "87.6",
+    "bank_millions": "2.0"
+  },
+  "generated_files_sha256": {
+    "data/derived/demo/history.csv": "1c967697d2141caf6d80b211a1c82994ab33ec948d036c8135f5677082c4a298",
+    "data/derived/demo/players.csv": "d5b42ea098a78506eeb8f642e0e41e35a61decb2b3cbdee9a7fe266924c1599f",
+    "data/derived/demo/fixtures.csv": "cbd873fc89f89381172ca6487073cf36b968a4b739b8008ceb8eda78fe135c16",
+    "demo/example_squad.csv": "340d7a482140c4cacb38d0d03a79efb00a6bb2f566002ddf4fa87bf44f11667a"
+  },
+  "checks": {
+    "source_fingerprint_matches": true,
+    "exact_rescrapes_only": true,
+    "player_fixture_key_unique": true,
+    "history_before_decision_only": true,
+    "internal_kickoff_ordering": true,
+    "snapshot_matches_source_projection": true,
+    "future_calendar_contains_no_outcomes": true,
+    "example_squad_valid": true
+  },
+  "not_established": [
+    "historical_schedule_known_before_deadline",
+    "market_snapshot_collection_time",
+    "historical_injury_availability",
+    "scoring_accuracy",
+    "human_verification"
+  ]
+}

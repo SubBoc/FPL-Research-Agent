@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "name": "2025/26 historical squad demonstration",
+  "mode": "offline_historical_demo",
+  "season": "2025_26",
+  "decision_gameweek": 20,
+  "horizon_gameweeks": 5,
+  "recent_gameweeks": 5,
+  "minimum_recent_minutes": 180,
+  "hide_low_evidence_by_default": true,
+  "bank_millions": 2.0,
+  "example_squad_budget_millions": 100.0,
+  "default_ranking": "component_points_per_million",
+  "available_rankings": ["component_points_per_million", "component_points"],
+  "transfer_verdict": "none",
+  "planned_scoring": {
+    "status": "not_implemented; calculation proposal still requires review",
+    "emphasis": "strongly_recent_form",
+    "included_components": ["appearance", "goals", "assists", "applicable_clean_sheets", "goalkeeper_defender_goals_conceded_deductions"],
+    "omitted_components": ["bonus", "saves", "penalty_saves", "penalty_misses", "defensive_contributions", "cards", "own_goals"],
+    "output_label": "Estimated selected-component points; not total FPL points"
+  },
+  "source_csv": "data/raw/fpl_25_26_all gw_merged.csv",
+  "expected_source_sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "derived_directory": "data/derived/demo",
+  "example_squad_csv": "demo/example_squad.csv",
+  "report_json": "results/demo/01_preparation_report.json",
+  "fixture_calendar_provenance": "Realised historical fixtures reconstructed from the supplied season CSV. This does not establish what schedule was known before the historical deadline.",
+  "price_provenance": "Latest row before the decision gameweek; historical market snapshot, not current price or a verified deadline-time price.",
+  "availability_provenance": "Historical injuries and deadline-time availability are unknown; no availability flags are invented.",
+  "evaluation_status": "Demonstration only. Historical outcomes have already been inspected; this is not an unseen final test. Independent owner checks remain pending until after a runnable prototype."
+}

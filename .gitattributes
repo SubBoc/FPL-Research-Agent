@@ -1,0 +1,5 @@
+# Preserve CSV fingerprints and reproducible demo bytes across Windows checkouts.
+/data/raw/*.csv text eol=lf
+/demo/** text eol=lf
+/data/derived/demo/** text eol=lf
+/results/demo/** text eol=lf
