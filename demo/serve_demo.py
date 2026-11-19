@@ -1,8 +1,9 @@
-"""Serve the offline frontend with real saved data. No packages or external requests."""
+"""Serve saved FPL data with an optional signed-in Copilot research endpoint."""
 
 import argparse
 import csv
 import json
+import threading
 from collections import defaultdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -57,13 +58,53 @@ def main():
     routes = {"/": (web / "index.html", "text/html; charset=utf-8"),
               "/styles.css": (web / "styles.css", "text/css; charset=utf-8"),
               "/app.js": (web / "app.js", "text/javascript; charset=utf-8"),
-              "/logic.js": (web / "logic.js", "text/javascript; charset=utf-8")}
+              "/logic.js": (web / "logic.js", "text/javascript; charset=utf-8"),
+              "/search.js": (web / "search.js", "text/javascript; charset=utf-8")}
     require(all(path.is_file() for path, _ in routes.values()), "Missing frontend asset")
     if args.check:
         print("[PASS] Frontend assets and saved inputs verified; no files written")
         return
 
+    search_lock = threading.Lock()
+
     class Handler(BaseHTTPRequestHandler):
+        def do_POST(self):
+            if self.path != '/api/search':
+                self.send_error(404)
+                return
+            expected_origin = f"http://127.0.0.1:{args.port}"
+            if self.headers.get('Origin') != expected_origin or self.headers.get('Host') != f"127.0.0.1:{args.port}":
+                self.send_error(403)
+                return
+            try:
+                length = int(self.headers.get('Content-Length', '0'))
+                if not 0 < length <= 10000:
+                    raise ValueError('Request too large or empty')
+                question = json.loads(self.rfile.read(length)).get('question')
+                if not isinstance(question, str) or not 1 <= len(question.strip()) <= 2000:
+                    raise ValueError('Enter a question between 1 and 2000 characters')
+            except (ValueError, AttributeError):
+                self.send_error(400)
+                return
+            if not search_lock.acquire(blocking=False):
+                self.send_error(429, 'A search is already running')
+                return
+            try:
+                from run_search_agent import run_search
+                result = run_search(question)
+                status = 200
+            except Exception as exc:
+                result, status = {'error': str(exc)}, 502
+            finally:
+                search_lock.release()
+            body = json.dumps(result, ensure_ascii=False).encode('utf-8')
+            self.send_response(status)
+            self.send_header('Content-Type', 'application/json; charset=utf-8')
+            self.send_header('Content-Length', str(len(body)))
+            self.send_header('Cache-Control', 'no-store')
+            self.end_headers()
+            self.wfile.write(body)
+
         def do_GET(self):
             path = urlparse(self.path).path
             if path == "/api/demo":

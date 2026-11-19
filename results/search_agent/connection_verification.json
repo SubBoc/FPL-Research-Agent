@@ -1,0 +1,6 @@
+{
+  "source_trace": "20261119-143444-b7310ff14a9d4295b4a91860c417e873.json",
+  "producer": "demo/run_search_agent.py",
+  "verification": "Runtime assertions against tool observations: 3 players, MID query, price <=6, minutes >=180, descending points/price, cutoff GW19.",
+  "status": "development smoke check passed; independent owner verification and held-out evaluation pending"
+}
