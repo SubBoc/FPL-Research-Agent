@@ -16,7 +16,7 @@ class ServerTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.trace = '20261119-000000-' + 'a' * 32 + '.json'
-        path = self.root / 'results/search_agent/v2/traces' / self.trace
+        path = self.root / 'results/search_agent/v3/traces' / self.trace
         path.parent.mkdir(parents=True)
         path.write_text(json.dumps({'snapshot':{'is_live':False},'steps':[
             {'action':{'tool':'find_players','arguments':{}},
@@ -27,7 +27,7 @@ class ServerTests(unittest.TestCase):
         self.search = Mock(return_value={'answer':'Saved result','trace':self.trace})
         self.server = ThreadingHTTPServer(('127.0.0.1',0), BaseHTTPRequestHandler)
         self.port = self.server.server_port
-        self.server.RequestHandlerClass = serve.make_handler({'last_completed_gameweek':19}, self.port, self.search)
+        self.server.RequestHandlerClass = serve.make_handler({'last_completed_gameweek':38}, self.port, self.search)
         self.thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.thread.start()
         self.addCleanup(self.server.server_close)
@@ -47,7 +47,7 @@ class ServerTests(unittest.TestCase):
 
     def test_snapshot_and_active_page(self):
         status, body = self.request('GET','/api/snapshot')
-        self.assertEqual((status,json.loads(body)['last_completed_gameweek']),(200,19))
+        self.assertEqual((status,json.loads(body)['last_completed_gameweek']),(200,38))
         status, body = self.request('GET','/')
         self.assertEqual(status,200)
         self.assertIn(b'research-form',body)

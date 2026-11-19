@@ -1,6 +1,5 @@
 # Preserve source and snapshot fingerprints across platforms.
 /data/raw/*.csv text eol=lf
-/data/derived/research_snapshot/** text eol=lf
 /app/** text eol=lf
 # Frozen archive bytes must survive checkout without newline conversion.
 /archive/** -text

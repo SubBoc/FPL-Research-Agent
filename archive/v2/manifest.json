@@ -1,0 +1,75 @@
+{
+  "source_commit": "79eac2dea974683f76b725c8fbea3cc6e57d5391",
+  "files": [
+    {
+      "original_path": "app/config.json",
+      "archived_path": "archive/v2/app/config.json",
+      "sha256": "e27dd1ed88d64728ca6a6484218751b3c18d27e0d87f3f866fd62418926c0cf2"
+    },
+    {
+      "original_path": "app/run_search_agent.py",
+      "archived_path": "archive/v2/app/run_search_agent.py",
+      "sha256": "089b5eea7e7d00f90c0525d25c4e2f0cacbf1f0af2dabb21b7760227d15913b9"
+    },
+    {
+      "original_path": "app/search_tools.py",
+      "archived_path": "archive/v2/app/search_tools.py",
+      "sha256": "f5d3a8c25fb44f77a5f112ef43e45f106a613168515e071ed324c5902163b8c1"
+    },
+    {
+      "original_path": "app/serve.py",
+      "archived_path": "archive/v2/app/serve.py",
+      "sha256": "ee1878f4c47079ad6206ad35f32c9f87c490d5a05bfcab96699efd1fb89c796b"
+    },
+    {
+      "original_path": "app/snapshot.py",
+      "archived_path": "archive/v2/app/snapshot.py",
+      "sha256": "2a36038f71c3b210ff185a6b8b197d87d400164a1a3bcb070489de8b95e46f39"
+    },
+    {
+      "original_path": "app/test_search_agent.py",
+      "archived_path": "archive/v2/app/test_search_agent.py",
+      "sha256": "559e5e46d6a0924ec71ed22541527a27d7e39f78155ac5e51d972f98fc673aae"
+    },
+    {
+      "original_path": "app/test_search_tools.py",
+      "archived_path": "archive/v2/app/test_search_tools.py",
+      "sha256": "3634c7c01ab656df0b70413cdb9a0d457c1913365c4de2382f5ab638f2005260"
+    },
+    {
+      "original_path": "app/test_server.py",
+      "archived_path": "archive/v2/app/test_server.py",
+      "sha256": "fe58d5420f53ded7173cf1764f55f4155780f769e412a28b4a384ecd8bbef97d"
+    },
+    {
+      "original_path": "app/test_snapshot_regression.py",
+      "archived_path": "archive/v2/app/test_snapshot_regression.py",
+      "sha256": "c88659c23a5b4622b3807ccb669116cf47639d50a1825962fac0e0f9e1cc3241"
+    },
+    {
+      "original_path": "app/web/app.js",
+      "archived_path": "archive/v2/app/web/app.js",
+      "sha256": "921783febd851758bfb4955782dae8f47fc69168e6b682191ef09af7700c9378"
+    },
+    {
+      "original_path": "app/web/index.html",
+      "archived_path": "archive/v2/app/web/index.html",
+      "sha256": "51d4de12d364eddc23a5baf658705b10f637b4c2d7e5674e93e22aef50e8cf73"
+    },
+    {
+      "original_path": "app/web/styles.css",
+      "archived_path": "archive/v2/app/web/styles.css",
+      "sha256": "43d7ed6d901b3c42a8b66b710c6177415d3842265089c17ff249204e8e156028"
+    },
+    {
+      "original_path": "data/derived/research_snapshot/history.csv",
+      "archived_path": "archive/v2/data/derived/research_snapshot/history.csv",
+      "sha256": "1c967697d2141caf6d80b211a1c82994ab33ec948d036c8135f5677082c4a298"
+    },
+    {
+      "original_path": "data/derived/research_snapshot/players.csv",
+      "archived_path": "archive/v2/data/derived/research_snapshot/players.csv",
+      "sha256": "d5b42ea098a78506eeb8f642e0e41e35a61decb2b3cbdee9a7fe266924c1599f"
+    }
+  ]
+}

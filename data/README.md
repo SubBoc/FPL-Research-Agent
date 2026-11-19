@@ -1,12 +1,12 @@
-# Data used by the research agent
+# Research data
 
-`raw/` contains the original CSV inputs. Do not edit them. Read
-`../fpl_data_taxonomy.json` before analysing them.
+The original CSV inputs stay immutable under `raw/`. V3 loads the complete
+2025/26 CSV specified in `app/config.json` and checks its SHA-256 fingerprint.
+It reads `fpl_data_taxonomy.json` before processing data. Calculations happen in
+Python; the model receives snapshot metadata and tool results, not the entire CSV.
 
-`derived/research_snapshot/` contains the exact preserved history and player
-catalogue used by the GW19 prototype. Their fingerprints and source fingerprint
-are in `../app/config.json`. The active app verifies them before loading.
-
-Original study-derived outputs and the transfer fixture/squad preparation are
-preserved in `../archive/`. The active app does not depend on archived code.
-The original 2026/27 file remains raw input for future work, not current live data.
+The retired GW19 history/catalogue is preserved under
+`archive/v2/data/derived/research_snapshot/`, with the original V2 configuration.
+V3 does not depend on that prepared snapshot or transfer-demo code. Older study
+derived data remain archived separately. The 2026/27 CSV is unchanged and not
+used by V3. Live data access has not been added.

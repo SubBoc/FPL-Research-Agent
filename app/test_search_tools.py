@@ -10,14 +10,19 @@ from search_tools import ResearchTools
 
 class ResearchTests(unittest.TestCase):
     def setUp(self):
-        self.data = {"scenario": {"season": "test_season", "decision_gameweek": 8}, "players": [
+        self.data = {"scenario": {"season": "test_season", "first_gameweek": 1, "last_gameweek": 7}, "players": [
             {"id": "1", "name": "Alpha", "position": "MID", "team": "A", "price": 5.0},
             {"id": "2", "name": "Beta", "position": "MID", "team": "B", "price": 5.1},
             {"id": "3", "name": "Gamma", "position": "FWD", "team": "C", "price": 4.0},
             {"id": "4", "name": "Delta", "position": "MID", "team": "D", "price": 4.0}]}
         def row(element, gw, fixture, minutes, points, xg):
             return {"element": str(element), "GW": str(gw), "fixture": str(fixture), "minutes": str(minutes),
-                    "total_points": str(points), "expected_goals": str(xg), "expected_assists": "0.1"}
+                    "total_points": str(points), "expected_goals": str(xg), "expected_assists": "0.1",
+                    "name": self.data["players"][element-1]["name"],
+                    "position": self.data["players"][element-1]["position"],
+                    "team": self.data["players"][element-1]["team"],
+                    "value": str(round(self.data["players"][element-1]["price"]*10)),
+                    "kickoff_time": f"2025-01-{gw:02d}T15:00:00Z"}
         self.history = [row(1,2,10,90,100,10), row(1,6,11,90,4,.4), row(1,6,12,90,6,.6),
                         row(2,6,11,90,10,.6), row(2,7,13,90,10,.6),
                         row(3,6,12,90,3,.1), row(3,7,13,90,3,.1), row(4,7,13,0,0,0)]

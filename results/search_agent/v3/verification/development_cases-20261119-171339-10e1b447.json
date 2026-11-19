@@ -1,0 +1,660 @@
+{
+  "producer": "verification/v3/run_development_cases.py",
+  "prototype_version": "v3",
+  "scope": "Exposed development replays; tool interval assertions, not independent verification of final prose.",
+  "cases": [
+    {
+      "prompt": "Compare Granit Xhaka and Harry Wilson over the first five completed gameweeks on points, minutes and price.",
+      "expected_period": [
+        1,
+        5
+      ],
+      "result": {
+        "answer": "First five completed gameweeks (GW1–5): Granit Xhaka recorded 20 points and 450 minutes at £5.0m (price recorded GW5). Harry Wilson recorded 17 points and 292 minutes at £5.4m (price recorded GW5). Xhaka had 3 more points, 158 more minutes, and was £0.4m cheaper. Prices are historical, not live deadline-time prices.",
+        "trace": "20261119-171339-3477769585194091ab982e21c9a45362.json",
+        "snapshot": {
+          "prototype_version": "v3",
+          "season": "2025_26",
+          "first_gameweek": 1,
+          "last_completed_gameweek": 38,
+          "available_positions": [
+            "MID",
+            "FWD"
+          ],
+          "available_metrics": [
+            "points_per_million",
+            "points",
+            "xg_per90",
+            "xa_per90",
+            "xgi_per90"
+          ],
+          "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+          "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+          "is_live": false,
+          "forecast_available": false,
+          "limitations": [
+            "injury availability is unknown",
+            "historical prices are not live or verified deadline-time prices",
+            "recorded prices may predate the interval end",
+            "statistics describe played matches, not future returns"
+          ]
+        },
+        "periods": [
+          [
+            1,
+            5
+          ]
+        ],
+        "evidence": {
+          "prototype_version": "v3",
+          "trace": "20261119-171339-3477769585194091ab982e21c9a45362.json",
+          "snapshot": {
+            "prototype_version": "v3",
+            "season": "2025_26",
+            "first_gameweek": 1,
+            "last_completed_gameweek": 38,
+            "available_positions": [
+              "MID",
+              "FWD"
+            ],
+            "available_metrics": [
+              "points_per_million",
+              "points",
+              "xg_per90",
+              "xa_per90",
+              "xgi_per90"
+            ],
+            "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+            "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+            "is_live": false,
+            "forecast_available": false,
+            "limitations": [
+              "injury availability is unknown",
+              "historical prices are not live or verified deadline-time prices",
+              "recorded prices may predate the interval end",
+              "statistics describe played matches, not future returns"
+            ]
+          },
+          "periods": [
+            [
+              1,
+              5
+            ]
+          ],
+          "steps": [
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "lookup_players",
+                "arguments": {
+                  "query": "Granit Xhaka",
+                  "limit": 5
+                }
+              },
+              "observation": {
+                "matches": [
+                  {
+                    "id": "668",
+                    "name": "Granit Xhaka",
+                    "position": "MID",
+                    "team": "Sunderland"
+                  }
+                ],
+                "matching_count": 1,
+                "truncated": false,
+                "note": "Identity lookup only; use a statistics tool for period-specific prices and results."
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "lookup_players",
+                "arguments": {
+                  "query": "Harry Wilson",
+                  "limit": 5
+                }
+              },
+              "observation": {
+                "matches": [
+                  {
+                    "id": "329",
+                    "name": "Harry Wilson",
+                    "position": "MID",
+                    "team": "Fulham"
+                  }
+                ],
+                "matching_count": 1,
+                "truncated": false,
+                "note": "Identity lookup only; use a statistics tool for period-specific prices and results."
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "compare_players",
+                "arguments": {
+                  "player_ids": [
+                    "668",
+                    "329"
+                  ],
+                  "start_gameweek": 1,
+                  "end_gameweek": 5
+                }
+              },
+              "observation": {
+                "snapshot": {
+                  "prototype_version": "v3",
+                  "season": "2025_26",
+                  "first_gameweek": 1,
+                  "last_completed_gameweek": 38,
+                  "available_positions": [
+                    "MID",
+                    "FWD"
+                  ],
+                  "available_metrics": [
+                    "points_per_million",
+                    "points",
+                    "xg_per90",
+                    "xa_per90",
+                    "xgi_per90"
+                  ],
+                  "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+                  "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+                  "is_live": false,
+                  "forecast_available": false,
+                  "limitations": [
+                    "injury availability is unknown",
+                    "historical prices are not live or verified deadline-time prices",
+                    "recorded prices may predate the interval end",
+                    "statistics describe played matches, not future returns"
+                  ]
+                },
+                "players": [
+                  {
+                    "id": "668",
+                    "name": "Granit Xhaka",
+                    "position": "MID",
+                    "team": "Sunderland",
+                    "price_millions": 5.0,
+                    "price_gameweek": 5,
+                    "window_start_gw": 1,
+                    "window_end_gw": 5,
+                    "minutes": 450.0,
+                    "points": 20.0,
+                    "xg": 0.12000000000000001,
+                    "xa": 0.4,
+                    "points_per_million": 4.0,
+                    "xg_per90": 0.024,
+                    "xa_per90": 0.08,
+                    "xgi_per90": 0.10400000000000001,
+                    "warnings": []
+                  },
+                  {
+                    "id": "329",
+                    "name": "Harry Wilson",
+                    "position": "MID",
+                    "team": "Fulham",
+                    "price_millions": 5.4,
+                    "price_gameweek": 5,
+                    "window_start_gw": 1,
+                    "window_end_gw": 5,
+                    "minutes": 292.0,
+                    "points": 17.0,
+                    "xg": 0.48,
+                    "xa": 0.22999999999999998,
+                    "points_per_million": 3.148148148148148,
+                    "xg_per90": 0.14794520547945203,
+                    "xa_per90": 0.07089041095890411,
+                    "xgi_per90": 0.21883561643835617,
+                    "warnings": []
+                  }
+                ],
+                "second_minus_first": {
+                  "points": -3.0,
+                  "minutes": -158.0,
+                  "price_millions": 0.4
+                }
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ]
+            }
+          ]
+        }
+      },
+      "interval_execution": "PASS"
+    },
+    {
+      "prompt": "Give an overview of Granit Xhaka's performance over the first 10 GWs",
+      "expected_period": [
+        1,
+        10
+      ],
+      "result": {
+        "answer": "Granit Xhaka over GWs 1–10: 900 minutes, 49 points, £5.1m recorded price at GW10, and 9.61 points per million. His underlying output was 0.036 xG/90, 0.112 xA/90, and 0.148 xGI/90. These are historical 2025/26 figures for matches played; injury availability and future returns are unavailable.",
+        "trace": "20261119-171409-92b9e1ba0f37478991eb1e1d85ecd5aa.json",
+        "snapshot": {
+          "prototype_version": "v3",
+          "season": "2025_26",
+          "first_gameweek": 1,
+          "last_completed_gameweek": 38,
+          "available_positions": [
+            "MID",
+            "FWD"
+          ],
+          "available_metrics": [
+            "points_per_million",
+            "points",
+            "xg_per90",
+            "xa_per90",
+            "xgi_per90"
+          ],
+          "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+          "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+          "is_live": false,
+          "forecast_available": false,
+          "limitations": [
+            "injury availability is unknown",
+            "historical prices are not live or verified deadline-time prices",
+            "recorded prices may predate the interval end",
+            "statistics describe played matches, not future returns"
+          ]
+        },
+        "periods": [
+          [
+            1,
+            10
+          ]
+        ],
+        "evidence": {
+          "prototype_version": "v3",
+          "trace": "20261119-171409-92b9e1ba0f37478991eb1e1d85ecd5aa.json",
+          "snapshot": {
+            "prototype_version": "v3",
+            "season": "2025_26",
+            "first_gameweek": 1,
+            "last_completed_gameweek": 38,
+            "available_positions": [
+              "MID",
+              "FWD"
+            ],
+            "available_metrics": [
+              "points_per_million",
+              "points",
+              "xg_per90",
+              "xa_per90",
+              "xgi_per90"
+            ],
+            "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+            "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+            "is_live": false,
+            "forecast_available": false,
+            "limitations": [
+              "injury availability is unknown",
+              "historical prices are not live or verified deadline-time prices",
+              "recorded prices may predate the interval end",
+              "statistics describe played matches, not future returns"
+            ]
+          },
+          "periods": [
+            [
+              1,
+              10
+            ]
+          ],
+          "steps": [
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "lookup_players",
+                "arguments": {
+                  "query": "Granit Xhaka",
+                  "limit": 5
+                }
+              },
+              "observation": {
+                "matches": [
+                  {
+                    "id": "668",
+                    "name": "Granit Xhaka",
+                    "position": "MID",
+                    "team": "Sunderland"
+                  }
+                ],
+                "matching_count": 1,
+                "truncated": false,
+                "note": "Identity lookup only; use a statistics tool for period-specific prices and results."
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "compare_players",
+                "arguments": {
+                  "player_ids": [
+                    "668"
+                  ],
+                  "start_gameweek": 1,
+                  "end_gameweek": 10
+                }
+              },
+              "observation": {
+                "snapshot": {
+                  "prototype_version": "v3",
+                  "season": "2025_26",
+                  "first_gameweek": 1,
+                  "last_completed_gameweek": 38,
+                  "available_positions": [
+                    "MID",
+                    "FWD"
+                  ],
+                  "available_metrics": [
+                    "points_per_million",
+                    "points",
+                    "xg_per90",
+                    "xa_per90",
+                    "xgi_per90"
+                  ],
+                  "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+                  "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+                  "is_live": false,
+                  "forecast_available": false,
+                  "limitations": [
+                    "injury availability is unknown",
+                    "historical prices are not live or verified deadline-time prices",
+                    "recorded prices may predate the interval end",
+                    "statistics describe played matches, not future returns"
+                  ]
+                },
+                "players": [
+                  {
+                    "id": "668",
+                    "name": "Granit Xhaka",
+                    "position": "MID",
+                    "team": "Sunderland",
+                    "price_millions": 5.1,
+                    "price_gameweek": 10,
+                    "window_start_gw": 1,
+                    "window_end_gw": 10,
+                    "minutes": 900.0,
+                    "points": 49.0,
+                    "xg": 0.36,
+                    "xa": 1.12,
+                    "points_per_million": 9.607843137254903,
+                    "xg_per90": 0.036,
+                    "xa_per90": 0.11200000000000002,
+                    "xgi_per90": 0.148,
+                    "warnings": []
+                  }
+                ]
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ]
+            }
+          ]
+        }
+      },
+      "interval_execution": "PASS"
+    },
+    {
+      "prompt": "Find me the top 5 midfielders in terms of total points over the entire 2025/26 season, GW1–38. Budget: £6 million.",
+      "expected_period": [
+        1,
+        38
+      ],
+      "result": {
+        "answer": "Top 5 MID by total points, GW1–38 of 2025/26 (minimum 180 minutes; budget ≤£6.0m): 1. Elliot Anderson — 180 points, £5.7m (price GW38); 2. Harry Wilson — 168, £5.8m (GW38); 3. Carlos Henrique Casimiro — 165, £5.8m (GW38); 4. James Garner — 159, £5.2m (GW38); 5. Kiernan Dewsbury-Hall — 151, £5.3m (GW38). Prices are historical recorded prices, not live deadline prices; injury availability and future returns are unavailable.",
+        "trace": "20261119-171436-da6fa73a2fe14745a9d016460ef0a6ff.json",
+        "snapshot": {
+          "prototype_version": "v3",
+          "season": "2025_26",
+          "first_gameweek": 1,
+          "last_completed_gameweek": 38,
+          "available_positions": [
+            "MID",
+            "FWD"
+          ],
+          "available_metrics": [
+            "points_per_million",
+            "points",
+            "xg_per90",
+            "xa_per90",
+            "xgi_per90"
+          ],
+          "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+          "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+          "is_live": false,
+          "forecast_available": false,
+          "limitations": [
+            "injury availability is unknown",
+            "historical prices are not live or verified deadline-time prices",
+            "recorded prices may predate the interval end",
+            "statistics describe played matches, not future returns"
+          ]
+        },
+        "periods": [
+          [
+            1,
+            38
+          ]
+        ],
+        "evidence": {
+          "prototype_version": "v3",
+          "trace": "20261119-171436-da6fa73a2fe14745a9d016460ef0a6ff.json",
+          "snapshot": {
+            "prototype_version": "v3",
+            "season": "2025_26",
+            "first_gameweek": 1,
+            "last_completed_gameweek": 38,
+            "available_positions": [
+              "MID",
+              "FWD"
+            ],
+            "available_metrics": [
+              "points_per_million",
+              "points",
+              "xg_per90",
+              "xa_per90",
+              "xgi_per90"
+            ],
+            "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+            "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+            "is_live": false,
+            "forecast_available": false,
+            "limitations": [
+              "injury availability is unknown",
+              "historical prices are not live or verified deadline-time prices",
+              "recorded prices may predate the interval end",
+              "statistics describe played matches, not future returns"
+            ]
+          },
+          "periods": [
+            [
+              1,
+              38
+            ]
+          ],
+          "steps": [
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ],
+              "action": {
+                "tool": "find_players",
+                "arguments": {
+                  "position": "MID",
+                  "max_price_millions": 6,
+                  "metric": "points",
+                  "minimum_minutes": 180,
+                  "limit": 5,
+                  "price_inclusive": true,
+                  "start_gameweek": 1,
+                  "end_gameweek": 38
+                }
+              },
+              "observation": {
+                "snapshot": {
+                  "prototype_version": "v3",
+                  "season": "2025_26",
+                  "first_gameweek": 1,
+                  "last_completed_gameweek": 38,
+                  "available_positions": [
+                    "MID",
+                    "FWD"
+                  ],
+                  "available_metrics": [
+                    "points_per_million",
+                    "points",
+                    "xg_per90",
+                    "xa_per90",
+                    "xgi_per90"
+                  ],
+                  "period_contract": "inclusive start_gameweek/end_gameweek OR trailing window_gameweeks",
+                  "price_basis": "latest recorded fixture-row price at/before requested end gameweek",
+                  "is_live": false,
+                  "forecast_available": false,
+                  "limitations": [
+                    "injury availability is unknown",
+                    "historical prices are not live or verified deadline-time prices",
+                    "recorded prices may predate the interval end",
+                    "statistics describe played matches, not future returns"
+                  ]
+                },
+                "constraints": {
+                  "position": "MID",
+                  "max_price_millions": 6.0,
+                  "price_inclusive": true,
+                  "metric": "points",
+                  "start_gameweek": 1,
+                  "end_gameweek": 38,
+                  "minimum_minutes": 180
+                },
+                "eligible_count": 144,
+                "players": [
+                  {
+                    "id": "517",
+                    "name": "Elliot Anderson",
+                    "position": "MID",
+                    "team": "Nott'm Forest",
+                    "price_millions": 5.7,
+                    "price_gameweek": 38,
+                    "window_start_gw": 1,
+                    "window_end_gw": 38,
+                    "minutes": 3332.0,
+                    "points": 180.0,
+                    "xg": 2.94,
+                    "xa": 4.79,
+                    "points_per_million": 31.57894736842105,
+                    "xg_per90": 0.07941176470588236,
+                    "xa_per90": 0.12938175270108043,
+                    "xgi_per90": 0.2087935174069628,
+                    "warnings": []
+                  },
+                  {
+                    "id": "329",
+                    "name": "Harry Wilson",
+                    "position": "MID",
+                    "team": "Fulham",
+                    "price_millions": 5.8,
+                    "price_gameweek": 38,
+                    "window_start_gw": 1,
+                    "window_end_gw": 38,
+                    "minutes": 2674.0,
+                    "points": 168.0,
+                    "xg": 5.88,
+                    "xa": 4.7700000000000005,
+                    "points_per_million": 28.96551724137931,
+                    "xg_per90": 0.19790575916230368,
+                    "xa_per90": 0.16054599850411372,
+                    "xgi_per90": 0.35845175766641735,
+                    "warnings": []
+                  },
+                  {
+                    "id": "457",
+                    "name": "Carlos Henrique Casimiro",
+                    "position": "MID",
+                    "team": "Man Utd",
+                    "price_millions": 5.8,
+                    "price_gameweek": 38,
+                    "window_start_gw": 1,
+                    "window_end_gw": 38,
+                    "minutes": 2575.0,
+                    "points": 165.0,
+                    "xg": 5.44,
+                    "xa": 3.17,
+                    "points_per_million": 28.448275862068968,
+                    "xg_per90": 0.1901359223300971,
+                    "xa_per90": 0.11079611650485437,
+                    "xgi_per90": 0.30093203883495145,
+                    "warnings": []
+                  },
+                  {
+                    "id": "303",
+                    "name": "James Garner",
+                    "position": "MID",
+                    "team": "Everton",
+                    "price_millions": 5.2,
+                    "price_gameweek": 38,
+                    "window_start_gw": 1,
+                    "window_end_gw": 38,
+                    "minutes": 3413.0,
+                    "points": 159.0,
+                    "xg": 2.1,
+                    "xa": 6.18,
+                    "points_per_million": 30.576923076923077,
+                    "xg_per90": 0.055376501611485496,
+                    "xa_per90": 0.16296513331380016,
+                    "xgi_per90": 0.21834163492528566,
+                    "warnings": []
+                  },
+                  {
+                    "id": "242",
+                    "name": "Kiernan Dewsbury-Hall",
+                    "position": "MID",
+                    "team": "Everton",
+                    "price_millions": 5.3,
+                    "price_gameweek": 38,
+                    "window_start_gw": 1,
+                    "window_end_gw": 38,
+                    "minutes": 2629.0,
+                    "points": 151.0,
+                    "xg": 4.35,
+                    "xa": 5.34,
+                    "points_per_million": 28.49056603773585,
+                    "xg_per90": 0.14891593761886646,
+                    "xa_per90": 0.1828071510079878,
+                    "xgi_per90": 0.3317230886268543,
+                    "warnings": []
+                  }
+                ],
+                "interpretation": "Historical research; prices at/before interval end; no forecast"
+              }
+            },
+            {
+              "models": [
+                "gpt-5.6-luna"
+              ]
+            }
+          ]
+        }
+      },
+      "interval_execution": "PASS"
+    }
+  ],
+  "interval_execution": "PASS"
+}

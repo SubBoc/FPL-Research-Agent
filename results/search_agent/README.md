@@ -9,7 +9,8 @@ duplicating the raw datasets for every prototype.
 | Prototype | Interface | Evidence |
 | --- | --- | --- |
 | V1 | Squad/transfer explorer with an embedded research form | [Tests](v1/test_runs/), [traces](v1/traces/), [verification](v1/verification/) |
-| V2 | Simplified research question, response and evidence interface | [Tests](v2/test_runs/), [traces](v2/traces/), [verification](v2/verification/) |
+| V2 | Simplified interface with GW19 trailing-window tools | [Tests](v2/test_runs/), [traces](v2/traces/), [verification](v2/verification/) |
+| V3 (current) | Full season and explicit inclusive intervals | [Tests](v3/test_runs/), [traces](v3/traces/), [verification](v3/verification/) |
 
 V2 was introduced in commit `3a95cfbe7920bb4ad201be35d6290ba75e93fcd5`.
 The development preview trace at 16:20 belongs to V2 even though it preceded
@@ -26,10 +27,9 @@ so they remain comparable across operating systems. Raw reports retain original
 producer paths from their creation, even where the scripts now live elsewhere.
 Markdown links and current run instructions have been updated.
 
-Future V2 runtime traces go directly to `v2/traces/` and identify V2 in metadata.
+New V3 runtime traces go to `v3/traces/` and identify V3 in metadata. Existing V1/V2 traces are preserved.
 The active app's unit tests stay under `app/`; frozen V1 code and tests remain
 in `archive/transfer_demo/`. Shared archive verification is under
 `shared/verification/` and is separate from version-specific human checks.
 
-Source CSVs and the GW19 research snapshot stay shared. This reorganisation
-does not change the model policy, tool formulas, cutoff or supported intervals.
+Source CSVs and the GW19 research snapshot stay shared. V3 changes period selection and extends coverage to GW38; the old evidence still records the earlier behaviour. See [the version policy](../../versions/README.md).

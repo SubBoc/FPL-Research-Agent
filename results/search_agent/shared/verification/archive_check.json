@@ -2,6 +2,10 @@
   "producer": "verification/shared/check_archive.py",
   "source_commit": "8a606b1e8823bca3ec02f60c5a57f14d463021c4",
   "archive_hashes_match": true,
+  "checked_manifests": [
+    "archive\\manifest.json",
+    "archive\\v2\\manifest.json"
+  ],
   "preserved_history_cutoff_gw": 19,
   "checks": [
     {

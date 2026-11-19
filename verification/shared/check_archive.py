@@ -18,8 +18,16 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def main():
     manifest = json.loads((ROOT/'archive/manifest.json').read_text(encoding='utf-8'))
+    checked_manifests=[]
+    for manifest_file in sorted((ROOT/'archive').rglob('manifest.json')):
+        frozen=json.loads(manifest_file.read_text(encoding='utf-8'))
+        for item in frozen['files']:
+            path=(ROOT/item['archived_path']).resolve()
+            if not path.is_relative_to(ROOT/'archive') or hashlib.sha256(path.read_bytes()).hexdigest()!=item['sha256']:
+                raise ValueError('Archive fingerprint mismatch: '+item['archived_path'])
+        checked_manifests.append(str(manifest_file.relative_to(ROOT)))
     report = {'producer':'verification/shared/check_archive.py',
-              'source_commit':manifest['source_commit'], 'archive_hashes_match':True,
+              'source_commit':manifest['source_commit'], 'archive_hashes_match':True, 'checked_manifests':checked_manifests,
               'preserved_history_cutoff_gw':19,'checks':[]}
     with tempfile.TemporaryDirectory(prefix='touchline-archive-') as folder:
         restored = Path(folder).resolve()

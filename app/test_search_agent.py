@@ -16,8 +16,9 @@ class ControllerTests(unittest.TestCase):
         self.directory = tempfile.TemporaryDirectory()
         self.addCleanup(self.directory.cleanup)
         tools = Mock()
-        tools.describe_snapshot.return_value = {'is_live': False}
+        tools.describe_snapshot.return_value = {'is_live':False,'first_gameweek':1,'last_completed_gameweek':38}
         tools.find_players.return_value = {'players': [{'id': '10'}]}
+        tools.resolve_period.return_value=(34,38)
         return tools, patch.object(agent, 'ResearchTools', return_value=tools), \
             patch.object(agent, 'executable', return_value='copilot'), \
             patch.object(agent.subprocess, 'run', side_effect=responses)

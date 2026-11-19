@@ -1,4 +1,4 @@
-# Touchline — FPL research agent
+# Touchline V3 — FPL research agent
 
 Ask a question, inspect the response and review the data-tool evidence.
 The active app researches midfielders and forwards using a saved historical
@@ -27,16 +27,17 @@ python app/run_search_agent.py "Find three midfielders at most £6m by recent po
 ## Read first
 
 - [Current specification](agent_spec.md): scope, tools, defaults and limitations.
-- [Configuration](app/config.json): preserved GW19 cutoff and data fingerprints.
+- [Configuration](app/config.json): complete GW1–38 season and source fingerprint.
 - [Executed model instructions](app/run_search_agent.py): the `POLICY` string.
 - [User test records](results/search_agent/v1/test_runs): verification and failures.
 - [Verification scripts](verification/README.md).
 - [Archive index](archive/README.md): retired transfer demo and historical study.
 
-The current snapshot is 2025/26 through GW19. Full-season and explicit arbitrary
-interval support remain deferred. Historical prices are not live prices;
-injuries are unknown. Each search is independent, so repeat relevant context.
-The UI examples are suggestions, not claims that the model always succeeds.
+V3 uses the full saved 2025/26 season, GW1–38. Ask for the first or last
+gameweeks, an explicit inclusive interval, or the whole season. Prices are
+historical values recorded at/before the requested interval end. Injuries and
+live prices are unknown. Each request is independent: repeat relevant context.
+The interface displays actual tool intervals; check these alongside the answer.
 
 Questions and returned football statistics are sent to Copilot. Credentials stay
 in the CLI's local authentication store, outside source control. Request traces
@@ -55,4 +56,6 @@ script, install the optional requirements in `requirements-verification.txt`.
 The archived study retains its original dependency specification and evidence.
 
 
-Prototype evidence is separated into V1 and V2 in [the evidence index](results/search_agent/README.md). The active app is V2; the richer retired transfer interface is V1. Raw datasets are shared, and the GW19 cutoff and interval limitations are unchanged.
+Prototype evidence is separated by version in [the evidence index](results/search_agent/README.md). The active app is V3; V1 and V2 runtimes and evidence are preserved. See [the version policy](versions/README.md).
+
+V3 raw-data cross-check: `python verification/v3/check_intervals.py` (requires pandas).

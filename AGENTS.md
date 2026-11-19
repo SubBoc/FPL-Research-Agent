@@ -3,6 +3,17 @@
 Current scope: `agent_spec.md`; runtime: `app/`; data limits: `app/config.json`.
 Archive index: `archive/README.md`. Historical handoff: `archive/historical_study/notes/historical_prototype_handoff.md`.
 
+## Prototype versions
+
+- Every subsequent agent/frontend changeset starts a new numbered prototype.
+  Current: V3 (`app/version.json`); the next agent/frontend changeset is V4.
+- Before changing a released app, preserve its source/configuration/assets in
+  `archive/vN/` with a source-commit/fingerprint manifest. Keep older test records
+  and traces unchanged, and write new evidence under the new version.
+- Adding tests or documentation for unchanged behaviour uses the existing
+  version; it does not retroactively mark failures fixed.
+- See `versions/README.md` and `results/search_agent/README.md`.
+
 ## Data
 - Never modify anything in `data/raw/`.
 - After every filter, merge or drop, print the number of rows and the reason.

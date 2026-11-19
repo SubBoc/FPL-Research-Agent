@@ -32,3 +32,6 @@ Then follow that checkout's setup instructions and dependency requirements.
 Do not point the active app at archived transfer code. The source commit and
 manifest preserve provenance; current verification records link to archived
 sources where needed. No raw CSV contents were edited during this cleanup.
+
+
+The [V2 runtime archive](v2/README.md) preserves the simplified GW19 app before V3. Current prototype versions are indexed in [versions/README.md](../versions/README.md).

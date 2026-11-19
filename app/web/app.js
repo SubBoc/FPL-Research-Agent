@@ -11,8 +11,8 @@ fetch("/api/snapshot").then(response => {
   return response.json();
 }).then(snapshot => {
   const season = snapshot.season.replace("_", "/");
-  document.getElementById("snapshot-label").textContent = `${season} · Through GW${snapshot.last_completed_gameweek}`;
-  document.getElementById("scope-note").textContent = `The saved research snapshot ends at GW${snapshot.last_completed_gameweek}. A recent window ends there, even if the original CSV contains later matches.`;
+  document.getElementById("snapshot-label").textContent = `${season} · GW${snapshot.first_gameweek}–${snapshot.last_completed_gameweek} · ${snapshot.prototype_version.toUpperCase()}`;
+  document.getElementById("scope-note").textContent = `The saved season covers GW${snapshot.first_gameweek}–${snapshot.last_completed_gameweek}. Ask for an explicit range, the first or last gameweeks, or the whole season.`;
 }).catch(error => { document.getElementById("snapshot-label").textContent = error.message; });
 
 document.querySelectorAll("[data-example]").forEach(example => example.addEventListener("click", () => {
@@ -50,7 +50,7 @@ document.getElementById("research-form").addEventListener("submit", async event 
     if (typeof result.answer !== "string") throw new Error("The agent returned an invalid response");
     document.getElementById("answer-title").textContent = "What the agent found";
     renderAnswer(result.answer);
-    status.textContent = "Review the response and its supporting evidence.";
+    status.textContent = result.periods && result.periods.length ? "Data used: " + result.periods.map(([a,b]) => `GW${a}–${b}`).join(", ") + ". Prices are recorded at or before each interval end." : "Review the response and its supporting evidence.";
     responseTag.textContent = "Response received";
     document.getElementById("trace-label").textContent = "Saved trace: " + result.trace;
     document.getElementById("research-evidence").textContent = JSON.stringify(result.evidence, null, 2);
