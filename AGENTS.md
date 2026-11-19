@@ -1,6 +1,7 @@
 # Standing instructions
 
-Handoff/milestones: `notes/historical_prototype_handoff.md` (project state, evidence, next actions).
+Current scope: `agent_spec.md`; runtime: `app/`; data limits: `app/config.json`.
+Archive index: `archive/README.md`. Historical handoff: `archive/historical_study/notes/historical_prototype_handoff.md`.
 
 ## Data
 - Never modify anything in `data/raw/`.
@@ -10,7 +11,7 @@ Handoff/milestones: `notes/historical_prototype_handoff.md` (project state, evid
 - Every number in a write-up comes from a file in `results/`; name the script that made it.
 
 ## Plan
-- Follow `plan.md`. Ask before changing anything in it, and list every analysis choice you make.
+- Follow `agent_spec.md` for the current search app. The preserved historical study plan is `archive/historical_study/plan.md`; ask before changing its content and list every analysis choice. Do not treat archived future-product proposals as current requirements.
 
 ## Model calls
 - Fix random seeds, and log the prompt, output and model name of every model call.
@@ -18,7 +19,7 @@ Handoff/milestones: `notes/historical_prototype_handoff.md` (project state, evid
 ## Honesty
 - No causal claims unless the design supports them. Say "I am not sure" when you are not.
 - Check whether duplicate rows differ in any column before dropping them; if they do, aggregate instead of deduplicate.
-- Verification expectations must be derived from `plan.md`, not reconstructed from intuition; re-run the full check suite after any check change.
+- Historical-study verification expectations must be derived from `archive/historical_study/plan.md`, not reconstructed from intuition; re-run the full check suite after any check change.
 - A check that cannot fail is not evidence: every GREEN must come from a runtime comparison, and every expectation must name its source frame (raw file vs derived frame).
 - After adding a CLI mode, run every mode once before declaring a stage complete.
 

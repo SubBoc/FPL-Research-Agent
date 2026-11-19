@@ -1,0 +1,2 @@
+# Optional: only for verification/01_check_agent_season_points.py
+pandas==3.0.1

@@ -10,9 +10,9 @@ the application was not changed to produce it.
 
 ## Evidence and runtime
 
-- Runner: [`demo/run_search_agent.py`](../../../demo/run_search_agent.py).
+- Runner: [`demo/run_search_agent.py`](../../../archive/transfer_demo/demo/run_search_agent.py).
 - Calculation tool: `ResearchTools.find_players` in
-  [`demo/search_tools.py`](../../../demo/search_tools.py).
+  [`demo/search_tools.py`](../../../archive/transfer_demo/demo/search_tools.py).
 - Initial request trace:
   [`20261119-144120-5a501a5ca6ef4e9cb7fa869bb17be7e4.json`](../20261119-144120-5a501a5ca6ef4e9cb7fa869bb17be7e4.json).
 - Updated request trace:

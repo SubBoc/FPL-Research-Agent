@@ -12,9 +12,9 @@ requests or data recomputations were made for this documentation.
 
 ## Evidence and interpretation
 
-All traces were produced by [`demo/run_search_agent.py`](../../../demo/run_search_agent.py).
+All traces were produced by [`demo/run_search_agent.py`](../../../archive/transfer_demo/demo/run_search_agent.py).
 Research-tool observations, where present, come from
-[`demo/search_tools.py`](../../../demo/search_tools.py). They record what the
+[`demo/search_tools.py`](../../../archive/transfer_demo/demo/search_tools.py). They record what the
 implementation returned, not an independent numerical verification.
 
 The application requested model `auto`. Case 1 records `gpt-5.6-luna` for its
@@ -27,7 +27,7 @@ punctuation or whitespace omitted from the readable prompts below.
 The snapshot metadata in every trace identifies saved 2025/26 data before
 decision GW20, with GW19 the latest completed gameweek. Its supported metrics
 include `xgi_per90`. The source configuration is
-[`demo/scenario.json`](../../../demo/scenario.json). Raw-file coverage and the
+[`demo/scenario.json`](../../../archive/transfer_demo/demo/scenario.json). Raw-file coverage and the
 history exposed to this agent are separate scopes.
 
 ## Case 1 — shortlist by xGI/90, then compare the top two

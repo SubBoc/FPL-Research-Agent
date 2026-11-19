@@ -1,0 +1,781 @@
+season,element,name,position,team,price_millions,price_gameweek,price_is_stale,recent_minutes,low_evidence
+2025_26,1,David Raya Martín,GK,Arsenal,6.0,19,false,450,false
+2025_26,2,Kepa Arrizabalaga Revuelta,GK,Arsenal,4.1,19,false,0,true
+2025_26,3,Karl Hein,GK,Arsenal,4.0,19,false,0,true
+2025_26,4,Tommy Setford,GK,Arsenal,3.9,19,false,0,true
+2025_26,5,Gabriel dos Santos Magalhães,DEF,Arsenal,6.3,19,false,95,true
+2025_26,6,William Saliba,DEF,Arsenal,5.9,19,false,360,false
+2025_26,7,Riccardo Calafiori,DEF,Arsenal,5.7,19,false,175,true
+2025_26,8,Jurriën Timber,DEF,Arsenal,6.4,19,false,352,false
+2025_26,9,Jakub Kiwior,DEF,Arsenal,5.4,19,false,0,true
+2025_26,10,Myles Lewis-Skelly,DEF,Arsenal,5.1,19,false,146,true
+2025_26,11,Benjamin White,DEF,Arsenal,5.1,19,false,127,true
+2025_26,12,Oleksandr Zinchenko,DEF,Nott'm Forest,4.9,19,false,99,true
+2025_26,13,Brayden Clarke,DEF,Arsenal,3.8,19,false,0,true
+2025_26,14,Maldini Kacurri,DEF,Arsenal,3.9,19,false,0,true
+2025_26,15,Josh Nichols,DEF,Arsenal,3.8,19,false,0,true
+2025_26,16,Bukayo Saka,MID,Arsenal,10.3,19,false,430,false
+2025_26,17,Martin Ødegaard,MID,Arsenal,7.8,19,false,390,false
+2025_26,18,Noni Madueke,MID,Arsenal,6.8,19,false,18,true
+2025_26,19,Gabriel Martinelli Silva,MID,Arsenal,6.8,19,false,78,true
+2025_26,20,Leandro Trossard,MID,Arsenal,6.9,19,false,323,false
+2025_26,21,Declan Rice,MID,Arsenal,7.2,19,false,360,false
+2025_26,22,Mikel Merino Zazón,MID,Arsenal,5.8,19,false,241,false
+2025_26,23,Fábio Ferreira Vieira,MID,Arsenal,5.4,19,false,0,true
+2025_26,24,Christian Nørgaard,MID,Arsenal,5.1,19,false,17,true
+2025_26,25,Ethan Nwaneri,MID,Arsenal,5.1,19,false,0,true
+2025_26,26,Martín Zubimendi Ibáñez,MID,Arsenal,5.2,19,false,417,false
+2025_26,27,Reiss Nelson,MID,Brentford,4.8,19,false,11,true
+2025_26,28,Ismeal Kabia,MID,Arsenal,4.5,19,false,0,true
+2025_26,29,Albert Sambi Lokonga,MID,Arsenal,4.5,19,false,0,true
+2025_26,30,Kai Havertz,FWD,Arsenal,7.3,19,false,0,true
+2025_26,31,Gabriel Fernando de Jesus,FWD,Arsenal,6.4,19,false,66,true
+2025_26,32,Emiliano Martínez Romero,GK,Aston Villa,5.0,19,false,360,false
+2025_26,33,Marco Bizot,GK,Aston Villa,4.2,19,false,90,true
+2025_26,34,Joe Gauci,GK,Aston Villa,4.0,19,false,0,true
+2025_26,35,Filip Marschall,GK,Aston Villa,4.0,19,false,0,true
+2025_26,36,Matty Cash,DEF,Aston Villa,4.9,19,false,356,false
+2025_26,37,Lucas Digne,DEF,Aston Villa,4.5,19,false,127,true
+2025_26,38,Ezri Konsa Ngoyo,DEF,Aston Villa,4.4,19,false,450,false
+2025_26,39,Ian Maatsen,DEF,Aston Villa,4.2,19,false,320,false
+2025_26,40,Tyrone Mings,DEF,Aston Villa,4.3,19,false,0,true
+2025_26,41,Pau Torres,DEF,Aston Villa,4.3,19,false,85,true
+2025_26,42,Andrés García,DEF,Aston Villa,3.9,19,false,29,true
+2025_26,43,Álex Moreno Lopera,DEF,Aston Villa,4.0,19,false,0,true
+2025_26,44,Lamare Bogarde,DEF,Aston Villa,4.0,19,false,114,true
+2025_26,45,Lino da Cruz Sousa,DEF,Aston Villa,3.9,19,false,0,true
+2025_26,46,Yasin Özcan,DEF,Aston Villa,4.0,19,false,0,true
+2025_26,47,Morgan Rogers,MID,Aston Villa,7.4,19,false,441,false
+2025_26,48,Youri Tielemans,MID,Aston Villa,5.9,19,false,441,false
+2025_26,49,Leon Bailey,MID,Aston Villa,5.5,19,false,0,true
+2025_26,50,Emiliano Buendía Stati,MID,Aston Villa,5.3,19,false,142,true
+2025_26,51,Samuel Iling-Junior,MID,Aston Villa,5.5,19,false,0,true
+2025_26,52,Jacob Ramsey,MID,Newcastle,5.3,19,false,255,false
+2025_26,53,Donyell Malen,MID,Aston Villa,5.1,19,false,152,true
+2025_26,54,John McGinn,MID,Aston Villa,5.4,19,false,350,false
+2025_26,55,Ross Barkley,MID,Aston Villa,4.8,19,false,0,true
+2025_26,56,Enzo Barrenechea,MID,Aston Villa,5.0,19,false,0,true
+2025_26,57,Lewis Dobbin,MID,Aston Villa,5.0,19,false,0,true
+2025_26,58,Boubacar Kamara,MID,Aston Villa,4.9,19,false,349,false
+2025_26,59,Amadou Onana,MID,Aston Villa,4.8,19,false,296,false
+2025_26,60,Ben Broggio,MID,Aston Villa,4.5,19,false,0,true
+2025_26,61,Leander Dendoncker,MID,Aston Villa,4.5,19,false,0,true
+2025_26,62,Jamaldeen Jimoh-Aloba,MID,Aston Villa,4.5,19,false,8,true
+2025_26,63,Kadan Young,MID,Aston Villa,4.3,19,false,0,true
+2025_26,64,Ollie Watkins,FWD,Aston Villa,8.5,19,false,335,false
+2025_26,65,Zépiqueno Redmond,FWD,Aston Villa,4.5,19,false,0,true
+2025_26,66,Norberto Murara Neto,GK,Bournemouth,4.5,19,false,0,true
+2025_26,67,Đorđe Petrović,GK,Bournemouth,4.5,19,false,450,false
+2025_26,68,Will Dennis,GK,Bournemouth,4.0,19,false,0,true
+2025_26,69,Callan McKenna,GK,Bournemouth,3.9,19,false,0,true
+2025_26,70,Alex Paulsen,GK,Bournemouth,4.0,19,false,0,true
+2025_26,71,Illia Zabarnyi,DEF,Bournemouth,5.0,19,false,0,true
+2025_26,72,Marcos Senesi Barón,DEF,Bournemouth,4.9,19,false,421,false
+2025_26,73,Adam Smith,DEF,Bournemouth,4.4,19,false,226,false
+2025_26,74,Adrien Truffert,DEF,Bournemouth,4.5,19,false,436,false
+2025_26,75,Matai Akinmboni,DEF,Bournemouth,3.8,19,false,0,true
+2025_26,76,Owen Bevan,DEF,Bournemouth,3.9,19,false,0,true
+2025_26,77,James Hill,DEF,Bournemouth,3.9,19,false,119,true
+2025_26,78,Julián Araujo Zúñiga,DEF,Bournemouth,3.8,19,false,0,true
+2025_26,79,Chris Mepham,DEF,Bournemouth,4.0,19,false,0,true
+2025_26,80,Julio Soler Barreto,DEF,Bournemouth,4.0,19,false,13,true
+2025_26,81,Justin Kluivert,MID,Bournemouth,7.0,19,false,361,false
+2025_26,82,Antoine Semenyo,MID,Bournemouth,7.7,19,false,450,false
+2025_26,83,Dango Ouattara,MID,Brentford,5.9,19,false,177,true
+2025_26,84,Marcus Tavernier,MID,Bournemouth,5.6,19,false,450,false
+2025_26,85,Tyler Adams,MID,Bournemouth,5.0,19,false,4,true
+2025_26,86,David Brooks,MID,Bournemouth,5.0,19,false,212,false
+2025_26,87,Ryan Christie,MID,Bournemouth,4.9,19,false,16,true
+2025_26,88,Lewis Cook,MID,Bournemouth,4.9,19,false,180,false
+2025_26,89,Philip Billing,MID,Bournemouth,4.9,19,false,0,true
+2025_26,90,Alex Scott,MID,Bournemouth,5.0,19,false,349,false
+2025_26,91,Luis Sinisterra Lucumí,MID,Bournemouth,5.0,19,false,0,true
+2025_26,92,Romain Faivre,MID,Bournemouth,4.5,19,false,0,true
+2025_26,93,Hamed Traorè,MID,Bournemouth,4.5,19,false,0,true
+2025_26,94,Dominic Sadi,MID,Bournemouth,4.5,19,false,0,true
+2025_26,95,Zain Silcott-Duberry,MID,Bournemouth,4.4,19,false,0,true
+2025_26,96,Ben Winterburn,MID,Bournemouth,4.5,19,false,0,true
+2025_26,97,Francisco Evanilson de Lima Barbosa,FWD,Bournemouth,7.0,19,false,351,false
+2025_26,98,Enes Ünal,FWD,Bournemouth,5.4,19,false,38,true
+2025_26,99,Daniel Adu-Adjei,FWD,Bournemouth,4.4,19,false,0,true
+2025_26,100,Junior Kroupi,FWD,Bournemouth,4.6,19,false,83,true
+2025_26,101,Caoimhín Kelleher,GK,Brentford,4.5,19,false,450,false
+2025_26,102,Ellery Balcombe,GK,Brentford,3.9,19,false,0,true
+2025_26,103,Matthew Cox,GK,Brentford,3.9,19,false,0,true
+2025_26,104,Julian Eyestone,GK,Brentford,3.9,19,false,0,true
+2025_26,105,Hákon Rafn Valdimarsson,GK,Brentford,3.9,19,false,0,true
+2025_26,106,Nathan Collins,DEF,Brentford,4.9,19,false,450,false
+2025_26,107,Keane Lewis-Potter,DEF,Brentford,4.9,19,false,330,false
+2025_26,108,Kristoffer Ajer,DEF,Brentford,4.4,19,false,234,false
+2025_26,109,Rico Henry,DEF,Brentford,4.3,19,false,330,false
+2025_26,110,Michael Kayode,DEF,Brentford,4.5,19,false,435,false
+2025_26,111,Ethan Pinnock,DEF,Brentford,4.2,19,false,0,true
+2025_26,112,Mads Roerslev Rasmussen,DEF,Brentford,4.5,19,false,0,true
+2025_26,113,Sepp van den Berg,DEF,Brentford,4.5,19,false,270,false
+2025_26,114,Benjamin Arthur,DEF,Brentford,3.9,19,false,0,true
+2025_26,115,Benjamin Fredrick,DEF,Brentford,4.0,19,false,0,true
+2025_26,116,Aaron Hickey,DEF,Brentford,4.0,19,false,87,true
+2025_26,117,Kim Ji-soo,DEF,Brentford,3.9,19,false,0,true
+2025_26,118,Jayden Meghoma,DEF,Brentford,4.0,19,false,0,true
+2025_26,119,Bryan Mbeumo,MID,Man Utd,8.1,19,false,180,false
+2025_26,120,Kevin Schade,MID,Brentford,7.0,19,false,349,false
+2025_26,121,Mikkel Damsgaard,MID,Brentford,5.8,19,false,128,true
+2025_26,122,Antoni Milambo,MID,Brentford,5.2,19,false,0,true
+2025_26,123,Fábio Freitas Gouveia Carvalho,MID,Brentford,4.7,19,false,0,true
+2025_26,124,Jordan Henderson,MID,Brentford,5.0,19,false,271,false
+2025_26,125,Vitaly Janelt,MID,Brentford,4.9,19,false,363,false
+2025_26,126,Mathias Jensen,MID,Brentford,4.9,19,false,258,false
+2025_26,127,Gustavo Nunes Fernandes Gomes,MID,Brentford,4.9,19,false,0,true
+2025_26,128,Frank Onyeka,MID,Brentford,4.8,19,false,0,true
+2025_26,129,Yehor Yarmoliuk,MID,Brentford,5.0,19,false,342,false
+2025_26,130,Romelle Donovan,MID,Brentford,4.4,19,false,0,true
+2025_26,131,Yunus Emre Konak,MID,Brentford,4.3,19,false,0,true
+2025_26,132,Paris Maghoma,MID,Brentford,4.5,19,false,0,true
+2025_26,133,Myles Peart-Harris,MID,Brentford,4.4,19,false,0,true
+2025_26,134,Ryan Trevitt,MID,Brentford,4.5,19,false,0,true
+2025_26,135,Yoane Wissa,FWD,Newcastle,7.3,19,false,149,true
+2025_26,136,Igor Thiago Nascimento Rodrigues,FWD,Brentford,7.0,19,false,450,false
+2025_26,137,Iwan Morgan,FWD,Brentford,4.4,19,false,0,true
+2025_26,138,Jason Steele,GK,Brighton,4.2,19,false,0,true
+2025_26,139,Bart Verbruggen,GK,Brighton,4.4,19,false,450,false
+2025_26,140,Tom McGill,GK,Brighton,3.9,19,false,0,true
+2025_26,141,Carl Rushworth,GK,Brighton,4.0,19,false,0,true
+2025_26,142,Kjell Scherpen,GK,Brighton,4.0,19,false,0,true
+2025_26,143,Olivier Boscagli,DEF,Brighton,4.2,19,false,97,true
+2025_26,144,Diego Coppola,DEF,Brighton,4.2,19,false,176,true
+2025_26,145,Maxim De Cuyper,DEF,Brighton,4.3,19,false,236,false
+2025_26,146,Lewis Dunk,DEF,Brighton,4.5,19,false,360,false
+2025_26,147,Pervis Estupiñán Tenorio,DEF,Brighton,4.5,19,false,0,true
+2025_26,148,Ferdi Kadıoğlu,DEF,Brighton,4.4,19,false,442,false
+2025_26,149,Igor Julio dos Santos de Paulo,DEF,West Ham,4.5,19,false,0,true
+2025_26,150,Tariq Lamptey,DEF,Brighton,4.4,19,false,0,true
+2025_26,151,Jan Paul van Hecke,DEF,Brighton,4.5,19,false,360,false
+2025_26,152,Joël Veltman,DEF,Brighton,4.3,19,false,135,true
+2025_26,153,Adam Webster,DEF,Brighton,4.4,19,false,0,true
+2025_26,154,Eiran Cashin,DEF,Brighton,4.0,19,false,0,true
+2025_26,155,Jacob Slater,DEF,Brighton,4.0,19,false,0,true
+2025_26,156,Charlie Tasker,DEF,Brighton,3.9,19,false,0,true
+2025_26,157,Mitoma Kaoru,MID,Brighton,6.1,19,false,84,true
+2025_26,158,Georginio Rutter,MID,Brighton,5.6,19,false,369,false
+2025_26,159,Solly March,MID,Brighton,5.8,19,false,0,true
+2025_26,160,Yankuba Minteh,MID,Brighton,6.0,19,false,333,false
+2025_26,161,Julio Enciso Espínola,MID,Brighton,5.4,19,false,0,true
+2025_26,162,Brajan Gruda,MID,Brighton,5.4,19,false,243,false
+2025_26,163,Jack Hinshelwood,MID,Brighton,5.1,19,false,273,false
+2025_26,164,Matt O'Riley,MID,Brighton,5.5,19,false,0,true
+2025_26,165,Abdallah Sima,MID,Brighton,5.4,19,false,0,true
+2025_26,166,Yasin Ayari,MID,Brighton,4.8,19,false,296,false
+2025_26,167,Carlos Baleba,MID,Brighton,4.6,19,false,122,true
+2025_26,168,Facundo Buonanotte,MID,Chelsea,4.6,19,false,0,true
+2025_26,169,Diego Gómez Amarilla,MID,Brighton,4.9,19,false,333,false
+2025_26,170,James Milner,MID,Brighton,4.9,19,false,93,true
+2025_26,171,Jeremy Sarmiento Morante,MID,Brighton,4.9,19,false,0,true
+2025_26,172,Tom Watson,MID,Brighton,4.8,19,false,7,true
+2025_26,173,Mats Wieffer,MID,Brighton,4.9,19,false,270,false
+2025_26,174,Malick Yalcouyé,MID,Brighton,5.0,19,false,0,true
+2025_26,175,Joe Knight,MID,Brighton,4.4,19,false,0,true
+2025_26,176,Adrian Mazilu,MID,Brighton,4.5,19,false,0,true
+2025_26,177,Andrew Moran,MID,Brighton,4.5,19,false,0,true
+2025_26,178,Danny Welbeck,FWD,Brighton,6.3,19,false,195,false
+2025_26,179,Evan Ferguson,FWD,Brighton,5.5,19,false,0,true
+2025_26,180,Stefanos Tzimas,FWD,Brighton,5.2,19,false,0,true
+2025_26,181,Charalampos Kostoulas,FWD,Brighton,4.8,19,false,55,true
+2025_26,182,James Trafford,GK,Man City,4.6,19,false,0,true
+2025_26,183,Max Weiß,GK,Burnley,4.3,19,false,0,true
+2025_26,184,Etienne Green,GK,Burnley,4.0,19,false,0,true
+2025_26,185,Václav Hladký,GK,Burnley,3.9,19,false,0,true
+2025_26,186,Connor Roberts,DEF,Burnley,4.4,19,false,0,true
+2025_26,187,Kyle Walker,DEF,Burnley,4.4,19,false,346,false
+2025_26,188,Hannes Delcroix,DEF,Burnley,3.8,19,false,0,true
+2025_26,189,Owen Dodgson,DEF,Burnley,4.0,19,false,0,true
+2025_26,190,Hjalmar Ekdal,DEF,Burnley,3.9,19,false,450,false
+2025_26,191,Maxime Estève,DEF,Burnley,3.9,19,false,194,false
+2025_26,192,Quilindschy Hartman,DEF,Burnley,4.0,19,false,90,true
+2025_26,193,Bashir Humphreys,DEF,Burnley,3.9,19,false,165,true
+2025_26,194,Jordan Beyer,DEF,Burnley,3.9,19,false,0,true
+2025_26,195,Lucas Pires Silva,DEF,Burnley,3.8,19,false,312,false
+2025_26,196,Shurandy Sambo,DEF,Burnley,4.0,19,false,0,true
+2025_26,197,Oliver Sonne,DEF,Burnley,3.8,19,false,26,true
+2025_26,198,Axel Tuanzebe,DEF,Burnley,3.9,19,false,76,true
+2025_26,199,Joe Worrall,DEF,Burnley,3.8,19,false,135,true
+2025_26,200,Jaidon Anthony,MID,Burnley,5.2,19,false,110,true
+2025_26,201,Manuel Benson Hedilazio,MID,Burnley,5.4,19,false,0,true
+2025_26,202,Jacob Bruun Larsen,MID,Burnley,5.3,19,false,314,false
+2025_26,203,Enock Agyei,MID,Burnley,4.7,19,false,0,true
+2025_26,204,Darko Churlinov,MID,Burnley,4.9,19,false,0,true
+2025_26,205,Josh Cullen,MID,Burnley,5.0,19,false,322,false
+2025_26,206,Marcus Edwards,MID,Burnley,4.7,19,false,219,false
+2025_26,207,Hannibal Mejbri,MID,Burnley,4.7,19,false,0,true
+2025_26,208,Luca Koleosho,MID,Burnley,5.0,19,false,0,true
+2025_26,209,Josh Laurent,MID,Burnley,4.8,19,false,295,false
+2025_26,210,Loum Tchaouna,MID,Burnley,4.9,19,false,97,true
+2025_26,211,Aaron Ramsey,MID,Burnley,4.4,19,false,0,true
+2025_26,212,Oluwaseun Adewumi,MID,Burnley,4.5,19,false,0,true
+2025_26,213,Jaydon Banel,MID,Burnley,4.5,19,false,0,true
+2025_26,214,Mike Trésor Ndayishimiye,MID,Burnley,4.4,19,false,19,true
+2025_26,215,Zian Flemming,FWD,Burnley,5.3,19,false,98,true
+2025_26,216,Zeki Amdouni,FWD,Burnley,4.8,19,false,0,true
+2025_26,217,Lyle Foster,FWD,Burnley,4.9,19,false,106,true
+2025_26,218,Ashley Barnes,FWD,Burnley,4.3,19,false,2,true
+2025_26,219,Michael Obafemi,FWD,Burnley,4.4,19,false,0,true
+2025_26,220,Robert Lynch Sánchez,GK,Chelsea,4.9,19,false,450,false
+2025_26,221,Filip Jörgensen,GK,Chelsea,4.3,19,false,0,true
+2025_26,222,Mike Penders,GK,Chelsea,4.0,19,false,0,true
+2025_26,223,Gabriel Słonina,GK,Chelsea,3.9,19,false,0,true
+2025_26,224,Marc Cucurella Saseta,DEF,Chelsea,6.2,19,false,338,false
+2025_26,225,Reece James,DEF,Chelsea,5.7,19,false,405,false
+2025_26,226,Trevoh Chalobah,DEF,Chelsea,5.6,19,false,450,false
+2025_26,227,Levi Samuels Colwill,DEF,Chelsea,4.8,19,false,0,true
+2025_26,228,Malo Gusto,DEF,Chelsea,5.0,19,false,344,false
+2025_26,229,Benoît Badiashile Mukinayi,DEF,Chelsea,4.4,19,false,90,true
+2025_26,230,Wesley Fofana,DEF,Chelsea,4.4,19,false,360,false
+2025_26,231,Mamadou Sarr,DEF,Chelsea,4.5,19,false,0,true
+2025_26,232,Tosin Adarabioyo,DEF,Chelsea,4.1,19,false,0,true
+2025_26,233,Josh Acheampong,DEF,Chelsea,3.8,19,false,45,true
+2025_26,234,Aarón Anselmino,DEF,Chelsea,4.0,19,false,0,true
+2025_26,235,Cole Palmer,MID,Chelsea,10.4,19,false,326,false
+2025_26,236,Pedro Lomba Neto,MID,Chelsea,7.3,19,false,405,false
+2025_26,237,Enzo Fernández,MID,Chelsea,6.4,19,false,396,false
+2025_26,238,Estêvão Almeida de Oliveira Gonçalves,MID,Chelsea,6.4,19,false,130,true
+2025_26,239,Jamie Bynoe-Gittens,MID,Chelsea,6.0,19,false,47,true
+2025_26,240,Christopher Nkunku,MID,Chelsea,5.9,19,false,0,true
+2025_26,241,Moisés Caicedo Corozo,MID,Chelsea,5.7,19,false,270,false
+2025_26,242,Kiernan Dewsbury-Hall,MID,Everton,5.0,19,false,105,true
+2025_26,243,Tyrique George,MID,Chelsea,4.8,19,false,0,true
+2025_26,244,Roméo Lavia,MID,Chelsea,4.9,19,false,0,true
+2025_26,245,Mykhailo Mudryk,MID,Chelsea,4.9,19,false,0,true
+2025_26,246,Andrey Nascimento dos Santos,MID,Chelsea,4.5,19,false,46,true
+2025_26,247,Dário Luís Essugo,MID,Chelsea,4.3,19,false,0,true
+2025_26,248,Kendry Páez Andrade,MID,Chelsea,4.5,19,false,0,true
+2025_26,249,João Pedro Junqueira de Jesus,FWD,Chelsea,7.2,19,false,297,false
+2025_26,250,Liam Delap,FWD,Chelsea,6.2,19,false,138,true
+2025_26,251,Nicolas Jackson,FWD,Chelsea,6.5,19,false,0,true
+2025_26,252,Marc Guiu Paz,FWD,Chelsea,4.3,19,false,58,true
+2025_26,253,Dean Henderson,GK,Crystal Palace,5.1,19,false,450,false
+2025_26,254,Walter Benítez,GK,Crystal Palace,4.0,19,false,0,true
+2025_26,255,Remi Matthews,GK,Crystal Palace,3.9,19,false,0,true
+2025_26,256,Daniel Muñoz Mejía,DEF,Crystal Palace,5.8,19,false,0,true
+2025_26,257,Maxence Lacroix,DEF,Crystal Palace,5.2,19,false,450,false
+2025_26,258,Tyrick Mitchell,DEF,Crystal Palace,5.0,19,false,450,false
+2025_26,259,Borna Sosa,DEF,Crystal Palace,4.8,19,false,26,true
+2025_26,260,Marc Guéhi,DEF,Crystal Palace,5.3,19,false,450,false
+2025_26,261,Chris Richards,DEF,Crystal Palace,4.5,19,false,270,false
+2025_26,262,Chadi Riad Dnanou,DEF,Crystal Palace,4.0,19,false,0,true
+2025_26,263,Nathaniel Clyne,DEF,Crystal Palace,3.8,19,false,363,false
+2025_26,264,Rob Holding,DEF,Crystal Palace,4.0,19,false,0,true
+2025_26,265,Caleb Kporha,DEF,Crystal Palace,4.0,19,false,0,true
+2025_26,266,Eberechi Eze,MID,Arsenal,7.5,19,false,101,true
+2025_26,267,Ismaïla Sarr,MID,Crystal Palace,6.4,19,false,90,true
+2025_26,268,Cheick Doucouré,MID,Crystal Palace,4.9,19,false,0,true
+2025_26,269,Romain Esse,MID,Crystal Palace,4.7,19,false,13,true
+2025_26,270,Will Hughes,MID,Crystal Palace,4.7,19,false,214,false
+2025_26,271,Daichi Kamada,MID,Crystal Palace,5.0,19,false,156,true
+2025_26,272,Jefferson Lerma Solís,MID,Crystal Palace,4.9,19,false,250,false
+2025_26,273,Adam Wharton,MID,Crystal Palace,5.0,19,false,450,false
+2025_26,274,Asher Agbinone,MID,Crystal Palace,4.3,19,false,0,true
+2025_26,275,Naouirou Ahamada,MID,Crystal Palace,4.3,19,false,0,true
+2025_26,276,Justin Devenny,MID,Crystal Palace,4.3,19,false,179,true
+2025_26,277,Malcolm Ebiowei,MID,Crystal Palace,4.5,19,false,0,true
+2025_26,278,Jesurun Rak-Sakyi,MID,Crystal Palace,4.4,19,false,0,true
+2025_26,279,Matheus França de Oliveira,MID,Crystal Palace,4.5,19,false,0,true
+2025_26,280,David Ozoh,MID,Crystal Palace,4.5,19,false,0,true
+2025_26,281,Kaden Rodney,MID,Crystal Palace,4.4,19,false,0,true
+2025_26,282,Franco Umeh-Chibueze,MID,Crystal Palace,4.5,19,false,0,true
+2025_26,283,Jean-Philippe Mateta,FWD,Crystal Palace,7.7,19,false,383,false
+2025_26,284,Eddie Nketiah,FWD,Crystal Palace,5.4,19,false,199,false
+2025_26,285,Odsonne Édouard,FWD,Crystal Palace,5.0,19,false,0,true
+2025_26,286,Zach Marsh,FWD,Crystal Palace,4.5,19,false,0,true
+2025_26,287,Jordan Pickford,GK,Everton,5.5,19,false,450,false
+2025_26,288,Mark Travers,GK,Everton,4.3,19,false,0,true
+2025_26,289,Harry Tyrer,GK,Everton,3.9,19,false,0,true
+2025_26,290,Jarrad Branthwaite,DEF,Everton,5.3,19,false,0,true
+2025_26,291,James Tarkowski,DEF,Everton,5.5,19,false,450,false
+2025_26,292,Vitalii Mykolenko,DEF,Everton,4.9,19,false,450,false
+2025_26,293,Jake O'Brien,DEF,Everton,4.9,19,false,450,false
+2025_26,294,Séamus Coleman,DEF,Everton,4.2,19,false,0,true
+2025_26,295,Michael Keane,DEF,Everton,4.8,19,false,360,false
+2025_26,296,Nathan Patterson,DEF,Everton,4.4,19,false,73,true
+2025_26,297,Roman Dixon,DEF,Everton,3.8,19,false,0,true
+2025_26,298,Reece Welch,DEF,Everton,3.8,19,false,0,true
+2025_26,299,Iliman Ndiaye,MID,Everton,6.2,19,false,180,false
+2025_26,300,Dwight McNeil,MID,Everton,5.5,19,false,271,false
+2025_26,301,Carlos Alcaraz Durán,MID,Everton,5.2,19,false,288,false
+2025_26,302,Idrissa Gana Gueye,MID,Everton,5.4,19,false,90,true
+2025_26,303,James Garner,MID,Everton,5.0,19,false,443,false
+2025_26,304,Tim Iroegbunam,MID,Everton,4.8,19,false,276,false
+2025_26,305,Harrison Armstrong,MID,Everton,4.5,19,false,0,true
+2025_26,306,Callum Bates,MID,Everton,4.3,19,false,0,true
+2025_26,307,Coby Ebere,MID,Everton,4.4,19,false,0,true
+2025_26,308,Isaac Heath,MID,Everton,4.5,19,false,0,true
+2025_26,309,Jenson Metcalfe,MID,Everton,4.5,19,false,0,true
+2025_26,310,Thierno Barry,FWD,Everton,5.7,19,false,297,false
+2025_26,311,Norberto Bercique Gomes Betuncal,FWD,Everton,5.0,19,false,148,true
+2025_26,312,Youssef Ramalho Chermiti,FWD,Everton,4.9,19,false,0,true
+2025_26,313,Martin Sherif,FWD,Everton,4.4,19,false,0,true
+2025_26,314,Bernd Leno,GK,Fulham,4.9,19,false,450,false
+2025_26,315,Steven Benda,GK,Fulham,4.0,19,false,0,true
+2025_26,316,Antonee Robinson,DEF,Fulham,4.9,19,false,360,false
+2025_26,317,Joachim Andersen,DEF,Fulham,4.6,19,false,450,false
+2025_26,318,Calvin Bassey,DEF,Fulham,4.5,19,false,180,false
+2025_26,319,Timothy Castagne,DEF,Fulham,4.3,19,false,138,true
+2025_26,320,Issa Diop,DEF,Fulham,4.3,19,false,7,true
+2025_26,321,Jorge Cuenca Barreno,DEF,Fulham,4.3,19,false,270,false
+2025_26,322,Kenny Tete,DEF,Fulham,4.5,19,false,401,false
+2025_26,323,Samuel Amissah,DEF,Fulham,3.8,19,false,0,true
+2025_26,324,Alex Iwobi,MID,Fulham,6.3,19,false,166,true
+2025_26,325,Emile Smith Rowe,MID,Fulham,5.6,19,false,410,false
+2025_26,326,Adama Traoré Diarra,MID,Fulham,5.1,19,false,13,true
+2025_26,327,Andreas Hoelgebaum Pereira,MID,Fulham,5.3,19,false,0,true
+2025_26,328,Ryan Sessegnon,MID,Fulham,5.4,19,false,0,true
+2025_26,329,Harry Wilson,MID,Fulham,5.8,19,false,433,false
+2025_26,330,Sander Berge,MID,Fulham,4.9,19,false,387,false
+2025_26,331,Tom Cairney,MID,Fulham,4.8,19,false,56,true
+2025_26,332,Saša Lukić,MID,Fulham,4.9,19,false,292,false
+2025_26,333,Martial Godo,MID,Fulham,4.5,19,false,0,true
+2025_26,334,Luke Harris,MID,Fulham,4.5,19,false,0,true
+2025_26,335,Josh King,MID,Fulham,4.5,19,false,58,true
+2025_26,336,Harrison Reed,MID,Fulham,4.3,19,false,5,true
+2025_26,337,Raúl Jiménez Rodríguez,FWD,Fulham,6.3,19,false,432,false
+2025_26,338,Rodrigo Muniz Carvalho,FWD,Fulham,5.3,19,false,0,true
+2025_26,339,Illan Meslier,GK,Leeds,4.2,19,false,0,true
+2025_26,340,Alex Cairns,GK,Leeds,3.9,19,false,0,true
+2025_26,341,Karl Darlow,GK,Leeds,3.9,19,false,0,true
+2025_26,342,Jayden Bogle,DEF,Leeds,4.4,19,false,356,false
+2025_26,343,Pascal Struijk,DEF,Leeds,4.3,19,false,450,false
+2025_26,344,Jaka Bijol,DEF,Leeds,3.9,19,false,406,false
+2025_26,345,Sebastiaan Bornauw,DEF,Leeds,3.8,19,false,83,true
+2025_26,346,Sam Byram,DEF,Leeds,3.8,19,false,0,true
+2025_26,347,Gabriel Gudmundsson,DEF,Leeds,3.8,19,false,448,false
+2025_26,348,Joe Rodon,DEF,Leeds,4.0,19,false,300,false
+2025_26,349,Isaac Schmidt,DEF,Leeds,4.0,19,false,0,true
+2025_26,350,Brenden Aaronson,MID,Leeds,5.4,19,false,277,false
+2025_26,351,Wilfried Gnonto,MID,Leeds,5.2,19,false,60,true
+2025_26,352,Jack Harrison,MID,Leeds,5.1,19,false,1,true
+2025_26,353,Daniel James,MID,Leeds,5.3,19,false,0,true
+2025_26,354,Ethan Ampadu,MID,Leeds,4.9,19,false,442,false
+2025_26,355,Sam Greenwood,MID,Leeds,4.9,19,false,0,true
+2025_26,356,Ilia Gruev,MID,Leeds,4.7,19,false,157,true
+2025_26,357,Largie Ramazani,MID,Leeds,4.9,19,false,0,true
+2025_26,358,Tanaka Ao,MID,Leeds,4.8,19,false,170,true
+2025_26,359,Charlie Crew,MID,Leeds,4.5,19,false,0,true
+2025_26,360,Joe Gelhardt,MID,Leeds,4.5,19,false,0,true
+2025_26,361,Darko Gyabi,MID,Leeds,4.5,19,false,0,true
+2025_26,362,Joël Piroe,FWD,Leeds,4.9,19,false,6,true
+2025_26,363,Patrick Bamford,FWD,Leeds,4.9,19,false,0,true
+2025_26,364,Mateo Joseph Fernández-Regatillo,FWD,Leeds,5.0,19,false,0,true
+2025_26,365,Lukas Nmecha,FWD,Leeds,5.0,19,false,86,true
+2025_26,366,Alisson Becker,GK,Liverpool,5.4,19,false,450,false
+2025_26,367,Giorgi Mamardashvili,GK,Liverpool,4.2,19,false,0,true
+2025_26,368,Ármin Pécsi,GK,Liverpool,3.9,19,false,0,true
+2025_26,369,Freddie Woodman,GK,Liverpool,3.9,19,false,0,true
+2025_26,370,Jeremie Frimpong,DEF,Liverpool,5.7,19,false,203,false
+2025_26,371,Milos Kerkez,DEF,Liverpool,5.6,19,false,384,false
+2025_26,372,Andrew Robertson,DEF,Liverpool,5.8,19,false,78,true
+2025_26,373,Virgil van Dijk,DEF,Liverpool,5.9,19,false,450,false
+2025_26,374,Ibrahima Konaté,DEF,Liverpool,5.4,19,false,450,false
+2025_26,375,Conor Bradley,DEF,Liverpool,5.0,19,false,219,false
+2025_26,376,Joe Gomez,DEF,Liverpool,4.9,19,false,47,true
+2025_26,377,Konstantinos Tsimikas,DEF,Liverpool,4.8,19,false,0,true
+2025_26,378,Amara Nallo,DEF,Liverpool,3.7,19,false,0,true
+2025_26,379,Rhys Williams,DEF,Liverpool,3.8,19,false,0,true
+2025_26,380,Calvin Ramsay,DEF,Liverpool,3.8,19,false,0,true
+2025_26,381,Mohamed Salah,MID,Liverpool,14.0,19,false,64,true
+2025_26,382,Florian Wirtz,MID,Liverpool,8.2,19,false,389,false
+2025_26,383,Luis Díaz Marulanda,MID,Liverpool,8.0,19,false,0,true
+2025_26,384,Cody Gakpo,MID,Liverpool,7.3,19,false,110,true
+2025_26,385,Federico Chiesa,MID,Liverpool,6.3,19,false,79,true
+2025_26,386,Alexis Mac Allister,MID,Liverpool,6.2,19,false,316,false
+2025_26,387,Dominik Szoboszlai,MID,Liverpool,6.6,19,false,352,false
+2025_26,388,Curtis Jones,MID,Liverpool,5.4,19,false,425,false
+2025_26,389,Harvey Elliott,MID,Aston Villa,5.2,19,false,0,true
+2025_26,390,Ryan Gravenberch,MID,Liverpool,5.7,19,false,450,false
+2025_26,391,Ben Gannon-Doak,MID,Bournemouth,4.8,19,false,0,true
+2025_26,392,Endo Wataru,MID,Liverpool,4.9,19,false,7,true
+2025_26,393,Stefan Bajčetić Maquieira,MID,Liverpool,4.3,19,false,0,true
+2025_26,394,James McConnell,MID,Liverpool,4.4,19,false,0,true
+2025_26,395,Tyler Morton,MID,Liverpool,4.5,19,false,0,true
+2025_26,396,Trey Nyoni,MID,Liverpool,4.3,19,false,2,true
+2025_26,397,Darwin Núñez Ribeiro,FWD,Liverpool,6.5,19,false,0,true
+2025_26,398,Jayden Danns,FWD,Liverpool,4.3,19,false,0,true
+2025_26,399,Ederson Santana de Moraes,GK,Man City,5.3,19,false,0,true
+2025_26,400,Stefan Ortega Moreno,GK,Man City,4.7,19,false,0,true
+2025_26,401,Marcus Bettinelli,GK,Man City,3.9,19,false,0,true
+2025_26,402,Rayan Aït-Nouri,DEF,Man City,5.7,19,false,1,true
+2025_26,403,Joško Gvardiol,DEF,Man City,6.0,19,false,372,false
+2025_26,404,Manuel Akanji,DEF,Man City,5.4,19,false,0,true
+2025_26,405,Nathan Aké,DEF,Man City,5.3,19,false,111,true
+2025_26,406,Abdukodir Khusanov,DEF,Man City,5.4,19,false,23,true
+2025_26,407,Matheus Nunes,DEF,Man City,5.4,19,false,450,false
+2025_26,408,Rúben dos Santos Gato Alves Dias,DEF,Man City,5.7,19,false,450,false
+2025_26,409,John Stones,DEF,Man City,5.4,19,false,0,true
+2025_26,410,Rico Lewis,DEF,Man City,4.7,19,false,32,true
+2025_26,411,Nico O'Reilly,DEF,Man City,5.3,19,false,416,false
+2025_26,412,Vitor de Oliveira Nunes dos Reis,DEF,Man City,5.0,19,false,0,true
+2025_26,413,Omar Marmoush,MID,Man City,8.3,19,false,22,true
+2025_26,414,Phil Foden,MID,Man City,9.0,19,false,428,false
+2025_26,415,Sávio Moreira de Oliveira,MID,Man City,6.9,19,false,103,true
+2025_26,416,Bernardo Mota Veiga de Carvalho e Silva,MID,Man City,6.2,19,false,419,false
+2025_26,417,Rayan Cherki,MID,Man City,6.7,19,false,415,false
+2025_26,418,Jérémy Doku,MID,Man City,6.4,19,false,129,true
+2025_26,419,Jack Grealish,MID,Everton,6.5,19,false,276,false
+2025_26,420,İlkay Gündoğan,MID,Man City,6.3,19,false,0,true
+2025_26,421,Rodrigo 'Rodri' Hernandez Cascante,MID,Man City,6.3,19,false,45,true
+2025_26,422,Mateo Kovačić,MID,Man City,5.9,19,false,0,true
+2025_26,423,Nico González Iglesias,MID,Man City,5.9,19,false,381,false
+2025_26,424,Oscar Bobb,MID,Man City,5.1,19,false,0,true
+2025_26,425,Claudio Echeverri,MID,Man City,5.4,19,false,0,true
+2025_26,426,James McAtee,MID,Nott'm Forest,5.0,19,false,17,true
+2025_26,427,Tijjani Reijnders,MID,Man City,5.2,19,false,248,false
+2025_26,428,Sverre Nypan,MID,Man City,5.0,19,false,0,true
+2025_26,429,Kalvin Phillips,MID,Man City,4.8,19,false,0,true
+2025_26,430,Erling Haaland,FWD,Man City,15.1,19,false,428,false
+2025_26,431,Altay Bayındır,GK,Man Utd,4.8,19,false,0,true
+2025_26,432,André Onana,GK,Man Utd,4.9,19,false,0,true
+2025_26,433,Elyh Harrison,GK,Man Utd,4.0,19,false,0,true
+2025_26,434,Tom Heaton,GK,Man Utd,3.9,19,false,0,true
+2025_26,435,Dermot Mee,GK,Man Utd,3.9,19,false,0,true
+2025_26,436,Matthijs de Ligt,DEF,Man Utd,4.9,19,false,0,true
+2025_26,437,Lisandro Martínez,DEF,Man Utd,4.8,19,false,264,false
+2025_26,438,Noussair Mazraoui,DEF,Man Utd,4.9,19,false,68,true
+2025_26,439,Diego León Blanco,DEF,Man Utd,4.2,19,false,0,true
+2025_26,440,Diogo Dalot Teixeira,DEF,Man Utd,4.5,19,false,443,false
+2025_26,441,Patrick Dorgu,DEF,Man Utd,4.2,19,false,277,false
+2025_26,442,Harry Maguire,DEF,Man Utd,4.3,19,false,0,true
+2025_26,443,Luke Shaw,DEF,Man Utd,4.5,19,false,447,false
+2025_26,444,Leny Yoro,DEF,Man Utd,4.3,19,false,216,false
+2025_26,445,Harry Amass,DEF,Man Utd,4.0,19,false,0,true
+2025_26,446,Tyler Fredricson,DEF,Man Utd,3.8,19,false,2,true
+2025_26,447,Ayden Heaven,DEF,Man Utd,3.8,19,false,412,false
+2025_26,448,Tyrell Malacia,DEF,Man Utd,3.8,19,false,2,true
+2025_26,449,Bruno Borges Fernandes,MID,Man Utd,9.1,19,false,225,false
+2025_26,450,Matheus Santos Carneiro da Cunha,MID,Man Utd,8.1,19,false,450,false
+2025_26,451,Marcus Rashford,MID,Man Utd,7.0,19,false,0,true
+2025_26,452,Amad Diallo,MID,Man Utd,6.3,19,false,180,false
+2025_26,453,Alejandro Garnacho Ferreyra,MID,Chelsea,6.4,19,false,343,false
+2025_26,454,Antony dos Santos,MID,Man Utd,5.9,19,false,0,true
+2025_26,455,Mason Mount,MID,Man Utd,5.9,19,false,286,false
+2025_26,456,Jadon Sancho,MID,Aston Villa,5.8,19,false,106,true
+2025_26,457,Carlos Henrique Casimiro,MID,Man Utd,5.5,19,false,287,false
+2025_26,458,Kobbie Mainoo,MID,Man Utd,4.6,19,false,41,true
+2025_26,459,Manuel Ugarte Ribeiro,MID,Man Utd,4.7,19,false,236,false
+2025_26,460,Toby Collyer,MID,Man Utd,4.5,19,false,0,true
+2025_26,461,Jayce Fitzgerald,MID,Man Utd,4.4,19,false,0,true
+2025_26,462,Jack Fletcher,MID,Man Utd,4.3,19,false,107,true
+2025_26,463,Sékou Koné,MID,Man Utd,4.3,19,false,0,true
+2025_26,464,Jack Moorhouse,MID,Man Utd,4.5,19,false,0,true
+2025_26,465,Rasmus Højlund,FWD,Man Utd,6.3,19,false,0,true
+2025_26,466,Joshua Zirkzee,FWD,Man Utd,5.8,19,false,99,true
+2025_26,467,Chido Obi,FWD,Man Utd,4.2,19,false,0,true
+2025_26,468,Ethan Wheatley,FWD,Man Utd,4.5,19,false,0,true
+2025_26,469,Nick Pope,GK,Newcastle,5.1,19,false,90,true
+2025_26,470,Martin Dúbravka,GK,Burnley,4.0,19,false,450,false
+2025_26,471,Mark Gillespie,GK,Newcastle,3.9,19,false,0,true
+2025_26,472,Odysseas Vlachodimos,GK,Newcastle,4.0,19,false,0,true
+2025_26,473,Lewis Hall,DEF,Newcastle,5.2,19,false,387,false
+2025_26,474,Fabian Schär,DEF,Newcastle,5.3,19,false,408,false
+2025_26,475,Sven Botman,DEF,Newcastle,4.9,19,false,0,true
+2025_26,476,Dan Burn,DEF,Newcastle,5.1,19,false,103,true
+2025_26,477,Tino Livramento,DEF,Newcastle,4.9,19,false,180,false
+2025_26,478,Kieran Trippier,DEF,Newcastle,4.9,19,false,0,true
+2025_26,479,Emil Krafth,DEF,Newcastle,4.3,19,false,0,true
+2025_26,480,Jamaal Lascelles,DEF,Newcastle,4.3,19,false,0,true
+2025_26,481,Alex Murphy,DEF,Newcastle,3.8,19,false,0,true
+2025_26,482,Harrison Ashby,DEF,Newcastle,3.9,19,false,0,true
+2025_26,483,Miodrag Pivaš,DEF,Newcastle,3.8,19,false,0,true
+2025_26,484,Matt Targett,DEF,Newcastle,4.0,19,false,0,true
+2025_26,485,Anthony Gordon,MID,Newcastle,7.4,19,false,371,false
+2025_26,486,Anthony Elanga,MID,Newcastle,6.5,19,false,165,true
+2025_26,487,Harvey Barnes,MID,Newcastle,6.1,19,false,142,true
+2025_26,488,Bruno Guimarães Rodriguez Moura,MID,Newcastle,7.0,19,false,450,false
+2025_26,489,Jacob Murphy,MID,Newcastle,6.0,19,false,188,false
+2025_26,490,Joelinton Cássio Apolinário de Lira,MID,Newcastle,5.9,19,false,128,true
+2025_26,491,Sandro Tonali,MID,Newcastle,5.3,19,false,315,false
+2025_26,492,Antoñito Cordero Campillo,MID,Newcastle,4.9,19,false,0,true
+2025_26,493,Sean Longstaff,MID,Leeds,4.8,19,false,0,true
+2025_26,494,Joe Willock,MID,Newcastle,5.0,19,false,108,true
+2025_26,495,Isaac Hayden,MID,Newcastle,4.5,19,false,0,true
+2025_26,496,Garang Kuol,MID,Newcastle,4.4,19,false,0,true
+2025_26,497,Lewis Miley,MID,Newcastle,4.5,19,false,387,false
+2025_26,498,Joe White,MID,Newcastle,4.5,19,false,0,true
+2025_26,499,Alexander Isak,FWD,Liverpool,10.3,19,false,32,true
+2025_26,500,William Osula,FWD,Newcastle,5.4,19,false,0,true
+2025_26,501,Sean Neave,FWD,Newcastle,4.3,19,false,0,true
+2025_26,502,Matz Sels,GK,Nott'm Forest,4.6,19,false,90,true
+2025_26,503,Carlos Miguel dos Santos Pereira,GK,Nott'm Forest,4.0,19,false,0,true
+2025_26,504,Matt Turner,GK,Nott'm Forest,4.0,19,false,0,true
+2025_26,505,Nikola Milenković,DEF,Nott'm Forest,5.1,19,false,450,false
+2025_26,506,Murillo Costa dos Santos,DEF,Nott'm Forest,5.2,19,false,360,false
+2025_26,507,Ola Aina,DEF,Nott'm Forest,4.7,19,false,0,true
+2025_26,508,Neco Williams,DEF,Nott'm Forest,4.7,19,false,450,false
+2025_26,509,David Mota Veiga Teixeira do Carmo,DEF,Nott'm Forest,4.5,19,false,0,true
+2025_26,510,Jair Paula da Cunha Filho,DEF,Nott'm Forest,4.3,19,false,0,true
+2025_26,511,Felipe Rodrigues da Silva,DEF,Nott'm Forest,4.3,19,false,90,true
+2025_26,512,Omar Richards,DEF,Nott'm Forest,4.5,19,false,0,true
+2025_26,513,Zach Abbott,DEF,Nott'm Forest,3.8,19,false,45,true
+2025_26,514,Willy Boly,DEF,Nott'm Forest,3.8,19,false,0,true
+2025_26,515,Morgan Gibbs-White,MID,Nott'm Forest,7.3,19,false,432,false
+2025_26,516,Callum Hudson-Odoi,MID,Nott'm Forest,5.7,19,false,389,false
+2025_26,517,Elliot Anderson,MID,Nott'm Forest,5.3,19,false,450,false
+2025_26,518,João Pedro Ferreira da Silva,MID,Nott'm Forest,5.4,19,false,0,true
+2025_26,519,Nicolás Domínguez,MID,Nott'm Forest,5.0,19,false,176,true
+2025_26,520,Lewis O'Brien,MID,Nott'm Forest,5.0,19,false,0,true
+2025_26,521,Ibrahim Sangaré,MID,Nott'm Forest,4.9,19,false,135,true
+2025_26,522,Ryan Yates,MID,Nott'm Forest,4.7,19,false,16,true
+2025_26,523,Eric da Silva Moreira,MID,Nott'm Forest,4.5,19,false,0,true
+2025_26,524,Marko Stamenić,MID,Nott'm Forest,4.5,19,false,0,true
+2025_26,525,Chris Wood,FWD,Nott'm Forest,7.2,19,false,0,true
+2025_26,526,Igor Jesus Maciel da Cruz,FWD,Nott'm Forest,5.8,19,false,396,false
+2025_26,527,Taiwo Awoniyi,FWD,Nott'm Forest,5.2,19,false,49,true
+2025_26,528,Anthony Patterson,GK,Sunderland,4.2,19,false,0,true
+2025_26,529,Simon Moore,GK,Sunderland,3.9,19,false,0,true
+2025_26,530,Blondy Nna Noukeu,GK,Sunderland,3.9,19,false,0,true
+2025_26,531,Daniel Ballard,DEF,Sunderland,4.7,19,false,270,false
+2025_26,532,Trai Hume,DEF,Sunderland,4.5,19,false,377,false
+2025_26,533,Aji Alese,DEF,Sunderland,4.0,19,false,0,true
+2025_26,534,Joe Anderson,DEF,Sunderland,3.9,19,false,0,true
+2025_26,535,Dennis Cirkin,DEF,Sunderland,4.0,19,false,180,false
+2025_26,536,Leo Fuhr Hjelde,DEF,Sunderland,4.0,19,false,0,true
+2025_26,537,Niall Huggins,DEF,Sunderland,4.0,19,false,0,true
+2025_26,538,Zak Johnson,DEF,Sunderland,3.9,19,false,0,true
+2025_26,539,Luke O'Nien,DEF,Sunderland,4.0,19,false,3,true
+2025_26,540,Timothée Pembélé,DEF,Sunderland,3.9,19,false,0,true
+2025_26,541,Reinildo Mandava,DEF,Sunderland,3.9,19,false,90,true
+2025_26,542,Jenson Seelt,DEF,Sunderland,4.0,19,false,0,true
+2025_26,543,Simon Adingra,MID,Sunderland,4.9,19,false,235,false
+2025_26,544,Habib Diarra,MID,Sunderland,5.3,19,false,26,true
+2025_26,545,Patrick Roberts,MID,Sunderland,5.4,19,false,0,true
+2025_26,546,Milan Aleksić,MID,Sunderland,4.9,19,false,0,true
+2025_26,547,Enzo Le Fée,MID,Sunderland,4.9,19,false,450,false
+2025_26,548,Romaine Mundle,MID,Sunderland,4.9,19,false,74,true
+2025_26,549,Dan Neil,MID,Sunderland,4.8,19,false,0,true
+2025_26,550,Ian Poveda-Ocampo,MID,Sunderland,4.8,19,false,0,true
+2025_26,551,Chris Rigg,MID,Sunderland,4.7,19,false,130,true
+2025_26,552,Noah Sadiki,MID,Sunderland,5.0,19,false,161,true
+2025_26,553,Chemsdine Talbi,MID,Sunderland,4.9,19,false,116,true
+2025_26,554,Abdoullah Ba,MID,Sunderland,4.3,19,false,0,true
+2025_26,555,Alan Browne,MID,Sunderland,4.5,19,false,0,true
+2025_26,556,Pierre Ekwah Elimby,MID,Sunderland,4.5,19,false,0,true
+2025_26,557,Harrison Jones,MID,Sunderland,4.3,19,false,0,true
+2025_26,558,Jay Matete,MID,Sunderland,4.3,19,false,0,true
+2025_26,559,Nectarios Triantis,MID,Sunderland,4.4,19,false,0,true
+2025_26,560,Wilson Isidor,FWD,Sunderland,5.4,19,false,147,true
+2025_26,561,Eliezer Mayenda Dossou,FWD,Sunderland,5.2,19,false,112,true
+2025_26,562,Ahmed Abdullahi,FWD,Sunderland,4.3,19,false,0,true
+2025_26,563,Luís Hemir Silva Semedo,FWD,Sunderland,4.4,19,false,0,true
+2025_26,564,Nazarii Rusyn,FWD,Sunderland,4.4,19,false,0,true
+2025_26,565,Guglielmo Vicario,GK,Spurs,4.8,19,false,450,false
+2025_26,566,Brandon Austin,GK,Spurs,3.9,19,false,0,true
+2025_26,567,Antonín Kinský,GK,Spurs,3.9,19,false,0,true
+2025_26,568,Pedro Porro Sauceda,DEF,Spurs,5.2,19,false,450,false
+2025_26,569,Cristian Romero,DEF,Spurs,5.0,19,false,350,false
+2025_26,570,Kevin Danso,DEF,Spurs,4.2,19,false,99,true
+2025_26,571,Ben Davies,DEF,Spurs,4.3,19,false,31,true
+2025_26,572,Radu Drăgușin,DEF,Spurs,4.5,19,false,5,true
+2025_26,573,Djed Spence,DEF,Spurs,4.3,19,false,418,false
+2025_26,574,Destiny Udogie,DEF,Spurs,4.3,19,false,0,true
+2025_26,575,Micky van de Ven,DEF,Spurs,4.5,19,false,450,false
+2025_26,576,Ashley Phillips,DEF,Spurs,4.0,19,false,0,true
+2025_26,577,Takai Kōta,DEF,Spurs,4.0,19,false,0,true
+2025_26,578,Luka Vušković,DEF,Spurs,3.9,19,false,0,true
+2025_26,579,Son Heung-min,MID,Spurs,8.5,19,false,0,true
+2025_26,580,Brennan Johnson,MID,Spurs,6.5,19,false,47,true
+2025_26,581,James Maddison,MID,Spurs,6.8,19,false,0,true
+2025_26,582,Mohammed Kudus,MID,Spurs,6.4,19,false,389,false
+2025_26,583,Dejan Kulusevski,MID,Spurs,6.4,19,false,0,true
+2025_26,584,Mathys Tel,MID,Spurs,6.2,19,false,20,true
+2025_26,585,Rodrigo Bentancur,MID,Spurs,5.3,19,false,392,false
+2025_26,586,Lucas Bergvall,MID,Spurs,5.3,19,false,163,true
+2025_26,587,Yves Bissouma,MID,Spurs,5.2,19,false,0,true
+2025_26,588,Wilson Odobert,MID,Spurs,5.3,19,false,128,true
+2025_26,589,Manor Solomon,MID,Spurs,5.4,19,false,0,true
+2025_26,590,Bryan Gil Salvatierra,MID,Spurs,4.9,19,false,0,true
+2025_26,591,Archie Gray,MID,Spurs,4.8,19,false,392,false
+2025_26,592,Mikey Moore,MID,Spurs,5.0,19,false,0,true
+2025_26,593,Pape Matar Sarr,MID,Spurs,4.5,19,false,10,true
+2025_26,594,Yang Min-hyeok,MID,Spurs,4.5,19,false,0,true
+2025_26,595,Callum Olusesi,MID,Spurs,4.3,19,false,0,true
+2025_26,596,Dominic Solanke-Mitchell,FWD,Spurs,7.2,19,false,0,true
+2025_26,597,Richarlison de Andrade,FWD,Spurs,6.4,19,false,370,false
+2025_26,598,Will Lankshear,FWD,Spurs,4.5,19,false,0,true
+2025_26,599,Dane Scarlett,FWD,Spurs,4.3,19,false,0,true
+2025_26,600,Alphonse Areola,GK,West Ham,4.3,19,false,450,false
+2025_26,601,Wes Foderingham,GK,West Ham,4.0,19,false,0,true
+2025_26,602,Krisztián Hegyi,GK,West Ham,3.9,19,false,0,true
+2025_26,603,El Hadji Malick Diouf,DEF,West Ham,4.0,19,false,172,true
+2025_26,604,Emerson Palmieri dos Santos,DEF,West Ham,4.4,19,false,0,true
+2025_26,605,Maximilian Kilman,DEF,West Ham,4.2,19,false,360,false
+2025_26,606,Konstantinos Mavropanos,DEF,West Ham,4.4,19,false,236,false
+2025_26,607,Nayef Aguerd,DEF,West Ham,4.4,19,false,0,true
+2025_26,608,Ollie Scarles,DEF,West Ham,4.3,19,false,243,false
+2025_26,609,Jean-Clair Todibo,DEF,West Ham,4.3,19,false,405,false
+2025_26,610,Aaron Wan-Bissaka,DEF,West Ham,4.2,19,false,180,false
+2025_26,611,Kaelan Casey,DEF,West Ham,4.0,19,false,0,true
+2025_26,612,Lucas Tolentino Coelho de Lima,MID,West Ham,5.9,19,false,409,false
+2025_26,613,Tomáš Souček,MID,West Ham,5.7,19,false,37,true
+2025_26,614,James Ward-Prowse,MID,West Ham,5.6,19,false,0,true
+2025_26,615,Crysencio Summerville,MID,West Ham,5.5,19,false,318,false
+2025_26,616,Edson Álvarez Velázquez,MID,West Ham,4.9,19,false,0,true
+2025_26,617,Maxwel Cornet,MID,West Ham,4.9,19,false,0,true
+2025_26,618,Guido Rodríguez,MID,West Ham,4.8,19,false,75,true
+2025_26,619,Luis Guilherme Lira dos Santos,MID,West Ham,4.9,19,false,0,true
+2025_26,620,George Earthy,MID,West Ham,4.5,19,false,8,true
+2025_26,621,Andy Irving,MID,West Ham,4.3,19,false,0,true
+2025_26,622,Lewis Orford,MID,West Ham,4.4,19,false,0,true
+2025_26,623,Freddie Potts,MID,West Ham,4.4,19,false,371,false
+2025_26,624,Jarrod Bowen,FWD,West Ham,7.6,19,false,450,false
+2025_26,625,Niclas Füllkrug,FWD,West Ham,5.6,19,false,0,true
+2025_26,626,Callum Marshall,FWD,West Ham,4.3,19,false,0,true
+2025_26,627,Sam Johnstone,GK,Wolves,4.4,19,false,180,false
+2025_26,628,José Malheiro de Sá,GK,Wolves,4.2,19,false,270,false
+2025_26,629,Daniel Bentley,GK,Wolves,3.9,19,false,0,true
+2025_26,630,Tom King,GK,Everton,3.9,19,false,0,true
+2025_26,631,Emmanuel Agbadou,DEF,Wolves,4.3,19,false,180,false
+2025_26,632,Matt Doherty,DEF,Wolves,4.4,19,false,308,false
+2025_26,633,Hugo Bueno López,DEF,Wolves,4.3,19,false,171,true
+2025_26,634,Yerson Mosquera Valdelamar,DEF,Wolves,4.3,19,false,348,false
+2025_26,635,Rodrigo Martins Gomes,DEF,Wolves,4.4,19,false,0,true
+2025_26,636,Santiago Ignacio Bueno,DEF,Wolves,4.4,19,false,180,false
+2025_26,637,Toti Gomes,DEF,Wolves,4.2,19,false,154,true
+2025_26,638,Ki-Jana Hoever,DEF,Wolves,3.8,19,false,165,true
+2025_26,639,Bastien Meupiyou Menadjou,DEF,Wolves,4.0,19,false,0,true
+2025_26,640,Pedro Cardoso de Lima,DEF,Wolves,4.0,19,false,0,true
+2025_26,641,Alfie Pond,DEF,Wolves,3.9,19,false,0,true
+2025_26,642,Hwang Hee-chan,MID,Wolves,5.6,19,false,316,false
+2025_26,643,André Trindade da Costa Neto,MID,Wolves,5.3,19,false,360,false
+2025_26,644,Jean-Ricner Bellegarde,MID,Wolves,5.2,19,false,53,true
+2025_26,645,Fer López González,MID,Wolves,5.2,19,false,112,true
+2025_26,646,João Victor Gomes da Silva,MID,Wolves,5.3,19,false,360,false
+2025_26,647,Gonçalo Manuel Ganchinho Guedes,MID,Wolves,5.5,19,false,0,true
+2025_26,648,Marshall Munetsi,MID,Wolves,5.3,19,false,0,true
+2025_26,649,Boubacar Traoré,MID,Wolves,5.0,19,false,0,true
+2025_26,650,Tawanda Chirewa,MID,Wolves,4.3,19,false,0,true
+2025_26,651,Tom Edozie,MID,Wolves,4.3,19,false,0,true
+2025_26,652,Enso González Medina,MID,Wolves,4.3,19,false,0,true
+2025_26,653,Joe Hodge,MID,Wolves,4.5,19,false,0,true
+2025_26,654,Jørgen Strand Larsen,FWD,Wolves,6.1,19,false,280,false
+2025_26,655,Fábio Soares Silva,FWD,Wolves,4.9,19,false,0,true
+2025_26,656,Saša Kalajdžić,FWD,Wolves,4.9,19,false,0,true
+2025_26,657,Leon Chiwome,FWD,Wolves,4.4,19,false,0,true
+2025_26,658,Nathan Fraser,FWD,Wolves,4.3,19,false,0,true
+2025_26,659,Kyle Walker-Peters,DEF,West Ham,4.2,19,false,262,false
+2025_26,660,Anton Stach,MID,Leeds,4.9,19,false,450,false
+2025_26,661,Hugo Ekitiké,FWD,Liverpool,9.1,19,false,425,false
+2025_26,662,Cristhian Mosquera,DEF,Arsenal,5.4,19,false,0,true
+2025_26,663,Jhon Arias,MID,Wolves,4.9,19,false,181,false
+2025_26,664,Benjamin Lecomte,GK,Fulham,3.9,19,false,0,true
+2025_26,665,Lucas Estella Perri,GK,Leeds,4.5,19,false,450,false
+2025_26,666,Viktor Gyökeres,FWD,Arsenal,8.8,19,false,335,false
+2025_26,667,Adam Aznou,DEF,Everton,4.2,19,false,0,true
+2025_26,668,Granit Xhaka,MID,Sunderland,5.2,19,false,432,false
+2025_26,669,Dan Ndoye,MID,Nott'm Forest,5.5,19,false,46,true
+2025_26,670,Robin Roefs,GK,Sunderland,4.8,19,false,450,false
+2025_26,671,Callum Wilson,FWD,West Ham,5.8,19,false,134,true
+2025_26,672,Jorrel Hato,DEF,Chelsea,4.6,19,false,0,true
+2025_26,673,João Maria Lobo Alves Palhares Costa Palhinha Gonçalves,MID,Spurs,5.5,19,false,181,false
+2025_26,674,Aaron Ramsdale,GK,Newcastle,4.8,19,false,360,false
+2025_26,675,Angus Gunn,GK,Nott'm Forest,4.0,19,false,0,true
+2025_26,676,Lesley Ugochukwu,MID,Burnley,5.0,19,false,430,false
+2025_26,677,Evann Guessand,MID,Aston Villa,6.2,19,false,6,true
+2025_26,678,Arthur Masuaku,DEF,Sunderland,3.9,19,false,0,true
+2025_26,679,Mads Hermansen,GK,West Ham,4.3,19,false,0,true
+2025_26,680,Armando Broja,FWD,Burnley,5.2,19,false,377,false
+2025_26,681,Benjamin Sesko,FWD,Man Utd,7.2,19,false,242,false
+2025_26,682,David Møller Wolfe,DEF,Wolves,4.3,19,false,299,false
+2025_26,683,Omar Alderete,DEF,Sunderland,4.0,19,false,450,false
+2025_26,684,Malick Thiaw,DEF,Newcastle,5.0,19,false,450,false
+2025_26,685,Bafodé Diakité,DEF,Bournemouth,4.4,19,false,315,false
+2025_26,686,Rio Ngumoha,MID,Liverpool,4.3,19,false,6,true
+2025_26,687,Remy Rees-Dottin,MID,Bournemouth,4.4,19,false,0,true
+2025_26,688,James Wright,GK,Aston Villa,3.9,19,false,0,true
+2025_26,689,Seung-Soo Park,MID,Newcastle,4.4,19,false,0,true
+2025_26,690,Rio Cardines,MID,Crystal Palace,4.4,19,false,0,true
+2025_26,691,Dominic Calvert-Lewin,FWD,Leeds,5.8,19,false,370,false
+2025_26,692,Giovanni Leoni,DEF,Liverpool,4.9,19,false,0,true
+2025_26,693,Omari Hutchinson,MID,Nott'm Forest,5.4,19,false,450,false
+2025_26,694,Nordi Mukiele,DEF,Sunderland,4.2,19,false,450,false
+2025_26,695,Jackson Tchatchoua,DEF,Wolves,4.4,19,false,144,true
+2025_26,696,Arnaud Kalimuendo,FWD,Nott'm Forest,6.0,19,false,1,true
+2025_26,697,Amine Adli,MID,Bournemouth,5.4,19,false,35,true
+2025_26,698,Noah Okafor,MID,Leeds,5.5,19,false,322,false
+2025_26,699,Douglas Luiz Soares de Paulo,MID,Nott'm Forest,4.9,19,false,122,true
+2025_26,700,Max Dowman,MID,Arsenal,4.3,19,false,0,true
+2025_26,701,Triston Rowe,DEF,Aston Villa,4.0,19,false,0,true
+2025_26,702,Bradley Burrowes,MID,Aston Villa,4.4,19,false,0,true
+2025_26,703,Sam Proctor,GK,Aston Villa,3.9,19,false,0,true
+2025_26,704,Tyler Onyango,MID,Everton,4.5,19,false,0,true
+2025_26,705,Elijah Campbell,DEF,Everton,3.9,19,false,0,true
+2025_26,706,James Justin,DEF,Leeds,3.9,19,false,101,true
+2025_26,707,Tyler Dibling,MID,Everton,5.3,19,false,202,false
+2025_26,708,Mateus Gonçalo Espanha Fernandes,MID,West Ham,5.5,19,false,429,false
+2025_26,709,Ladislav Krejcí,DEF,Wolves,4.5,19,false,439,false
+2025_26,710,Travis Patterson,DEF,Aston Villa,3.9,19,false,0,true
+2025_26,711,Andre Harriman-Annous,MID,Arsenal,4.5,19,false,0,true
+2025_26,712,Yéremy Pino Santos,MID,Crystal Palace,5.8,19,false,422,false
+2025_26,713,Álex Jiménez Sánchez,DEF,Bournemouth,4.5,19,false,433,false
+2025_26,714,Nick Woltemade,FWD,Newcastle,7.4,19,false,296,false
+2025_26,715,John Victor Maciel Furtado,GK,Nott'm Forest,4.0,19,false,360,false
+2025_26,716,Nicolò Savona,DEF,Nott'm Forest,4.5,19,false,305,false
+2025_26,717,Xavi Simons,MID,Spurs,6.5,19,false,212,false
+2025_26,718,Soungoutou Magassa,MID,West Ham,5.0,19,false,341,false
+2025_26,719,Victor Lindelöf,DEF,Aston Villa,4.5,19,false,364,false
+2025_26,720,Tolu Arokodare,FWD,Wolves,5.4,19,false,204,false
+2025_26,721,Veljko Milosavljevic,DEF,Bournemouth,4.4,19,false,0,true
+2025_26,722,Florentino Ibrain Morris Luís,MID,Burnley,5.0,19,false,249,false
+2025_26,723,Jaydee Canvot,DEF,Crystal Palace,4.5,19,false,46,true
+2025_26,724,Lutsharel Geertruida,DEF,Sunderland,4.5,19,false,360,false
+2025_26,725,Piero Hincapié,DEF,Arsenal,5.5,19,false,450,false
+2025_26,726,Randal Kolo Muani,FWD,Spurs,6.9,19,false,316,false
+2025_26,727,Samuel Chukwueze,MID,Fulham,5.3,19,false,165,true
+2025_26,728,Merlin Röhl,MID,Everton,5.0,19,false,126,true
+2025_26,729,Luis Eduardo Soares da Silva,DEF,Nott'm Forest,4.5,19,false,0,true
+2025_26,730,Brian Brobbey,FWD,Sunderland,5.5,19,false,298,false
+2025_26,731,Kevin Santos Lopes de Macedo,MID,Fulham,5.8,19,false,251,false
+2025_26,732,Christantus Uche,FWD,Crystal Palace,5.5,19,false,71,true
+2025_26,733,Senne Lammens,GK,Man Utd,5.0,19,false,450,false
+2025_26,734,Dilane Bakwa,MID,Nott'm Forest,5.9,19,false,16,true
+2025_26,735,Bertrand Traoré,MID,Sunderland,5.5,19,false,124,true
+2025_26,736,Gianluigi Donnarumma,GK,Man City,5.7,19,false,450,false
+2025_26,737,Jonah Kusi-Asare,FWD,Fulham,4.5,19,false,5,true
+2025_26,738,Lukasz Fabianski,GK,West Ham,4.5,19,false,0,true
+2025_26,739,Divine Mukasa,MID,Man City,4.4,19,false,15,true
+2025_26,740,Stephen Mfuni,DEF,Man City,3.9,19,false,0,true
+2025_26,741,Harry Gray,FWD,Leeds,4.5,19,false,0,true
+2025_26,742,Ryan McAidoo,MID,Man City,4.5,19,false,0,true
+2025_26,743,Landon Emenalo,MID,Chelsea,4.5,19,false,0,true
+2025_26,744,Nehemiah Oriola,MID,Brighton,4.5,19,false,0,true
+2025_26,745,Jun'ai Byfield,DEF,Spurs,4.0,19,false,0,true
+2025_26,746,Kieran Morrison,MID,Liverpool,4.5,19,false,0,true
+2025_26,747,Ezra Mayers,DEF,West Ham,4.0,19,false,40,true
+2025_26,748,Josh Dasilva,MID,Brentford,4.9,19,false,0,true
+2025_26,749,Mateus Mané,FWD,Wolves,4.5,19,false,229,false
+2025_26,750,James Rowswell,DEF,Spurs,4.0,19,false,0,true
+2025_26,751,Yusuf Akhamrich,MID,Spurs,4.5,19,false,0,true
+2025_26,752,Airidas Golambeckis,DEF,West Ham,4.0,19,false,0,true
+2025_26,753,John Ruddy,GK,Newcastle,4.0,19,false,0,true
+2025_26,754,George Hemmings,MID,Aston Villa,4.5,19,false,8,true
+2025_26,755,Shea Lacey,MID,Man Utd,4.5,19,false,6,true
+2025_26,756,Malcom DaCosta,MID,Bournemouth,4.5,19,false,0,true
+2025_26,757,Ronnie Hollingshead,GK,Aston Villa,4.0,19,false,0,true
+2025_26,758,Mohamadou Kanté,MID,West Ham,4.5,19,false,9,true
+2025_26,759,Marli Salmon,DEF,Arsenal,4.0,19,false,0,true
+2025_26,760,Wellity Lucky,DEF,Liverpool,4.0,19,false,0,true
+2025_26,761,Freddie Simmonds,DEF,Brighton,4.0,19,false,0,true
+2025_26,762,Joél Drakes-Thomas,MID,Crystal Palace,4.5,19,false,4,true
+2025_26,763,Charlie Gray,MID,Man City,4.5,19,false,0,true
+2025_26,764,Reigan Heskey,MID,Man City,4.5,19,false,0,true
+2025_26,765,Leo Shahar,DEF,Newcastle,4.0,19,false,0,true
+2025_26,766,Saheed Olagunju,DEF,Wolves,4.0,19,false,0,true
+2025_26,767,Luke Rawlings,MID,Wolves,4.5,19,false,0,true
+2025_26,768,Leon Routh,DEF,Aston Villa,4.0,19,false,0,true
+2025_26,769,Bendito Mantato,MID,Man Utd,4.5,19,false,15,true
+2025_26,770,Seth Ridgeon,MID,Fulham,4.5,19,false,0,true
+2025_26,771,Tyler Fletcher,MID,Man Utd,4.5,19,false,0,true
+2025_26,772,Sam Alabi,MID,Newcastle,4.5,19,false,0,true
+2025_26,773,Dean Benamar,DEF,Crystal Palace,4.0,19,false,0,true
+2025_26,774,Jenson Jones,DEF,Sunderland,4.0,19,false,0,true
+2025_26,775,Tymur Tutierov,MID,Sunderland,4.5,19,false,0,true
+2025_26,776,Oliver Pimlott,MID,Burnley,4.5,19,false,0,true
+2025_26,777,Temple Ojinnaka,MID,Wolves,4.5,19,false,0,true
+2025_26,778,Ethan Sutherland,MID,Wolves,4.5,19,false,0,true
+2025_26,779,Braiden Graham,FWD,Everton,4.5,19,false,0,true
+2025_26,780,Ben Casey,FWD,Crystal Palace,4.5,19,false,0,true

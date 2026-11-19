@@ -1,5 +1,8 @@
-# Preserve CSV fingerprints and reproducible demo bytes across Windows checkouts.
+# Preserve source and snapshot fingerprints across platforms.
 /data/raw/*.csv text eol=lf
-/demo/** text eol=lf
-/data/derived/demo/** text eol=lf
-/results/demo/** text eol=lf
+/data/derived/research_snapshot/** text eol=lf
+/app/** text eol=lf
+# Frozen archive bytes must survive checkout without newline conversion.
+/archive/** -text
+/archive/README.md text eol=lf
+/archive/manifest.json text eol=lf
