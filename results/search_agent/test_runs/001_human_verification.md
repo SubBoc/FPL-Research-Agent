@@ -11,15 +11,17 @@ record is retained, with a dated follow-up link appended.
 
 - The project owner reports: “I performed the verification. The output of the
   agent matches the data from the csv”.
-- Verification script, committed unchanged at the owner's requested location:
-  [pandas check (1st agent test).py](<../../../data/raw/pandas check (1st agent test).py>).
+- Current verification script:
+  [01_check_agent_season_points.py](../../../verification/01_check_agent_season_points.py).
+  The owner originally ran `data/raw/pandas check (1st agent test).py`; see
+  the relocation note below.
 - [Owner-provided console output](001_human_verification_stdout.txt), copied from
   the user's message; no fresh assistant execution is claimed.
 - [Original agent trace](../20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json),
   produced by `demo/run_search_agent.py`, using
   `ResearchTools.find_players` in `demo/search_tools.py`.
 - Raw input: `data/raw/fpl_25_26_all gw_merged.csv`.
-- Script SHA-256 at documentation time:
+- Original script SHA-256 before relocation:
   `3fde48d4b23074f4628498e13e2bc027d2db336f1628adf3b3c38e525362cb1e`.
 - CSV SHA-256 at documentation time:
   `0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d`.
@@ -77,9 +79,31 @@ no observed discrepancy for this case under these settings.
 With pandas installed, run from the repository root:
 
 ```powershell
-python "data/raw/pandas check (1st agent test).py"
+python verification/01_check_agent_season_points.py
 ```
 
-The script locates the CSV beside itself and only reads it. Preserve the script
-and CSV for this recorded run. Any later changes to scope or methodology should
+The script locates the CSV under `data/raw` relative to the repository root
+and only reads it. Preserve the script and CSV for this recorded run. Any later
+changes to scope or methodology should
 have their own dated test and evidence.
+
+
+## Script relocation — 2026-11-19
+
+At the owner's request, the verification script was moved to
+`verification/01_check_agent_season_points.py`. Its CSV path now resolves from
+the repository root, regardless of the launch directory. Only that path setup
+changed; calculation and validation logic are unchanged. The original location
+and original script hash above describe the file used for the owner's run.
+
+Codex reran the relocated script from outside the repository and compared its
+console output with the owner's saved output (ignoring whitespace formatting).
+The comparison passed. See [relocation rerun output](001_relocated_script_stdout.txt),
+produced by `verification/01_check_agent_season_points.py`. This rerun is an
+automated regression check, separate from the earlier human-executed check.
+Runtime: Python 3.12.14; pandas version recorded below.
+Both raw CSV files and the owner's original console record retained their
+pre-relocation SHA-256 hashes.
+
+Relocated script SHA-256 (working-file bytes): `beabb76d2f8fe4bcf841d8aa24ee8942fbed74d64bb53d6168e8aac8d3b0f401`.
+Pandas version for the relocation rerun: `3.0.1`.
