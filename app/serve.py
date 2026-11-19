@@ -14,7 +14,7 @@ from search_tools import ResearchTools
 def evidence_for(filename):
     if not re.fullmatch(r'\d{8}-\d{6}-[0-9a-f]{32}\.json', filename):
         raise ValueError('Invalid trace filename')
-    trace = json.loads((ROOT / 'results/search_agent' / filename).read_text(encoding='utf-8'))
+    trace = json.loads((ROOT / 'results/search_agent/v2/traces' / filename).read_text(encoding='utf-8'))
     steps = []
     for step in trace.get('steps', []):
         models = []

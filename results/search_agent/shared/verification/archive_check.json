@@ -1,0 +1,45 @@
+{
+  "producer": "verification/shared/check_archive.py",
+  "source_commit": "8a606b1e8823bca3ec02f60c5a57f14d463021c4",
+  "archive_hashes_match": true,
+  "preserved_history_cutoff_gw": 19,
+  "checks": [
+    {
+      "command": [
+        "src/10_checks.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "demo/prepare_demo.py",
+        "--check"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "demo/serve_demo.py",
+        "--check"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "demo/test_frontend.cjs"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "historical_statuses_unchanged": true,
+  "preexisting_nonpassing_historical_statuses": {
+    "V-005": "RED",
+    "D1": "UNVERIFIED",
+    "D2": "UNVERIFIED",
+    "D3": "UNVERIFIED",
+    "M1": "UNVERIFIED",
+    "V-002": "UNVERIFIED",
+    "V-012": "UNVERIFIED"
+  },
+  "interpretation": "Archive integrity and runtime regression checks; not a new human verification or a fix for prior agent failures."
+}

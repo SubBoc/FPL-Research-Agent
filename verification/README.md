@@ -1,14 +1,17 @@
-# Verification scripts
+# Verification scripts by prototype version
 
-Keep code for checking reported results here. Original CSV inputs live in
-`data/raw`; saved outputs and verification notes live under `results`.
-
-With pandas installed, run from the repository root:
+- [V1](v1/README.md): owner-executed pandas check of the original season-points test.
+- [V2](v2/README.md): current status and future checks of the simplified agent.
+- `shared/check_archive.py`: verifies frozen archived bytes and recreates the
+  old checks in an isolated temporary directory. Requires pandas and Node.js.
 
 ```powershell
-python verification/01_check_agent_season_points.py
+python verification/v1/01_check_agent_season_points.py
+python verification/shared/check_archive.py
 ```
 
-This script reads the original season CSV using a path resolved from its own
-location. The first search-agent test and its verification evidence are recorded
-in [the test record](../results/search_agent/test_runs/001_human_verification.md).
+Raw inputs stay in `data/raw/`. Evidence lives in
+[results/search_agent](../results/search_agent/README.md), grouped by prototype.
+V1 calculations have not been independently verified a second time merely by
+reorganising folders. Automatic regression checks do not establish that V2
+correctly follows every natural-language request.

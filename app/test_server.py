@@ -16,7 +16,7 @@ class ServerTests(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         self.trace = '20261119-000000-' + 'a' * 32 + '.json'
-        path = self.root / 'results/search_agent' / self.trace
+        path = self.root / 'results/search_agent/v2/traces' / self.trace
         path.parent.mkdir(parents=True)
         path.write_text(json.dumps({'snapshot':{'is_live':False},'steps':[
             {'action':{'tool':'find_players','arguments':{}},

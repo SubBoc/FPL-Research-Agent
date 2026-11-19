@@ -13,12 +13,12 @@ import subprocess
 import sys
 import tempfile
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
     manifest = json.loads((ROOT/'archive/manifest.json').read_text(encoding='utf-8'))
-    report = {'producer':'verification/check_archive.py',
+    report = {'producer':'verification/shared/check_archive.py',
               'source_commit':manifest['source_commit'], 'archive_hashes_match':True,
               'preserved_history_cutoff_gw':19,'checks':[]}
     with tempfile.TemporaryDirectory(prefix='touchline-archive-') as folder:
@@ -62,7 +62,9 @@ def main():
         report['preexisting_nonpassing_historical_statuses']={
             key:value for key,value in observed.items() if value not in ('GREEN','VERIFIED')}
     report['interpretation']='Archive integrity and runtime regression checks; not a new human verification or a fix for prior agent failures.'
-    (ROOT/'results/search_agent/reorganisation_check.json').write_text(
+    output = ROOT/'results/search_agent/shared/verification/archive_check.json'
+    output.parent.mkdir(parents=True,exist_ok=True)
+    output.write_text(
         json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print('Archive fingerprints and historical statuses match the preserved baseline.')
 

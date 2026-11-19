@@ -29,7 +29,7 @@ python app/run_search_agent.py "Find three midfielders at most £6m by recent po
 - [Current specification](agent_spec.md): scope, tools, defaults and limitations.
 - [Configuration](app/config.json): preserved GW19 cutoff and data fingerprints.
 - [Executed model instructions](app/run_search_agent.py): the `POLICY` string.
-- [User test records](results/search_agent/test_runs/): verification and failures.
+- [User test records](results/search_agent/v1/test_runs): verification and failures.
 - [Verification scripts](verification/README.md).
 - [Archive index](archive/README.md): retired transfer demo and historical study.
 
@@ -53,3 +53,6 @@ node --check app/web/app.js
 The app has no third-party Python dependency. For the separate owner verification
 script, install the optional requirements in `requirements-verification.txt`.
 The archived study retains its original dependency specification and evidence.
+
+
+Prototype evidence is separated into V1 and V2 in [the evidence index](results/search_agent/README.md). The active app is V2; the richer retired transfer interface is V1. Raw datasets are shared, and the GW19 cutoff and interval limitations are unchanged.

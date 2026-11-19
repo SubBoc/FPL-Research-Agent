@@ -3,7 +3,7 @@
 Owner request: archive retired work, simplify the transfer-oriented frontend and
 push the completed changes. Clarification: the owner explicitly deferred
 full-season access and requested that the Xhaka interval failure be recorded
-before changing data scope. The [new failure record](test_runs/003_first_ten_gameweeks.md)
+before changing data scope. The [new failure record](../v1/test_runs/003_first_ten_gameweeks.md)
 and its original trace are preserved.
 
 ## Decisions
@@ -11,9 +11,9 @@ and its original trace are preserved.
 - Active application: `app/`, with one question form, response and expandable
   tool evidence. The transfer pitch, squad editor, bank and transfer comparisons
   are retired from the active UI.
-- [Current specification](../../agent_spec.md) replaces the old future transfer
+- [Current specification](../../../agent_spec.md) replaces the old future transfer
   product proposal. The original proposal is preserved in the archive.
-- [Archive index](../../archive/README.md) and [manifest](../../archive/manifest.json)
+- [Archive index](../../../archive/README.md) and [manifest](../../../archive/manifest.json)
   explain the moves and retain original path/fingerprint provenance. Old study
   scripts, frozen plan, outputs, dependencies, mistakes and handoffs are kept as
   assessment evidence. Archive content is not rewritten into current requirements.
@@ -33,14 +33,14 @@ and its original trace are preserved.
   behaviour, HTTP handling and equality with saved tool observations.
   The replay checks use the existing recorded observations as regression
   expectations; they are not a new independent numerical verification.
-- [Archive check report](reorganisation_check.json), produced by
+- [Archive check report](verification/reorganisation_check.json), produced by
   `verification/check_archive.py`: archived hashes match; original historical
   check statuses and original demo checks match the preserved baseline in an
   isolated reconstructed layout. Existing RED/UNVERIFIED items are retained.
-- [Final active-app test output](cleanup_tests_stdout.txt) records the suite run
+- [Final active-app test output](verification/cleanup_tests_stdout.txt) records the suite run
   from the reorganised local repository.
 - `node --check app/web/app.js` checks JavaScript syntax.
-- [New frontend smoke trace](20261119-162049-55facfc9b8c548a5ba976c82915a5261.json),
+- [New frontend smoke trace](traces/20261119-162049-55facfc9b8c548a5ba976c82915a5261.json),
   produced by `app/run_search_agent.py`, records the real research request used
   to check the simplified form and evidence display. This is a development
   smoke test, not a held-out evaluation.

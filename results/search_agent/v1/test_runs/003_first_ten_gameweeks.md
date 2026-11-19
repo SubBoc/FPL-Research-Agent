@@ -10,7 +10,7 @@ Exact saved prompt:
 
 > Give an overview of Granit Xhaka's performance over the first 10 GWs
 
-Evidence: [original trace](../20261119-160325-e24ccc50601b4f8cbbf63e01e54459be.json),
+Evidence: [original trace](../traces/20261119-160325-e24ccc50601b4f8cbbf63e01e54459be.json),
 produced by the pre-cleanup `demo/run_search_agent.py` and its research tools.
 
 The owner reports that the agent returned GW10–19 rather than the requested

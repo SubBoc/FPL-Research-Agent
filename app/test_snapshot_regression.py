@@ -16,7 +16,7 @@ class SnapshotRegressionTests(unittest.TestCase):
                  '20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json',
                  '20261119-160325-e24ccc50601b4f8cbbf63e01e54459be.json')
         for name in names:
-            trace = json.loads((ROOT/'results/search_agent'/name).read_text(encoding='utf-8'))
+            trace = json.loads((ROOT/'results/search_agent/v1/traces'/name).read_text(encoding='utf-8'))
             for step in trace['steps']:
                 if not step.get('action'):
                     continue

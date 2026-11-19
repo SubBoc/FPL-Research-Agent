@@ -48,7 +48,7 @@ exposed. Statistics are deterministic; zero minutes give unavailable per-90
 values, and missing evidence is flagged. Exact player-fixture duplicates must
 not inflate totals; distinct double-gameweek fixtures are retained.
 
-The [test records](results/search_agent/test_runs/) preserve both successes and
+The [test records](results/search_agent/v1/test_runs) preserve both successes and
 failures. Human-executed pandas verification is under `verification/`. Existing
 development cases must not be relabelled as untouched final evaluation cases.
 Freeze separate final cases and grading criteria before tuning on them. Score
@@ -57,3 +57,6 @@ correctness, constraints, tool choices, grounding, clarification and limitations
 The archived historical study has its own frozen plan and verification status.
 Course-workflow comparisons and independent historical headline checks are not
 marked complete by the current search-agent tests.
+
+
+Prototype evidence is separated into V1 and V2 in [the evidence index](results/search_agent/README.md). The active app is V2; the richer retired transfer interface is V1. Raw datasets are shared, and the GW19 cutoff and interval limitations are unchanged.

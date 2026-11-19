@@ -12,9 +12,9 @@ requests or data recomputations were made for this documentation.
 
 ## Evidence and interpretation
 
-All traces were produced by [`demo/run_search_agent.py`](../../../archive/transfer_demo/demo/run_search_agent.py).
+All traces were produced by [`demo/run_search_agent.py`](../../../../archive/transfer_demo/demo/run_search_agent.py).
 Research-tool observations, where present, come from
-[`demo/search_tools.py`](../../../archive/transfer_demo/demo/search_tools.py). They record what the
+[`demo/search_tools.py`](../../../../archive/transfer_demo/demo/search_tools.py). They record what the
 implementation returned, not an independent numerical verification.
 
 The application requested model `auto`. Case 1 records `gpt-5.6-luna` for its
@@ -27,7 +27,7 @@ punctuation or whitespace omitted from the readable prompts below.
 The snapshot metadata in every trace identifies saved 2025/26 data before
 decision GW20, with GW19 the latest completed gameweek. Its supported metrics
 include `xgi_per90`. The source configuration is
-[`demo/scenario.json`](../../../archive/transfer_demo/demo/scenario.json). Raw-file coverage and the
+[`demo/scenario.json`](../../../../archive/transfer_demo/demo/scenario.json). Raw-file coverage and the
 history exposed to this agent are separate scopes.
 
 ## Case 1 — shortlist by xGI/90, then compare the top two
@@ -45,7 +45,7 @@ Owner's proposed explanation:
 > probably since data is not available using the csv files we have
 
 Evidence trace (identified by matching the saved prompt):
-[20261119-153104-7ccdb64d77f748f0abc1333ad6694209.json](../20261119-153104-7ccdb64d77f748f0abc1333ad6694209.json).
+[20261119-153104-7ccdb64d77f748f0abc1333ad6694209.json](../traces/20261119-153104-7ccdb64d77f748f0abc1333ad6694209.json).
 
 Observed sequence in that trace:
 
@@ -84,7 +84,7 @@ Reported response (matches the trace's final answer):
 > No eligible forwards were found at or below £1.0m. The search covered the five completed gameweeks before decision GW20 (GW15–19), required at least 180 minutes, and ranked by historical points per £m using prices before GW20. Prices are historical, not live; injury availability is unknown; statistics are descriptive, not forecasts.
 
 Evidence:
-[20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json](../20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json).
+[20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json](../traces/20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json).
 
 The trace records `find_players` with the requested FWD position and inclusive
 £1m cap, default points-per-million ranking, a five-gameweek window, a
@@ -117,7 +117,7 @@ Reported response (matches the trace's final answer):
 > Injury availability is unknown in this historical snapshot, so I cannot identify currently injured players.
 
 Evidence:
-[20261119-153710-bcf44ab9273b4c1fbbdd57b926b452d5.json](../20261119-153710-bcf44ab9273b4c1fbbdd57b926b452d5.json).
+[20261119-153710-bcf44ab9273b4c1fbbdd57b926b452d5.json](../traces/20261119-153710-bcf44ab9273b4c1fbbdd57b926b452d5.json).
 
 The trace records an answer without a research-tool action. Its snapshot
 metadata explicitly says injury availability is unknown.
@@ -141,7 +141,7 @@ Reported response (matches the trace's final answer):
 > The historical snapshot ends at GW19 (decision GW20), so GW38 data is unavailable. Would you like midfielders ranked by accumulated points through GW19 instead?
 
 Evidence:
-[20261119-153917-860848f418f1432093986b0498354408.json](../20261119-153917-860848f418f1432093986b0498354408.json).
+[20261119-153917-860848f418f1432093986b0498354408.json](../traces/20261119-153917-860848f418f1432093986b0498354408.json).
 
 Owner's observation and requested follow-up:
 

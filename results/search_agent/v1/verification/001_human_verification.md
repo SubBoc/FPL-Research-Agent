@@ -4,7 +4,7 @@ Date recorded: 2026-11-19 (Europe/Berlin).
 
 **Status: owner reports a successful raw-CSV recomputation for the disclosed
 GW1–19 ranking.** This supersedes the pending status for this specific numerical
-check in the [original test record](001_user_test_season_points.md). The original
+check in the [original test record](../test_runs/001_user_test_season_points.md). The original
 record is retained, with a dated follow-up link appended.
 
 ## Evidence
@@ -12,12 +12,12 @@ record is retained, with a dated follow-up link appended.
 - The project owner reports: “I performed the verification. The output of the
   agent matches the data from the csv”.
 - Current verification script:
-  [01_check_agent_season_points.py](../../../verification/01_check_agent_season_points.py).
+  [01_check_agent_season_points.py](../../../../verification/v1/01_check_agent_season_points.py).
   The owner originally ran `data/raw/pandas check (1st agent test).py`; see
   the relocation note below.
 - [Owner-provided console output](001_human_verification_stdout.txt), copied from
   the user's message; no fresh assistant execution is claimed.
-- [Original agent trace](../20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json),
+- [Original agent trace](../traces/20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json),
   produced by `demo/run_search_agent.py`, using
   `ResearchTools.find_players` in `demo/search_tools.py`.
 - Raw input: `data/raw/fpl_25_26_all gw_merged.csv`.
@@ -79,7 +79,7 @@ no observed discrepancy for this case under these settings.
 With pandas installed, run from the repository root:
 
 ```powershell
-python verification/01_check_agent_season_points.py
+python verification/v1/01_check_agent_season_points.py
 ```
 
 The script locates the CSV under `data/raw` relative to the repository root
@@ -107,3 +107,10 @@ pre-relocation SHA-256 hashes.
 
 Relocated script SHA-256 (working-file bytes): `beabb76d2f8fe4bcf841d8aa24ee8942fbed74d64bb53d6168e8aac8d3b0f401`.
 Pandas version for the relocation rerun: `3.0.1`.
+
+
+## V1/V2 evidence organisation — 2026-11-19
+
+The current script is `verification/v1/01_check_agent_season_points.py`. Only its repository-root path setup changed for the additional directory level; its calculation logic is unchanged. The earlier paths and hashes above describe the earlier file versions. Codex reran the moved script from outside the repo and compared its output with the original owner-provided output (ignoring whitespace): they match. See [the relocation output](001_versioned_script_stdout.txt). This is an automatic regression check, not another human verification.
+
+Current working-file SHA-256: `c4a9fa8cb7103fc23b1f6d28007c96749fecd26c42cbc0ca8256cd6bd0a3ef1c`.

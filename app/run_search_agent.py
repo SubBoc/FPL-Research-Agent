@@ -51,10 +51,10 @@ def executable():
 def run_search(prompt, log_directory=None):
     if not isinstance(prompt, str) or not 1 <= len(prompt.strip()) <= 2000:
         raise ValueError('Enter a question between 1 and 2000 characters.')
-    log_directory = Path(log_directory or Path(__file__).parent.parent / 'results/search_agent')
+    log_directory = Path(log_directory or Path(__file__).parent.parent / 'results/search_agent/v2/traces')
     log_directory.mkdir(parents=True, exist_ok=True)
     trace_path = log_directory / (time.strftime('%Y%m%d-%H%M%S-') + uuid.uuid4().hex + '.json')
-    trace = {'prompt': prompt, 'policy': POLICY, 'transport': 'Copilot CLI JSON actions',
+    trace = {'prototype_version': 'v2', 'prompt': prompt, 'policy': POLICY, 'transport': 'Copilot CLI JSON actions',
              'requested_model': 'auto', 'sampling_settings': 'not exposed', 'steps': []}
     with contextlib.redirect_stdout(io.StringIO()):
         tools = ResearchTools()
