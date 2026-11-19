@@ -99,3 +99,13 @@ Persistent interface notice, as reported (separate from the model answer):
 No pass/fail verdict is assigned. Leave this record unchanged when adding
 verification findings or later iterations; append a dated follow-up with its
 evidence instead.
+
+## Human verification follow-up — 2026-11-19
+
+The owner has now executed the pandas recomputation against the raw CSV and
+reports that the GW1–19 output matches the agent. See the
+[verification follow-up](001_human_verification.md) and
+[owner-provided output](001_human_verification_stdout.txt) for the method,
+results, provenance and remaining limitations. The initial pending status above
+is preserved as the record of the test before verification. The full-season
+scope and other development questions remain open.

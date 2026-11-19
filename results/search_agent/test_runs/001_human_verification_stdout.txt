@@ -1,0 +1,19 @@
+Source: console output pasted by the project owner after running
+data/raw/pandas check (1st agent test).py. Recorded 2026-11-19.
+No assistant rerun is represented by this transcript.
+
+Loaded 29,757 fixture rows
+Exact-duplicate removal: 29,757 → 29,747 rows
+GW1–19 filter: 29,747 → 14,175 rows
+Aggregate: 14,175 fixture rows → 780 players
+Latest-GW selection: 14,175 → 780 rows
+Latest snapshot selection: 780 → 780 players
+Join totals and snapshots: 780 → 780 players
+MID/budget/minutes filter: 780 → 129 players
+Top-five selection: 129 → 5 players
+element  total_points  total_minutes  fixture_rows             name       team position  price_millions  price_gameweek
+    390            89           1501            19 Ryan Gravenberch  Liverpool      MID             5.7              19
+    329            87           1323            19     Harry Wilson     Fulham      MID             5.8              19
+    303            85           1703            19     James Garner    Everton      MID             5.0              19
+    668            82           1692            19     Granit Xhaka Sunderland      MID             5.2              19
+    660            81           1360            19      Anton Stach      Leeds      MID             4.9              19
