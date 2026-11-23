@@ -70,3 +70,9 @@ The evaluation links in this guide and the root documents use the current layout
 The [exported ZIP check](results/repository_cleanup/exported_zip-e1815af/package_check.json)
 also ran the full audit without Git metadata, checking the submission as an
 extracted package rather than relying only on the developer's working directory.
+
+That export test ran on the development Windows machine with its installed
+Python and verification dependencies. It does not establish a clean operating
+system installation, a fresh Copilot-account setup or macOS/Linux compatibility.
+The [first-time setup instructions](README.md#run-the-current-app) distinguish
+opening the website and running local checks from making authenticated AI calls.

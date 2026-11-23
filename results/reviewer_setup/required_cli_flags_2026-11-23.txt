@@ -1,0 +1,11 @@
+      --available-tools [<tools>...]
+      --disable-builtin-mcps
+      --max-ai-credits <credits>
+      --model <model>
+      --no-ask-user
+      --no-auto-update
+      --no-custom-instructions
+      --output-format <format>
+          output, such as --output-format json, but a value that
+      --sync-session[=<on|off>]
+  $ copilot --model gpt-5.6-sol

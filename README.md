@@ -23,18 +23,107 @@ accuracy guarantee.
 
 ## Run the current app
 
-Requirements: Python 3.12+ and a signed-in GitHub Copilot CLI account with
-available usage. The app uses only the Python standard library.
+All frontend files, Python agent code and source CSVs are included. There is no
+frontend build step, database setup or snapshot-generation step. The website
+and local data checks need only Python; **new AI answers additionally need a
+compatible Copilot CLI, the reviewer's own Copilot access and an internet connection**.
 
-    python app/serve.py
+### 1. Get the project
 
-Open [the local app](http://127.0.0.1:8766). If Copilot is not on PATH, set
-FPL_COPILOT_PATH to its executable; Windows also checks
-~/copilot-win32-x64/copilot.exe. Requests use the signed-in user's allowance.
+Clone the repository with Git:
 
-Terminal alternative:
+    git clone https://github.com/SubBoc/FPL-Recommender-Agent.git
+    cd FPL-Recommender-Agent
 
-    python app/run_search_agent.py "Find three midfielders at most £6m by recent points per million, minimum 180 minutes."
+Alternatively, extract the submitted ZIP and open a terminal in the folder
+containing this README and the app folder. Keep the whole folder structure.
+The author's local virtual environment and credentials are not needed or included.
+
+### 2. Install the prerequisites
+
+Install [Python](https://www.python.org/downloads/), version 3.12 or later.
+Python 3.12 is recommended when reproducing the recorded verification environment.
+The app uses only the Python standard library, so no pip install is needed to
+open the website. Node.js is not a frontend dependency.
+
+For live questions, follow the
+[official Copilot CLI installation instructions](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/install-copilot-cli).
+For example, Windows users with WinGet can run:
+
+    winget install GitHub.Copilot
+
+On macOS with Homebrew:
+
+    brew install --cask copilot-cli
+
+GitHub documents PowerShell 6+ for its Windows CLI. Its optional npm installation
+route requires Node.js 22+; using npm is not required by this app. Copilot access
+and organization policies are controlled by GitHub and the reviewer's account.
+
+### 3. Sign in for live questions
+
+Confirm the CLI is available, then authenticate with your own account:
+
+    copilot --version
+    copilot login
+
+Follow the browser sign-in instructions. The interactive CLI also supports
+/login; see [GitHub's authentication guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/set-up-copilot-cli/authenticate-copilot-cli).
+Each research question uses the signed-in account's allowance.
+
+If the executable is installed outside PATH, set FPL_COPILOT_PATH to its full
+path before starting the server. In Windows PowerShell, for example:
+
+    $env:FPL_COPILOT_PATH = 'C:\path\to\copilot.exe'
+
+On macOS/Linux, the equivalent is:
+
+    export FPL_COPILOT_PATH="/full/path/to/copilot"
+
+Use your actual installed executable path. The author's Windows home-directory
+fallback is a convenience and is not required for another person's setup.
+
+### 4. Check the files and open the website
+
+From the repository folder:
+
+| System | Check data and assets without contacting a model | Start the website |
+| --- | --- | --- |
+| Windows | `py -3 app/serve.py --check` | `py -3 app/serve.py` |
+| macOS/Linux | `python3 app/serve.py --check` | `python3 app/serve.py` |
+
+Use python instead if that is the Python 3.12+ executable on your system; an
+existing virtual environment's Python executable also works. Open
+[http://127.0.0.1:8766](http://127.0.0.1:8766), keep the terminal open, and stop
+the server with Ctrl+C. The page can open without Copilot, but submitting an AI
+question requires the setup above.
+
+Try this complete example in the website:
+
+> Find three midfielders at most £6m by total points over GW29–38, minimum 180 minutes.
+
+The terminal alternative uses the same runner:
+
+    python app/run_search_agent.py "Find three midfielders at most £6m by total points over GW29–38, minimum 180 minutes."
+
+### What has been reproduced
+
+The exported repository passed the app and data checks on the development
+Windows machine without relying on its .git folder or .venv. This is package
+reproducibility, not a separate clean-OS or fresh-account installation test.
+macOS/Linux launch commands are provided but were not executed on those systems.
+
+The locally inspected CLI is
+[Copilot CLI 1.0.114](https://github.com/github/copilot-cli/releases/tag/v1.0.114);
+the [version record](results/reviewer_setup/copilot_version_2026-11-23.txt) and
+[required flag inspection](results/reviewer_setup/required_cli_flags_2026-11-23.txt)
+identify that setup. A newer CLI may require a compatibility check. Auto model
+routing and unavailable sampling controls mean identical AI wording or tool
+choices are not guaranteed, even with the same code and CSV.
+
+Without Copilot access, the reviewer can still inspect the code, run local data
+checks and unit tests, and read the saved responses and tool evidence through
+[VERIFICATION.md](VERIFICATION.md).
 
 The current app is V3. It researches midfielders and forwards in the complete
 saved 2025/26 season. It supports inclusive gameweek intervals and historical
