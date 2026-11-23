@@ -28,6 +28,7 @@ DOCUMENTS = (
     'appendix/submission/README.md', 'appendix/submission/requirements.md',
     'appendix/submission/reflection_questions.md', 'appendix/submission/final_checks.md',
     'appendix/submission/lecture_connections.md', 'appendix/results/submission/README.md',
+    'data/README.md', 'appendix/taxonomy/README.md',
 )
 
 
@@ -109,6 +110,8 @@ def main():
               changed=preservation['changed_preserved_files'])
         check('v3_runtime_unchanged', preservation['runtime_unchanged'],
               changed=preservation['changed_runtime_files'])
+        command('taxonomy_contract', [sys.executable, '-X', 'utf8',
+                                     'verification/v3/check_taxonomy_contract.py'])
         fingerprints = []
         for manifest_file in sorted((ROOT / 'appendix/archive').rglob('manifest.json')):
             manifest = json.loads(manifest_file.read_text(encoding='utf-8'))

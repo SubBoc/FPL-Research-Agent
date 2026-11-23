@@ -1014,7 +1014,7 @@
     },
     {
       "original_path": "fpl_data_taxonomy.json",
-      "current_path": "fpl_data_taxonomy.json",
+      "current_path": "appendix/taxonomy/schema-1.0/fpl_data_taxonomy.json",
       "sha256_before": "a66aad182ff107b41ae3c9dad14cf2fb9fe77271271d283fa65d8552e014937f",
       "content_policy": "preserve_exact_bytes",
       "source_git_blob": "a1b6aaa8bbb8e8ed4fdd3e377a70b7227a662ac3"
@@ -1696,5 +1696,14 @@
   "moved_file_count": 173,
   "missing_original_files": [],
   "changed_frozen_files": [],
-  "git_line_endings": "Preservation accepts the original working-file bytes or the original source-commit blob, allowing Git checkout line endings. Archive manifests additionally verify their exact pinned SHA-256 values."
+  "git_line_endings": "Preservation accepts the original working-file bytes or the original source-commit blob, allowing Git checkout line endings. Archive manifests additionally verify their exact pinned SHA-256 values.",
+  "subsequent_preservation_moves": [
+    {
+      "recorded_utc": "2026-11-23T16:10:58.237522+00:00",
+      "producer": "appendix/maintenance/update_fpl_taxonomy.py",
+      "original_path": "fpl_data_taxonomy.json",
+      "preserved_path": "appendix/taxonomy/schema-1.0/fpl_data_taxonomy.json",
+      "reason": "Dictionary 1.0 archived intact before the documentation-only 1.1 alignment; V3 runtime projection unchanged."
+    }
+  ]
 }

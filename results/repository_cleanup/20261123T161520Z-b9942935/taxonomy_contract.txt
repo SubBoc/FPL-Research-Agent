@@ -1,0 +1,33 @@
+[load] 29757 raw fixture rows
+[dedup] 29757 -> 29747; fully identical copies only
+[price cutoff] 29747 -> 29747 fixture rows at/before GW38
+[catalogue] 29747 fixture rows -> 841 player snapshots
+[synthetic price filter] 7 -> 3 rows for player 1 at/before GW2
+[synthetic interval filter] 7 -> 3 rows for player 1 in GW1–2
+[price cutoff] 7 -> 5 fixture rows at/before GW2
+[catalogue] 5 fixture rows -> 3 player snapshots
+[comparison filter] 7 -> 3 player/interval fixture rows
+[synthetic price filter] 7 -> 1 rows for player 2 at/before GW2
+[synthetic interval filter] 7 -> 1 rows for player 2 in GW1–2
+[price cutoff] 7 -> 5 fixture rows at/before GW2
+[catalogue] 5 fixture rows -> 3 player snapshots
+[comparison filter] 7 -> 1 player/interval fixture rows
+[synthetic price filter] 7 -> 0 rows for player 3 at/before GW2
+[synthetic interval filter] 7 -> 0 rows for player 3 in GW1–2
+[price cutoff] 7 -> 5 fixture rows at/before GW2
+[catalogue] 5 fixture rows -> 3 player snapshots
+[comparison filter] 7 -> 0 player/interval fixture rows
+[synthetic price filter] 7 -> 3 rows for player 1 at/before GW2
+[synthetic interval filter] 7 -> 3 rows for player 1 in GW1–2
+[price cutoff] 7 -> 5 fixture rows at/before GW2
+[catalogue] 5 fixture rows -> 3 player snapshots
+[comparison filter] 7 -> 3 player/interval fixture rows
+[synthetic price filter] 7 -> 3 rows for player 1 at/before GW4
+[synthetic interval filter] 7 -> 0 rows for player 1 in GW3–4
+[price cutoff] 7 -> 5 fixture rows at/before GW4
+[catalogue] 5 fixture rows -> 3 player snapshots
+[comparison filter] 7 -> 0 player/interval fixture rows
+Taxonomy contract: PASS
+Report: results\search_agent\v3\verification\taxonomy_contract-20261123T161521Z-9b943f07\report.json
+
+STDERR:

@@ -51,3 +51,7 @@ path reference was corrected on 2026-11-12).
 Use its field definitions, units and validation requirements.
 Report unresolved data issues rather than guessing corrections.
 The taxonomy describes required checks; implement those checks in code.
+Its edition number is independent of the agent prototype. Dictionary 1.0 is
+preserved in `appendix/taxonomy/schema-1.0/`; edition 1.1 documents the unchanged
+V3 research contract. Check dictionary/runtime consistency with
+`verification/v3/check_taxonomy_contract.py` before changing domain definitions.

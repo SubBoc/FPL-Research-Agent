@@ -12,6 +12,7 @@ checks, automated calculations and model behaviour.
 | Owner manual check | [Owner's own account](appendix/results/submission/owner_accounts/2026-11-23_verification_and_lessons.md) | Owner reports filtering the CSV and matching a remembered Bruno result; exact original filters were not recorded |
 | Early, recent and full-season calculations | [Raw recomputation](results/search_agent/v3/verification/raw_recomputation.json), produced by [check_intervals.py](verification/v3/check_intervals.py) | A separate pandas calculation agrees with the app tools for the recorded cases |
 | Period and coverage repairs | [Development replays](results/search_agent/v3/test_runs/001_period_and_season_replays.md) | Previously exposed cases execute their requested intervals in V3; not a held-out evaluation |
+| Current data dictionary and codified rules | [Contract checker](verification/v3/check_taxonomy_contract.py), [alignment record](results/search_agent/v3/verification/taxonomy_alignment_2026-11-23.md) | Dictionary labels, tool interfaces and declared calculations agree with the unchanged V3 runtime for the checked data and synthetic cases |
 | Code, layout and preservation | [Cleanup-check index](results/repository_cleanup/README.md) | Current app checks, documentation navigation and preservation of all original files |
 | Original errors and earlier human evidence | [ERROR_ANALYSIS.md](ERROR_ANALYSIS.md) | Direct references to the preserved original failure and verification records |
 
@@ -28,6 +29,14 @@ from task completion. The owner's remembered midfielder prompt has different
 wording, so its identity with the located trace is probable rather than proven.
 
 ## Reproduce the checks
+
+The [current dictionary](fpl_data_taxonomy.json) has its own edition number,
+independent of the app prototype. The [original edition](appendix/taxonomy/README.md)
+is preserved intact. The loader still consumes the same ordered schema and raw
+position categories; the updated domain/metric descriptions are documentation,
+not a replacement for the executed Python policy. The contract checker evaluates
+those metric definitions and records actual comparisons; there are no static
+pass/fail claims in the dictionary itself.
 
 The app and its unit tests require only Python. The separate verification code
 requires the pinned pandas dependency; the JavaScript syntax check requires Node.js.

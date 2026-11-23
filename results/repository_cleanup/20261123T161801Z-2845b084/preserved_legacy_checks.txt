@@ -1,0 +1,5 @@
+PASS: preserved archive_runtime
+PASS: preserved v1_raw_recomputation
+Legacy replay: results\repository_cleanup\legacy-20261123T161814Z-85b33bb2\report.json
+
+STDERR:

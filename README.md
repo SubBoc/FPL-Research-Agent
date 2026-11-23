@@ -142,7 +142,11 @@ the answer.
 | [verification/](verification/README.md) | Runnable current checks and reproducibility tools |
 | [appendix/](appendix/README.md) | Historical versions, old evidence, working notes and relocation index |
 
-The root [taxonomy](fpl_data_taxonomy.json) defines the data fields and checks;
+The root [taxonomy](fpl_data_taxonomy.json) is the current data dictionary and
+domain contract: field meanings and roles, allowed labels, metric definitions,
+period/price conventions and validation coverage. Its edition number is separate
+from the app version. Workflow and model instructions are documented in the
+[agent specification](app/agent_spec.md) and executed in the Python runner;
 [AGENTS.md](AGENTS.md) contains project instructions for the coding agent.
 [Configuration](app/config.json) pins the raw source fingerprint. Raw data are
 unchanged. Questions and returned football statistics are sent to Copilot;

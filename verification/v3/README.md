@@ -1,5 +1,16 @@
 # V3 verification
 
+`check_taxonomy_contract.py` checks the current dictionary against the archived
+original schema, current configuration and Python interfaces. It evaluates the
+declared metric rules against named synthetic fixture frames, including double
+gameweeks, price timing, missing values and zero minutes, and checks UTC kickoff
+timestamps in the cleaned active input. No model call is made. New reports and
+row-count logs are preserved for each run.
+
+```powershell
+python verification/v3/check_taxonomy_contract.py
+```
+
 `check_intervals.py` recomputes named-player comparisons and shortlists from
 the original CSV using pandas, including early, recent and full-season ranges.
 It compares those values with the standard-library tools and saves

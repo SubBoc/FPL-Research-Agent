@@ -14,8 +14,12 @@ No live data, injury status, squad optimisation or future-point forecasts.
 [app/config.json](config.json) specifies the complete saved 2025/26 CSV,
 its fingerprint and inclusive available bounds GW1–38. V3 reads all raw rows,
 drops only fully identical copies and rejects conflicting player-fixture keys.
-Raw data remain immutable. Schema and scoring-relevant field checks follow the
-root taxonomy; this loader does not claim to execute every taxonomy rule.
+Raw data remain immutable. The root dictionary separates the active data contract
+from retained unused columns and identifies runtime versus offline validation.
+The loader consumes its ordered schema and raw position labels; the full document
+is not a model prompt or an executable validator. The separate contract checker
+verifies vocabularies, tool parameters and documented aggregation rules. Broader
+semantics for unused source columns are not all validated by the current app.
 
 Both statistics tools accept inclusive `start_gameweek` and `end_gameweek`, OR
 a trailing `window_gameweeks`, never both. First five is GW1–5; first ten is

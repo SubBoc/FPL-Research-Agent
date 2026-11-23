@@ -9,3 +9,5 @@
 /appendix/archive/** -text
 /appendix/archive/README.md text eol=lf
 /appendix/archive/manifest.json text eol=lf
+# Historical taxonomy editions are frozen reference bytes.
+/appendix/taxonomy/** -text

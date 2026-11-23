@@ -1,0 +1,61 @@
+[pandas dedup] 29757 -> 29747; exact full-row duplicates only
+[load] 29757 raw fixture rows
+[dedup] 29757 -> 29747; fully identical copies only
+[price cutoff] 29747 -> 29747 fixture rows at/before GW38
+[catalogue] 29747 fixture rows -> 841 player snapshots
+[pandas price filter] 29747 -> 3588 rows through GW5
+[pandas snapshot] 3588 -> 741 players
+[pandas window] 29747 -> 3588 rows for GW1–5
+[pandas aggregate] 3588 -> 741 players with interval rows
+[pandas join] 741 -> 741 player records
+[pandas price filter] 29747 -> 7311 rows through GW10
+[pandas snapshot] 7311 -> 747 players
+[pandas window] 29747 -> 7311 rows for GW1–10
+[pandas aggregate] 7311 -> 747 players with interval rows
+[pandas join] 747 -> 747 player records
+[pandas price filter] 29747 -> 14175 rows through GW19
+[pandas snapshot] 14175 -> 780 players
+[pandas window] 29747 -> 3844 rows for GW15–19
+[pandas aggregate] 3844 -> 780 players with interval rows
+[pandas join] 780 -> 780 player records
+[pandas price filter] 29747 -> 29747 rows through GW38
+[pandas snapshot] 29747 -> 841 players
+[pandas window] 29747 -> 4015 rows for GW34–38
+[pandas aggregate] 4015 -> 841 players with interval rows
+[pandas join] 841 -> 841 player records
+[pandas price filter] 29747 -> 29747 rows through GW38
+[pandas snapshot] 29747 -> 841 players
+[pandas window] 29747 -> 29747 rows for GW1–38
+[pandas aggregate] 29747 -> 841 players with interval rows
+[pandas join] 841 -> 841 player records
+[pandas price filter] 29747 -> 29747 rows through GW38
+[pandas snapshot] 29747 -> 841 players
+[pandas window] 29747 -> 29747 rows for GW1–38
+[pandas aggregate] 29747 -> 841 players with interval rows
+[pandas join] 841 -> 841 player records
+[pandas eligibility] 841 -> 144 MID/price/minutes records
+[pandas limit] 144 -> 5 shortlisted players
+[pandas price filter] 29747 -> 14175 rows through GW19
+[pandas snapshot] 14175 -> 780 players
+[pandas window] 29747 -> 14175 rows for GW1–19
+[pandas aggregate] 14175 -> 780 players with interval rows
+[pandas join] 780 -> 780 player records
+[pandas eligibility] 780 -> 129 MID/price/minutes records
+[pandas limit] 129 -> 5 shortlisted players
+[pandas price filter] 29747 -> 3588 rows through GW5
+[pandas snapshot] 3588 -> 741 players
+[pandas window] 29747 -> 3588 rows for GW1–5
+[pandas aggregate] 3588 -> 741 players with interval rows
+[pandas join] 741 -> 741 player records
+[pandas eligibility] 741 -> 73 MID/price/minutes records
+[pandas limit] 73 -> 5 shortlisted players
+[pandas price filter] 29747 -> 29747 rows through GW38
+[pandas snapshot] 29747 -> 841 players
+[pandas window] 29747 -> 4015 rows for GW34–38
+[pandas aggregate] 4015 -> 841 players with interval rows
+[pandas join] 841 -> 841 player records
+[pandas eligibility] 841 -> 73 MID/price/minutes records
+[pandas limit] 73 -> 5 shortlisted players
+Saved pandas cross-checks: results\search_agent\v3\verification\raw_recomputation.json
+
+STDERR:

@@ -149,7 +149,7 @@ retain their original text and paths; use this table to resolve an old path.
 | data/README.md | [data/README.md](<../data/README.md>) |
 | data/raw/fpl_25_26_all gw_merged.csv | [data/raw/fpl_25_26_all gw_merged.csv](<../data/raw/fpl_25_26_all gw_merged.csv>) |
 | data/raw/fpl_26_27_merged (up to gw 6).csv | [data/raw/fpl_26_27_merged (up to gw 6).csv](<../data/raw/fpl_26_27_merged (up to gw 6).csv>) |
-| fpl_data_taxonomy.json | [fpl_data_taxonomy.json](<../fpl_data_taxonomy.json>) |
+| fpl_data_taxonomy.json | [appendix/taxonomy/schema-1.0/fpl_data_taxonomy.json](<taxonomy/schema-1.0/fpl_data_taxonomy.json>) |
 | requirements-verification.txt | [verification/requirements.txt](<../verification/requirements.txt>) |
 | results/search_agent/README.md | [results/search_agent/README.md](<../results/search_agent/README.md>) |
 | results/search_agent/shared/verification/archive_check.json | [appendix/results/search_agent/shared/verification/archive_check.json](<results/search_agent/shared/verification/archive_check.json>) |

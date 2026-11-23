@@ -13,6 +13,7 @@ when it supports a claim.
 | Older shared checks and submission audit logs | [results/](results/) |
 | Earlier verification scripts | [verification/](verification/) |
 | Version history | [versions/README.md](versions/README.md) |
+| Historical data dictionaries | [taxonomy/README.md](taxonomy/README.md) |
 | Submission instructions, working answers and lecture connections | [submission/](submission/README.md) |
 | Every previous path and its current file | [FILE_INDEX.md](FILE_INDEX.md) |
 | Source commit and preservation fingerprints | [relocation_manifest.json](relocation_manifest.json) |

@@ -94,7 +94,8 @@ The period guard recognises common phrases but is not a complete parser.
 The model can still omit steps or make unsupported prose claims, even when
 the underlying tools calculate correctly. Actual model IDs are saved in traces;
 Auto routing and unavailable sampling controls limit exact model reproducibility.
-The app does not implement the entire taxonomy validation specification.
+The dictionary identifies runtime and offline validation separately. The app
+does not fully validate the broader semantics of every unused source column.
 
 The owner's [final checks](appendix/submission/final_checks.md), [error analysis](ERROR_ANALYSIS.md)
 and [reflection](REFLECTION.md) should state precisely what was checked and what

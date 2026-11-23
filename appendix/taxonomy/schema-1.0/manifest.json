@@ -1,0 +1,8 @@
+{
+  "producer": "appendix/maintenance/update_fpl_taxonomy.py",
+  "source_commit": "0e06e3ddb1750e72b03dd930971d4fffc5034081",
+  "original_path": "fpl_data_taxonomy.json",
+  "preserved_path": "appendix/taxonomy/schema-1.0/fpl_data_taxonomy.json",
+  "sha256": "a66aad182ff107b41ae3c9dad14cf2fb9fe77271271d283fa65d8552e014937f",
+  "note": "Dictionary edition 1.0, not agent prototype V1. Exact original working-file bytes retained."
+}
