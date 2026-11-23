@@ -4,6 +4,32 @@ Ask a question, inspect the response and review the data-tool evidence.
 The active app researches midfielders and forwards using a saved historical
 snapshot. It does not perform transfers or forecast future points.
 
+## Project submission
+
+The [submission index](submission/README.md) maps the assessed materials.
+The [requirements checklist](submission/requirements.md) records the latest
+submission email and the syllabus criteria. The [analysis](submission/analysis.md)
+explains the question, method and a traceable worked result.
+
+**The submission is not yet complete:** the owner is writing the
+[error analysis](submission/error_analysis.md) and
+[one-page reflection](submission/reflection.md). These are explicitly marked
+drafts. [Reflection questions](submission/reflection_questions.md) and a
+[final-check worksheet](submission/final_checks.md) support that work.
+
+| Location | What to find |
+| --- | --- |
+| `app/` | Current agent, validated Python data tools, local server, frontend and unit tests |
+| `agent_spec.md`, `app/config.json` | Current scope, period and price rules, data fingerprint and defaults |
+| `AGENTS.md`, `fpl_data_taxonomy.json` | Coding-agent standing instructions and data definitions/check requirements |
+| `data/raw/` | Original CSVs, included in the repository and never edited |
+| `submission/` | Assessed-document drafts, analysis, instructions and owner checks |
+| `results/search_agent/` | Versioned model traces, reported failures, test records and verification outputs |
+| `results/submission/` | Dated submission audits and reproducible code-check logs |
+| `verification/` | Separate raw-data and submission verification scripts |
+| `versions/` | Prototype history and preservation policy |
+| `archive/` | Earlier runtimes and the historical study, including its frozen plan, analysis and mistake log |
+
 ## Run locally
 
 Requirements: Python 3.12+ and a signed-in GitHub Copilot CLI account with
@@ -29,7 +55,9 @@ python app/run_search_agent.py "Find three midfielders at most £6m by recent po
 - [Current specification](agent_spec.md): scope, tools, defaults and limitations.
 - [Configuration](app/config.json): complete GW1–38 season and source fingerprint.
 - [Executed model instructions](app/run_search_agent.py): the `POLICY` string.
-- [User test records](results/search_agent/v1/test_runs): verification and failures.
+- [Current V3 test records](results/search_agent/v3/test_runs): development replays and their limits.
+- [All prototype evidence](results/search_agent/README.md): original owner tests,
+  failures, traces and version-specific verification.
 - [Verification scripts](verification/README.md).
 - [Archive index](archive/README.md): retired transfer demo and historical study.
 
@@ -52,10 +80,46 @@ node --check app/web/app.js
 ```
 
 The app has no third-party Python dependency. For the separate owner verification
-script, install the optional requirements in `requirements-verification.txt`.
+scripts, install the optional requirements:
+
+```powershell
+python -m pip install -r requirements-verification.txt
+```
+
+If Python is available only inside an existing Windows virtual environment,
+use `.\.venv\Scripts\python.exe` in place of `python`. Creating a new environment
+is optional for the standard-library app. The existing project has a documented
+OneDrive locking issue with `uv run`; direct Python invocation avoids its rebuild
+step.
+
 The archived study retains its original dependency specification and evidence.
 
 
 Prototype evidence is separated by version in [the evidence index](results/search_agent/README.md). The active app is V3; V1 and V2 runtimes and evidence are preserved. See [the version policy](versions/README.md).
 
 V3 raw-data cross-check: `python verification/v3/check_intervals.py` (requires pandas).
+That existing verifier replaces its own report when run directly. To preserve
+earlier evidence and run the checks in an isolated copy, use:
+
+```powershell
+python verification/shared/audit_submission.py
+```
+
+This runs local checks without hosted-model calls, preserves new evidence under
+`results/submission/`, and reports unfinished documents separately from code
+checks. It does not grade the owner's writing or establish general model accuracy.
+
+## Preparing the Blackboard ZIP
+
+After completing and reviewing the documents, commit and push them, then export
+the same commit that is on GitHub. From the repository root:
+
+```powershell
+git archive --format=zip --output=../FPL-Recommender-Agent-submission.zip HEAD
+```
+
+The ZIP contains tracked source, data, documents and evidence; it excludes local
+authentication, `.git` and the virtual environment. Submit the
+[GitHub repository link](https://github.com/SubBoc/FPL-Recommender-Agent) together
+with that ZIP in Blackboard's Individual AI assignment. An earlier draft ZIP
+must be replaced after the owner finishes the writing.

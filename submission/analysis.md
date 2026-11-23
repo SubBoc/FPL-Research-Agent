@@ -1,0 +1,79 @@
+# Historical FPL player research
+
+Touchline answers a descriptive question: which saved midfielders or forwards
+meet a user's budget and playing-time requirements, and how do their observed
+results compare over a specified interval? This supports historical player
+research. Whether it saves users time or improves their decisions has not been
+measured. It does not predict future returns or establish a transfer strategy's
+effectiveness.
+
+## Data and method
+
+The active data are the saved season CSV under [`data/raw/`](../data/raw/).
+The [configuration](../app/config.json) pins its fingerprint; the
+[taxonomy](../fpl_data_taxonomy.json) defines fields, units and validation rules.
+A record describes a player in a fixture. Different fixtures in the same
+gameweek must remain separate. The loader removes only fully identical copies
+and rejects conflicting player-fixture keys.
+
+[`app/run_search_agent.py`](../app/run_search_agent.py) sends the policy, question,
+snapshot description and earlier tool observations to the model. The model
+chooses JSON actions. Python validates them and executes the allowlisted
+functions in [`app/search_tools.py`](../app/search_tools.py). Calculations use
+the CSV; they are not estimated from model memory. Each new request starts
+with no previous user's question history.
+
+Statistics sum distinct fixture rows within inclusive gameweek bounds. A rate
+per ninety minutes divides the summed underlying quantity by total minutes
+and multiplies by ninety. Price and team context use the latest recorded row
+at or before the interval end. Eligible players are ranked on the requested
+metric, with deterministic tie-breaking. The
+[current specification](../agent_spec.md) documents defaults and missing-data
+handling; prices are historical recordings, not verified deadline snapshots.
+
+## Worked result already saved in the repository
+
+Question: find the leading midfielders by accumulated points over the complete
+saved 2025/26 season, with a budget of at most £6m and a minimum of 180 minutes.
+
+| Player | Actual points | Recorded price (£m) |
+| --- | ---: | ---: |
+| Elliot Anderson | 180 | 5.7 |
+| Harry Wilson | 168 | 5.8 |
+| Carlos Henrique Casimiro | 165 | 5.8 |
+| James Garner | 159 | 5.2 |
+| Kiernan Dewsbury-Hall | 151 | 5.3 |
+
+All numerical entries and settings here come from
+[`raw_recomputation.json`](../results/search_agent/v3/verification/raw_recomputation.json),
+the full-season MID shortlist case produced by
+[`verification/v3/check_intervals.py`](../verification/v3/check_intervals.py),
+and the saved [V3 development replay](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
+produced through `verification/v3/run_development_cases.py` and the app runner.
+The raw recomputation compares an independent calculation path in pandas with
+the standard-library tools, including ordering across the eligible pool.
+It was authored and run by Codex. It is not independent human authorship or
+external validation. The owner has not yet attested to verification of this V3
+headline in the repository.
+
+## Interpretation and limits
+
+The result describes realised points among players eligible under the stated
+historical rules. It supports a historical ranking under those rules. It does
+not show who was the best purchase before the season or who will score most
+next week. Ranking by points per million or an underlying rate answers a
+different question and can change the order.
+
+Development prompts were used to diagnose and repair the app; their later
+success is regression evidence. It is not an untouched final evaluation.
+The period guard recognises common phrases but is not a complete parser.
+The model can still omit steps or make unsupported prose claims, even when
+the underlying tools calculate correctly. Actual model IDs are saved in traces;
+Auto routing and unavailable sampling controls limit exact model reproducibility.
+The app does not implement the entire taxonomy validation specification.
+
+The owner's [final checks](final_checks.md), [error analysis](error_analysis.md)
+and [reflection](reflection.md) should state precisely what was checked and what
+remains uncertain. Earlier historical-study findings are separately preserved
+under [`archive/historical_study/`](../archive/historical_study/); they are not
+silently adopted as validation of this app.
