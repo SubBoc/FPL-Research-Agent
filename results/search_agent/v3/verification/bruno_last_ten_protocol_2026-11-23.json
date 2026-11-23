@@ -1,0 +1,30 @@
+{
+  "producer": "verification/v3/check_bruno_last_ten.py",
+  "record_type": "criteria fixed before this retrospective recomputation",
+  "evaluation_type": "Previously exposed saved V3 result; not a held-out final evaluation and not a new model run",
+  "trace": "results/search_agent/v3/traces/20261119-175418-c46a36cea301482fbba6c3f19b697730.json",
+  "original_prompt": "Give me the top performer in terms of points across all positions in gw 29-38. Unlimited budget",
+  "remembered_prompt_status": "Owner recalls a top-midfielder/last-ten request approximately; wording is not identical to the located trace",
+  "reference_frame": "Original fingerprinted raw CSV, then exact full-row copies removed after checking for conflicting player-fixture keys",
+  "start_gameweek": 29,
+  "end_gameweek": 38,
+  "ranking_metric": "points",
+  "minimum_minutes": 180,
+  "tool_positions_to_check": ["MID", "FWD"],
+  "recorded_budget_millions": 1000,
+  "shortlist_limit": 5,
+  "price_rule": "Latest recorded fixture row at or before end GW; order by GW, kickoff_time, fixture",
+  "tie_breaks": ["points descending", "minutes descending", "name ascending", "element ID lexicographically ascending"],
+  "numerical_tolerance": {"relative": 1e-10, "absolute": 1e-10},
+  "criteria": [
+    "Raw source fingerprint and schema match the configuration and taxonomy",
+    "Conflicting player-fixture records cause failure; only fully identical copies may be removed",
+    "Actual trace periods and tool arguments match the frozen interval and constraints",
+    "Each traced eligible count and ordered shortlist matches a separate pandas aggregation over the complete eligible pool",
+    "Traced names, IDs, clubs, periods, points, minutes, price and price GW, underlying totals and per-90 metrics match the raw-CSV reference calculation",
+    "The MID/FWD winner and numerical claims in the saved prose agree with the computed values",
+    "Scope is graded separately: searching MID/FWD is narrower than the original all-positions request, even when that restriction is disclosed"
+  ],
+  "human_evidence": "Owner reports filtering the CSV manually and obtaining an exact match for the remembered Bruno result. Exact original prompt and detailed filter procedure were not supplied.",
+  "model_policy": "No hosted model call in this verification. Original model IDs are extracted from the saved trace; its sampling controls and seed were not exposed."
+}

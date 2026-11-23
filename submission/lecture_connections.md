@@ -49,8 +49,9 @@ The experience is relevant to context engineering. Its frequency, token volume
 and technical cause have not been independently measured, and it is not evidence
 that context loss caused the app's period errors. A future practice to consider
 is keeping scope, calculation rules, completed work, unresolved issues and evidence
-paths in persistent notes, then checking important rules after a handoff. The
-owner's own intended future practice remains a question, not an attributed belief.
+paths in persistent notes, then checking important rules after a handoff. That
+last practice is a discussion suggestion; the owner's explicitly stated next-time
+priorities are a smaller prototype, verified iterations and manual CSV spot checks.
 
 ## Domain knowledge and the unit of observation
 
@@ -114,8 +115,9 @@ complexity matched to the task.
 
 The owner's decision to narrow the project fits a discussion of scope and useful
 complexity. Their initial expectation of reliable operation and later discovery
-of errors can support a reflection about changing beliefs. The final implication
-for reliance must still be expressed by the owner.
+of errors support a reflection about changing beliefs. The owner has now stated
+the intended future practice: verify a small prototype's basics before adding
+features and continue personal manual checks of the CSV.
 
 The missing part is the chain **expectation, observed error, reference used,
 supported explanation, change, follow-up evidence, future practice**. Select a
@@ -127,8 +129,11 @@ used a separate pandas code path supplied by Codex. That is useful verification
 with an explicit scope and authorship limit. It is distinct from independently
 authoring the checker or validating every version and prompt.
 
-Later questions should establish which actions the owner supervised, which they
-delegated, what a fresh-session comparison showed if performed, and which checks
-they would retain next time. Successful tests on exposed prompts do not guarantee
-general accuracy. Specific lecture exercises remain examples to adapt to the
-current descriptive research task, rather than new submission requirements.
+The [latest owner account](../results/submission/owner_accounts/2026-11-23_verification_and_lessons.md)
+also reports a manual Bruno Fernandes check and traceability through errors,
+verification, version control and archives. The located trace and later raw-data
+calculation are linked with their wording and scope limits. A fresh-session
+comparison has not been established by that account. Successful tests on exposed
+prompts do not guarantee general accuracy. Specific lecture exercises remain
+examples to adapt to the current descriptive research task, rather than new
+submission requirements.

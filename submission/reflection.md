@@ -1,34 +1,48 @@
 # Personal reflection
 
-Status: AWAITING OWNER WRITING. Target: one page in Markdown, as allowed by the
-submission email. This outline contains no invented personal experience. Replace
-it with connected prose in your own voice and remove the draft status only after
-reviewing the completed account.
+**Draft for owner review.** Organised from my recorded answers; I need to check
+the wording and account before submission.
 
-**What I set out to do and why.** Explain the problem, intended user, initial
-expectation of AI, and how the goal changed during the project.
+I chose Fantasy Premier League because I am a football fan, Premier League data
+were readily available, and FPL added a gamification element. Initially, I wanted
+to build a transfer recommender and squad-evaluation agent. Live retrieval,
+calculation rules and recommendations made this too ambitious for the course
+timeframe. I narrowed the project to a research tool for users interested in
+historical player data from the saved season. This made the objective feasible
+with the CSV already available.
 
-**How I worked with the agent.** Describe your actual role in choosing tasks,
-writing user prompts, reviewing plans and granting autonomy. Connect a concrete
-example to prompt engineering and standing/system instructions. Distinguish the
-coding agent that helped build the project from the research agent inside the app.
+This was my first agent project, and I initially expected it to work without
+major problems. More testing exposed mistakes involving double gameweeks,
+restricted data coverage and requested periods. These were different problems:
+multiple fixtures in a gameweek are valid observations, while a complete CSV
+does not guarantee that the agent can access every row. I discovered
+`"decision_gameweek": 20` in the scenario configuration and asked Codex to make
+all gameweeks accessible. The CSV source stayed the same. This showed me why I
+needed to inspect the configuration and tool capabilities alongside the prompt.
 
-**What an error taught me.** Choose a consequential error from your own
-[error analysis](error_analysis.md). Explain what you first believed, what evidence
-changed that belief, and what you learned about the relationship between the
-model, its context and its tools. State when an explanation remains uncertain.
+The building process also exposed limits of conversational context. In OpenCode,
+the context window filled quickly, so I used handoff files and opened new chats.
+Some transfer-calculation rules did not carry over; I believe these concerned
+goalkeepers and defenders, although I cannot identify the exact missing rules
+now. Most other details appeared preserved. I later removed that feature, so
+this is a lesson about managing development context, rather than a defect I can
+attribute to the final research app. Handoffs helped preserve project state but
+did not assure complete continuity.
 
-**How I managed context and checked results.** Explain how you actually used
-the taxonomy, file structure, handoff notes and saved traces. Did a new session
-or a longer conversation change what the agent knew? Describe your independent
-check and repeat-run comparison with their real limits.
+As files and prototypes accumulated, I improved traceability through error
+records, verification, version control and archives of retired work. This was
+particularly useful when changing the project's scope. For one verification,
+I manually filtered the CSV to check a Bruno Fernandes result and found that it
+matched the answer. My recollection of the prompt is approximate; the linked
+saved run has different wording. That check supports a particular result, not
+every question the agent might answer. The model's tool choices, the calculations
+and whether the response fulfils the request need separate attention.
 
-**What I would do differently.** Draw a specific lesson about future reliance:
-what you would delegate, what you would verify yourself, and which change to
-instructions, context or tools you would make before another project.
+Next time, I would begin with a rough prototype containing few features, verify
+the basics and add features in iterations. I would continue personally checking
+outputs through manual filtering of the source CSV. My experience changed my
+initial expectation that an agent would work reliably from the beginning:
+reliance needs to be supported by checks and traceable evidence as the project
+develops.
 
-The syllabus's reflection criterion is an explanation of what went wrong, why,
-and what it means for reliance next time. These paragraphs should connect that
-criterion to your experience, rather than list definitions of lecture terms.
-The [conversation guide](reflection_questions.md) holds the staged questions;
-keep detailed notes there so the final reflection can stay within one page.
+[Working answers and evidence](reflection_questions.md)

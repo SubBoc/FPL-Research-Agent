@@ -31,3 +31,8 @@ behaviour. The personal writing and owner checks remain unfinished.
 [Scope discovery and handoff losses](owner_accounts/2026-11-23_scope_and_handoff.md)
 preserves the owner's words and separates personal recollection from repository
 evidence. It is not a new app test or an independently verified handoff comparison.
+
+[Manual verification and lessons](owner_accounts/2026-11-23_verification_and_lessons.md)
+preserves the owner's Bruno-check recollection, traceability choices and intended
+future practices. The linked V3 record distinguishes the remembered prompt, the
+located trace and the later automated recomputation.

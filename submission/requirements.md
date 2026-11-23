@@ -14,8 +14,8 @@ Everything submitted must be inside the repository.
 | --- | --- | --- |
 | Agent code | [`app/`](../app/) | Present; checks recorded by the submission audit |
 | Clear README with structure and locations | [`README.md`](../README.md) | Updated with setup, evidence and assessed-document links |
-| Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](error_analysis.md) | DRAFT; owner must write and review it |
-| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](reflection.md) | DRAFT; initial owner answers recorded in conversation notes, further discussion pending |
+| Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](error_analysis.md) | Substantive draft from owner accounts and evidence; owner review pending |
+| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](reflection.md) | Concise draft organised from the owner's interview answers; owner review pending |
 | All supporting material in the repo | [`analysis.md`](analysis.md), [`results/`](../results/), [`data/`](../data/README.md), [`verification/`](../verification/README.md) | Evidence and data are included; final owner work remains |
 | GitHub link plus matching ZIP | Root README export command | Draft export can be made now; regenerate after the final writing |
 
@@ -54,10 +54,15 @@ graded; only the final project is. Relevant activities include:
 - Rerun the same question in a fresh session or another model and explain differences.
 - Keep a record of errors and how they were established.
 
-Existing owner verification covers a historical V1 query, not every V3 answer.
-V3 has same-author pandas cross-checks, code tests and exposed development
-replays. Those are useful, but differ from an owner checking a current result
-and documenting repeat-run differences. See the
+The earlier owner-verification record covers a historical V1 query. The owner
+now also reports manually filtering the CSV and matching a remembered Bruno
+Fernandes result. A [likely matching V3 trace and later recomputation](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+are linked, with the different prompt wording and incomplete position scope
+disclosed. The exact manual filtering procedure is not preserved. This supports
+a scoped owner attestation, not verification of every V3 answer.
+V3 also has same-author pandas cross-checks, code tests and exposed development
+replays. A fresh-session comparison and untouched final cases remain separate
+activities. See the
 [versioned evidence index](../results/search_agent/README.md) and
 [V1 owner-verification record](../results/search_agent/v1/verification/001_human_verification.md).
 
@@ -72,8 +77,10 @@ any claims reused from it need their own appropriately scoped verification.
 ## Personal writing and source limits
 
 The owner requested that the error analysis and reflection be their own work.
-The assistant therefore prepares evidence links, questions and draft structure,
-without inventing personal experiences, completed checks or explanations.
+The assistant asked questions, preserved the owner's answers, checked source
+records and organised the supplied material into drafts. The owner should review
+those drafts for factual accuracy and personal voice. No missing personal
+experience or completed evaluation is invented.
 An existing `Reflection AI_Project.docx` beside the repo could not be read
 because it was locked. No claim about its contents is made; incorporate relevant
 notes into the Markdown reflection with the owner before final submission.

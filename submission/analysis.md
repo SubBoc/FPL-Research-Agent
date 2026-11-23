@@ -31,7 +31,7 @@ metric, with deterministic tie-breaking. The
 [current specification](../agent_spec.md) documents defaults and missing-data
 handling; prices are historical recordings, not verified deadline snapshots.
 
-## Worked result already saved in the repository
+## Full-season worked result
 
 Question: find the leading midfielders by accumulated points over the complete
 saved 2025/26 season, with a budget of at most £6m and a minimum of 180 minutes.
@@ -55,6 +55,30 @@ the standard-library tools, including ordering across the eligible pool.
 It was authored and run by Codex. It is not independent human authorship or
 external validation. The owner has not yet attested to verification of this V3
 headline in the repository.
+
+## Recent-period result and owner verification
+
+The owner reports manually filtering the CSV and matching a Bruno Fernandes
+answer to a remembered top-midfielder/last-ten question. The
+[located trace and verification record](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+have the corresponding winner and GW29–38 interval. The exact saved prompt
+asks for the top performer across all positions with unlimited budget; this is
+different wording from the owner's recollection.
+
+For this interval, the separate raw-CSV reference calculation places Bruno
+Borges Fernandes first among eligible midfielders: **77 points, 900 minutes,
+recorded price £10.4m at GW38**. These values come from
+[`report.json`](../results/search_agent/v3/verification/bruno_last_ten-20261123T135119Z-cfe0fe19/report.json),
+produced by [`verification/v3/check_bruno_last_ten.py`](../verification/v3/check_bruno_last_ten.py).
+The report compares both traced MID and FWD shortlists with rankings of their
+complete eligible pools, including the recorded minimum of 180 minutes.
+
+This gives a current-version result with a reported owner manual check and a
+separate automated computation. The original manual filters were not recorded,
+and the link to the exact trace is probable rather than established. The app
+searched MID and FWD only, so the original all-position task has partial scope
+even though the restriction is disclosed and the checked numbers agree. The
+case is retrospective verification, not a new held-out test.
 
 ## Interpretation and limits
 

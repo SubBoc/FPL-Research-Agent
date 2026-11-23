@@ -1,66 +1,129 @@
 # Error analysis
 
-Status: AWAITING OWNER WRITING. This is a worksheet, not the completed assessed
-document. The owner will explain the errors and their investigation in their own
-words. Keep the original failures and later confirming evidence separate.
+**Draft for owner review.** This account combines the owner's reported experience
+with preserved configurations, code and traces. Repository inspection and new
+automated calculations were performed by Codex; they are distinguished from the
+owner's reported manual checks. Review this account before submission.
 
-## For each error you choose
+## Data coverage restricted by an inherited scenario
 
-Replace these prompts with your account:
+The research task required access to the complete saved season. Earlier runs
+instead exposed a prepared snapshot ending before the configured decision
+gameweek. The original [full-season request](../results/search_agent/v1/test_runs/002_user_tests_followup.md)
+was not fulfilled, even though later gameweeks were present in the raw source.
 
-- **Task and expected behaviour:** What exactly did you ask? What would count
-  as a correct response under the agreed scope?
-- **Observed error and location:** What happened, in which version, prompt,
-  model step, tool call, configuration or calculation?
-- **Detection and reference:** How did you notice? What did you compare against:
-  raw CSV rows, a separate calculation, a frozen instruction, or trace metadata?
-- **Explanation:** What evidence supports why it happened? What remains a
-  hypothesis? A model switch or long conversation alone does not establish cause.
-- **Change and follow-up:** What changed in the prompt, standing instructions,
-  context files, tool schema or code? Which new evidence tests that change?
-- **Remaining limitation:** How narrowly does the evidence support the fix?
+The owner reports finding `"decision_gameweek": 20` in `scenario.json` and asking
+Codex to make all gameweeks accessible. The owner's
+[statement](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md)
+records that discovery. The preserved
+[scenario](../archive/transfer_demo/demo/scenario.json) and
+[preparation code](../archive/transfer_demo/demo/prepare_demo.py) support the
+explanation: history was filtered using `int(row["GW"]) < decision`. The old
+[tools](../archive/transfer_demo/demo/search_tools.py) exposed the last completed
+gameweek as the decision gameweek minus one.
 
-## Evidence available for you to inspect
+This was a mismatch between the new research objective and the inherited
+snapshot configuration. It was not evidence that the later rows were absent
+from the CSV. The restriction had a purpose in the earlier decision-time demo;
+it did not suit unrestricted historical research. The configured source CSV
+and its fingerprint remain the same in the current
+[configuration](../app/config.json).
 
-These are source pointers, not a completed root-cause analysis or personal account.
+The later release replaced the prepared snapshot loader with full-season raw
+loading and changed interval tools and model instructions. It would therefore
+be inaccurate to describe the implemented repair as only changing one JSON
+value. The [V3 replay record](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
+documents the later behaviour. Those exposed development replays do not establish
+general correctness or replace the original failure record.
 
-| Candidate to discuss | Original record | Questions to investigate |
-| --- | --- | --- |
-| Requested first gameweeks versus a trailing interval | [V1 first-ten test](../results/search_agent/v1/test_runs/003_first_ten_gameweeks.md), [V2 first-five test](../results/search_agent/v2/test_runs/001_first_five_gameweeks.md) | Compare requested bounds, actual JSON arguments, and available tool parameters. Would a clearer user prompt alone have solved the tool's representational limit? |
-| Full-season CSV versus the cutoff exposed to the model | [V1 follow-up, full-season case](../results/search_agent/v1/test_runs/002_user_tests_followup.md), [old snapshot configuration](../archive/transfer_demo/demo/scenario.json) | Which layer limited access: source data, prepared snapshot, policy, or tool? What did you initially assume? |
-| Shortlist produced but comparison not completed | [V1 follow-up, shortlist/comparison case](../results/search_agent/v1/test_runs/002_user_tests_followup.md) | Inspect the successful observation and final response. Does the evidence support the missing-data hypothesis? Has this exact behaviour been retested in V3? |
-| Duplicate gameweeks and tests with faulty expectations | [Historical mistake log](../archive/historical_study/mistakes.md), [preserved verification report](../archive/historical_study/results/10_verification_report.md) | If you include this earlier work, distinguish a faulty analysis from a faulty checker and name raw versus derived reference frames. |
+## Requested early periods replaced by trailing windows
 
-For later period-related behaviour, inspect the
-[V3 replay record](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
-and the pandas report it links. Those replays establish results for exposed
-development cases; they do not settle every other earlier failure.
+This is separate from the coverage cutoff. The
+[V1 first-ten test](../results/search_agent/v1/test_runs/003_first_ten_gameweeks.md)
+requested the opening gameweeks but returned a trailing interval ending at the
+snapshot cutoff. The [V2 first-five test](../results/search_agent/v2/test_runs/001_first_five_gameweeks.md)
+similarly returned a recent window instead of the requested early interval.
+The original prompts, actual arguments, returned bounds and responses are
+preserved in those records and their traces, produced through the corresponding
+version's agent runner and research tools.
 
-If you discuss the final saved request for a top performer “across all positions”,
-inspect its [original trace](../results/search_agent/v3/traces/20261119-175418-c46a36cea301482fbba6c3f19b697730.json).
-The answer discloses a MID/FWD scope. Decide whether you consider that a useful
-limitation statement or an unfulfilled request, and state your criterion before
-grading. Do not silently count it as coverage of goalkeeper and defender research.
+The mismatch can be established by comparing requested and actual bounds; it
+does not require proving that the returned point totals were arithmetically
+wrong. The archived tool interface accepted a trailing-window length and could
+not express arbitrary inclusive start/end bounds. This supports a tool-contract
+explanation. It does not reveal the model's internal reasoning, and the owner's
+exact personal detection steps for this separate case have not been supplied.
 
-## Owner's account
+V3 introduced explicit bounds, period instructions and a guard against conflicting
+actions for common unambiguous phrases. The linked
+[replays](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
+and [raw-data cross-check](../results/search_agent/v3/verification/raw_recomputation.json),
+produced by `verification/v3/run_development_cases.py` and
+`verification/v3/check_intervals.py`, support the repaired cases. They do not
+show that every natural-language interval is understood. Disclosing a substituted
+period in prose does not make it the period requested.
 
-The owner has supplied an account of discovering the configured coverage limit:
+## Double gameweeks and the observation unit
 
-> I discovered that the scenario.json file contained this condition: "decision_gameweek": 20
+The owner identifies double-gameweek handling as another encountered problem.
+The preserved [historical mistake log](../archive/historical_study/mistakes.md)
+records an early analysis step that treated repeated player-gameweek records
+as duplicates. Distinct fixtures can occur in the same gameweek, so removing
+one of them loses valid observations and understates totals.
 
-The owner then asked Codex to make all gameweeks accessible and reports that the
-CSV source stayed the same. The [original statement and source pointers](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md)
-are preserved separately. The archived preparation code filters history to before
-the decision week; this supports a configuration/snapshot explanation for limited
-coverage despite a complete raw file. The later release changed more than the
-configuration value, including the loader and explicit-interval tools.
+The recorded investigation compared fixture identities within repeated
+player-gameweek groups. The resulting rule was to inspect differences before
+dropping rows, remove only fully identical copies, and aggregate distinct
+fixtures. This concerns an earlier analysis stage; the owner's latest account
+does not establish that they personally carried out every investigation in that
+historical log. The [taxonomy](../fpl_data_taxonomy.json),
+[standing instructions](../AGENTS.md), current loader and unit tests preserve
+the relevant fixture-level rules and checks. The
+[saved code-check output](../results/submission/20261123T122256Z-ec517ef8/app_unit_tests.txt)
+is automated evidence, not a new manual check by the owner.
 
-The owner also recalls losing transfer-recommender calculation rules across
-chats, possibly for goalkeepers and defenders. That uncertainty is retained.
-The feature was removed, so the observation concerns the development process;
-it is not evidence of a current research-app calculation defect.
+## Handoff losses during the earlier development process
 
-The owner's post-change verification, supervision choices and future lessons
-are still being discussed in the [conversation notes](reflection_questions.md).
-The final error analysis remains unfinished and should distinguish this coverage
-case from the separate first-versus-last interval failures.
+The owner recalls some calculation rules being lost when moving between chats
+during the initial recommender idea, possibly for goalkeepers and defenders.
+The owner believes most other details were retained. Those qualifications are
+preserved in the [owner account](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md).
+Exact missing formulas and paired before/after records have not been identified.
+
+The feature was subsequently removed. This experience informs the reflection
+on context and handoff files; it is not evidence that the current research app
+has that calculation defect or that context loss caused its interval errors.
+
+## A checked result and a remaining scope distinction
+
+The owner now reports manually filtering the CSV and finding an exact match
+for a remembered Bruno Fernandes answer. The closest
+[saved run](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+has the corresponding interval and winner, but its prompt asks for the top
+performer across all positions rather than specifically for a midfielder.
+The exact remembered prompt and original filtering procedure are not available.
+
+Codex subsequently used a separate raw-CSV pandas calculation, without importing
+the app's tools, to compare the full eligible-pool ordering and every returned
+player statistic. The [report](../results/search_agent/v3/verification/bruno_last_ten-20261123T135119Z-cfe0fe19/report.json),
+produced by `verification/v3/check_bruno_last_ten.py`, records numerical agreement
+within the actual MID/FWD scope. The original trace is unchanged and no model
+request was repeated for that recomputation.
+
+The saved app searched MID and FWD only and disclosed this restriction. Its
+original prompt asked for all positions. Therefore numerical correctness is
+recorded separately from **partial task scope**: the run does not establish an
+unrestricted all-position search or support for goalkeepers and defenders.
+It is a previously exposed result checked retrospectively, not an untouched
+final evaluation.
+
+## What the evidence leaves open
+
+The records support specific errors, configuration and tool-contract findings,
+and checks under stated assumptions. They do not establish the model's internal
+reasoning or a universal accuracy rate. Earlier multi-step failures, including
+the [incomplete shortlist/comparison](../results/search_agent/v1/test_runs/002_user_tests_followup.md),
+are not marked fixed by unrelated period replays. The owner proposes continuing
+manual CSV spot checks and developing future agents through verified, small
+iterations. The [final-check worksheet](final_checks.md) distinguishes completed
+records from evaluation activities still pending.

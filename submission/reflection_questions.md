@@ -85,27 +85,51 @@ identified. The owner later removed the transfer/squad feature, so this is a
 development-process lesson, not a claim that the current research app retains
 that calculation defect.
 
-## Current follow-up questions
+## Owner's answers on verification, supervision and future reliance
 
-Asked in the chat after recording the account above; answers pending:
+The [verbatim account](../results/submission/owner_accounts/2026-11-23_verification_and_lessons.md)
+preserves the owner's latest answers.
 
-- After the full-season change, which question did you personally rerun, and
-  what did you compare it against: the CSV, a separate calculation, the displayed
-  interval, or the apparent plausibility of the response? Further verification
-  can be recorded as pending.
-- How did your supervision change: more specific prompts, a standing rule,
-  reviewing a plan, or inspecting tools? Give an actual example or say if your
-  approach stayed the same.
-- What would you do differently in the next project, and what would you still
-  check yourself? Express your own lesson about scope, context, testing or autonomy.
+The owner remembers asking for the top midfielder by points over the last ten
+gameweeks. Bruno Fernandes was returned, and the owner reports manually filtering
+the CSV and finding an exact match with the response. The precise original
+prompt could not be recalled. A [likely matching saved test](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+has the corresponding winner and interval but asks for the top performer across
+all positions. Do not silently substitute that wording for the remembered
+midfielder question or claim that the owner's manual filter procedure is logged.
+
+The owner improved traceability by recording errors, introducing verification,
+keeping changed prototypes under distinct versions, and archiving retired work.
+The owner found this useful during the move from a recommender to a research tool.
+Do not infer that the owner personally authored every checker, inspected every
+tool call or added a particular system-prompt rule unless separately stated.
+
+Next time, the owner would begin with a rough prototype containing few features,
+verify its basics, and add features iteratively. The owner would continue manual
+CSV-filter spot checks. This is a proposed practice, not an executed random-sample
+evaluation or a claim of known error rates.
+
+## Current drafting status
+
+The owner's answers now cover motivation, scope choices, initial expectations,
+specific problems, detection of the coverage cutoff, a manual verification
+experience, context handoffs, traceability and future reliance. No additional
+interview answer is required to assemble a personal draft from this material.
+
+The [reflection](reflection.md) and [error analysis](error_analysis.md) are now
+reviewable drafts based on those answers and the linked evidence. The owner
+must review their accuracy and voice before submission. Remaining evaluation
+activities are listed in [final_checks.md](final_checks.md); missing tests are
+not filled in through interview answers or retrospectively labelled held-out.
 
 The [lecture connections](lecture_connections.md) identify useful concepts for
 later discussion. The existing Word document beside the repo was locked during
 the earlier review; none of its contents has been inferred.
 
-## Later rounds
+## Optional prompts for the owner's revision
 
-Ask only a small related set at a time, building on what the owner actually says.
+These are optional editing prompts, not additional required interview rounds.
+Use one only when the owner wants to expand or revise a particular point.
 
 ### Prompt engineering and system instructions
 

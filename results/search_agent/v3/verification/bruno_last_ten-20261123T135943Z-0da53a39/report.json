@@ -1,0 +1,1132 @@
+{
+  "producer": "verification/v3/check_bruno_last_ten.py",
+  "verifier_sha256": "856449339af5dde2a2e0cc2e5456fd4c04aace940794ec23abd88fcb05a694da",
+  "created_utc": "2026-11-23T13:59:43.348046+00:00",
+  "protocol": "results\\search_agent\\v3\\verification\\bruno_last_ten_protocol_2026-11-23.json",
+  "protocol_sha256": "c1c2ff0827e70c9c77b0c7bc30535d21e021046a6c2c7edcb265d2664527e77c",
+  "prototype_version": "v3",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "pandas": "3.0.1",
+  "source_csv": "data/raw/fpl_25_26_all gw_merged.csv",
+  "source_sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "reference_frame": "Original fingerprinted raw CSV, then exact full-row copies removed after checking for conflicting player-fixture keys",
+  "evaluation_type": "Previously exposed saved V3 result; not a held-out final evaluation and not a new model run",
+  "human_evidence": "Owner reports filtering the CSV manually and obtaining an exact match for the remembered Bruno result. Exact original prompt and detailed filter procedure were not supplied.",
+  "checks": [
+    {
+      "name": "source_fingerprint",
+      "status": "PASS"
+    },
+    {
+      "name": "schema",
+      "status": "PASS"
+    },
+    {
+      "name": "no_conflicting_key_rows_before_dedup",
+      "status": "PASS"
+    },
+    {
+      "name": "player_fixture_keys_unique_after_exact_copy_removal",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_GW",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_round",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_fixture",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_minutes",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_total_points",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_integer_value",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_nonnegative_expected_goals",
+      "status": "PASS"
+    },
+    {
+      "name": "valid_nonnegative_expected_assists",
+      "status": "PASS"
+    },
+    {
+      "name": "required_bounds_and_units",
+      "status": "PASS"
+    },
+    {
+      "name": "last_ten_of_configured_season",
+      "status": "PASS"
+    },
+    {
+      "name": "original_prompt_identified",
+      "status": "PASS"
+    },
+    {
+      "name": "trace_periods",
+      "status": "PASS"
+    },
+    {
+      "name": "recorded_searches_cover_supported_positions",
+      "status": "PASS"
+    },
+    {
+      "name": "arguments_MID",
+      "status": "PASS"
+    },
+    {
+      "name": "eligible_count_MID",
+      "status": "PASS",
+      "expected": 150,
+      "observed": 150
+    },
+    {
+      "name": "ordered_ids_MID",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_449_name",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_449_position",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_449_team",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_449_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_449_points",
+      "status": "PASS",
+      "expected": 77.0,
+      "observed": 77.0
+    },
+    {
+      "name": "MID_449_minutes",
+      "status": "PASS",
+      "expected": 900.0,
+      "observed": 900.0
+    },
+    {
+      "name": "MID_449_xg",
+      "status": "PASS",
+      "expected": 1.74,
+      "observed": 1.74
+    },
+    {
+      "name": "MID_449_xa",
+      "status": "PASS",
+      "expected": 5.12,
+      "observed": 5.12
+    },
+    {
+      "name": "MID_449_price_millions",
+      "status": "PASS",
+      "expected": 10.4,
+      "observed": 10.4
+    },
+    {
+      "name": "MID_449_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "MID_449_points_per_million",
+      "status": "PASS",
+      "expected": 7.403846153846153,
+      "observed": 7.403846153846153
+    },
+    {
+      "name": "MID_449_xg_per90",
+      "status": "PASS",
+      "expected": 0.174,
+      "observed": 0.174
+    },
+    {
+      "name": "MID_449_xa_per90",
+      "status": "PASS",
+      "expected": 0.512,
+      "observed": 0.512
+    },
+    {
+      "name": "MID_449_xgi_per90",
+      "status": "PASS",
+      "expected": 0.6859999999999999,
+      "observed": 0.6859999999999999
+    },
+    {
+      "name": "MID_515_name",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_515_position",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_515_team",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_515_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_515_points",
+      "status": "PASS",
+      "expected": 74.0,
+      "observed": 74.0
+    },
+    {
+      "name": "MID_515_minutes",
+      "status": "PASS",
+      "expected": 713.0,
+      "observed": 713.0
+    },
+    {
+      "name": "MID_515_xg",
+      "status": "PASS",
+      "expected": 3.8999999999999995,
+      "observed": 3.9
+    },
+    {
+      "name": "MID_515_xa",
+      "status": "PASS",
+      "expected": 0.8200000000000001,
+      "observed": 0.8200000000000001
+    },
+    {
+      "name": "MID_515_price_millions",
+      "status": "PASS",
+      "expected": 7.6,
+      "observed": 7.6
+    },
+    {
+      "name": "MID_515_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "MID_515_points_per_million",
+      "status": "PASS",
+      "expected": 9.736842105263158,
+      "observed": 9.736842105263158
+    },
+    {
+      "name": "MID_515_xg_per90",
+      "status": "PASS",
+      "expected": 0.4922861150070125,
+      "observed": 0.49228611500701264
+    },
+    {
+      "name": "MID_515_xa_per90",
+      "status": "PASS",
+      "expected": 0.10350631136044883,
+      "observed": 0.10350631136044883
+    },
+    {
+      "name": "MID_515_xgi_per90",
+      "status": "PASS",
+      "expected": 0.5957924263674613,
+      "observed": 0.5957924263674613
+    },
+    {
+      "name": "MID_517_name",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_517_position",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_517_team",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_517_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_517_points",
+      "status": "PASS",
+      "expected": 61.0,
+      "observed": 61.0
+    },
+    {
+      "name": "MID_517_minutes",
+      "status": "PASS",
+      "expected": 826.0,
+      "observed": 826.0
+    },
+    {
+      "name": "MID_517_xg",
+      "status": "PASS",
+      "expected": 0.5900000000000001,
+      "observed": 0.5900000000000001
+    },
+    {
+      "name": "MID_517_xa",
+      "status": "PASS",
+      "expected": 1.7000000000000002,
+      "observed": 1.7000000000000002
+    },
+    {
+      "name": "MID_517_price_millions",
+      "status": "PASS",
+      "expected": 5.7,
+      "observed": 5.7
+    },
+    {
+      "name": "MID_517_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "MID_517_points_per_million",
+      "status": "PASS",
+      "expected": 10.701754385964913,
+      "observed": 10.701754385964913
+    },
+    {
+      "name": "MID_517_xg_per90",
+      "status": "PASS",
+      "expected": 0.0642857142857143,
+      "observed": 0.0642857142857143
+    },
+    {
+      "name": "MID_517_xa_per90",
+      "status": "PASS",
+      "expected": 0.1852300242130751,
+      "observed": 0.1852300242130751
+    },
+    {
+      "name": "MID_517_xgi_per90",
+      "status": "PASS",
+      "expected": 0.24951573849878933,
+      "observed": 0.24951573849878933
+    },
+    {
+      "name": "MID_387_name",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_387_position",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_387_team",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_387_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_387_points",
+      "status": "PASS",
+      "expected": 56.0,
+      "observed": 56.0
+    },
+    {
+      "name": "MID_387_minutes",
+      "status": "PASS",
+      "expected": 900.0,
+      "observed": 900.0
+    },
+    {
+      "name": "MID_387_xg",
+      "status": "PASS",
+      "expected": 1.22,
+      "observed": 1.22
+    },
+    {
+      "name": "MID_387_xa",
+      "status": "PASS",
+      "expected": 2.4,
+      "observed": 2.4
+    },
+    {
+      "name": "MID_387_price_millions",
+      "status": "PASS",
+      "expected": 7.1,
+      "observed": 7.1
+    },
+    {
+      "name": "MID_387_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "MID_387_points_per_million",
+      "status": "PASS",
+      "expected": 7.887323943661972,
+      "observed": 7.887323943661972
+    },
+    {
+      "name": "MID_387_xg_per90",
+      "status": "PASS",
+      "expected": 0.122,
+      "observed": 0.122
+    },
+    {
+      "name": "MID_387_xa_per90",
+      "status": "PASS",
+      "expected": 0.24,
+      "observed": 0.24
+    },
+    {
+      "name": "MID_387_xgi_per90",
+      "status": "PASS",
+      "expected": 0.362,
+      "observed": 0.362
+    },
+    {
+      "name": "MID_242_name",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_242_position",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_242_team",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_242_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "MID_242_points",
+      "status": "PASS",
+      "expected": 48.0,
+      "observed": 48.0
+    },
+    {
+      "name": "MID_242_minutes",
+      "status": "PASS",
+      "expected": 891.0,
+      "observed": 891.0
+    },
+    {
+      "name": "MID_242_xg",
+      "status": "PASS",
+      "expected": 1.92,
+      "observed": 1.92
+    },
+    {
+      "name": "MID_242_xa",
+      "status": "PASS",
+      "expected": 1.38,
+      "observed": 1.3800000000000001
+    },
+    {
+      "name": "MID_242_price_millions",
+      "status": "PASS",
+      "expected": 5.3,
+      "observed": 5.3
+    },
+    {
+      "name": "MID_242_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "MID_242_points_per_million",
+      "status": "PASS",
+      "expected": 9.056603773584905,
+      "observed": 9.056603773584905
+    },
+    {
+      "name": "MID_242_xg_per90",
+      "status": "PASS",
+      "expected": 0.1939393939393939,
+      "observed": 0.1939393939393939
+    },
+    {
+      "name": "MID_242_xa_per90",
+      "status": "PASS",
+      "expected": 0.13939393939393938,
+      "observed": 0.1393939393939394
+    },
+    {
+      "name": "MID_242_xgi_per90",
+      "status": "PASS",
+      "expected": 0.3333333333333333,
+      "observed": 0.3333333333333333
+    },
+    {
+      "name": "arguments_FWD",
+      "status": "PASS"
+    },
+    {
+      "name": "eligible_count_FWD",
+      "status": "PASS",
+      "expected": 38,
+      "observed": 38
+    },
+    {
+      "name": "ordered_ids_FWD",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_64_name",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_64_position",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_64_team",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_64_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_64_points",
+      "status": "PASS",
+      "expected": 68.0,
+      "observed": 68.0
+    },
+    {
+      "name": "FWD_64_minutes",
+      "status": "PASS",
+      "expected": 759.0,
+      "observed": 759.0
+    },
+    {
+      "name": "FWD_64_xg",
+      "status": "PASS",
+      "expected": 5.6,
+      "observed": 5.6
+    },
+    {
+      "name": "FWD_64_xa",
+      "status": "PASS",
+      "expected": 0.17,
+      "observed": 0.17
+    },
+    {
+      "name": "FWD_64_price_millions",
+      "status": "PASS",
+      "expected": 8.7,
+      "observed": 8.7
+    },
+    {
+      "name": "FWD_64_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "FWD_64_points_per_million",
+      "status": "PASS",
+      "expected": 7.816091954022989,
+      "observed": 7.816091954022989
+    },
+    {
+      "name": "FWD_64_xg_per90",
+      "status": "PASS",
+      "expected": 0.6640316205533596,
+      "observed": 0.6640316205533596
+    },
+    {
+      "name": "FWD_64_xa_per90",
+      "status": "PASS",
+      "expected": 0.02015810276679842,
+      "observed": 0.02015810276679842
+    },
+    {
+      "name": "FWD_64_xgi_per90",
+      "status": "PASS",
+      "expected": 0.684189723320158,
+      "observed": 0.684189723320158
+    },
+    {
+      "name": "FWD_624_name",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_624_position",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_624_team",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_624_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_624_points",
+      "status": "PASS",
+      "expected": 56.0,
+      "observed": 56.0
+    },
+    {
+      "name": "FWD_624_minutes",
+      "status": "PASS",
+      "expected": 897.0,
+      "observed": 897.0
+    },
+    {
+      "name": "FWD_624_xg",
+      "status": "PASS",
+      "expected": 1.31,
+      "observed": 1.31
+    },
+    {
+      "name": "FWD_624_xa",
+      "status": "PASS",
+      "expected": 1.6500000000000001,
+      "observed": 1.65
+    },
+    {
+      "name": "FWD_624_price_millions",
+      "status": "PASS",
+      "expected": 7.8,
+      "observed": 7.8
+    },
+    {
+      "name": "FWD_624_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "FWD_624_points_per_million",
+      "status": "PASS",
+      "expected": 7.17948717948718,
+      "observed": 7.17948717948718
+    },
+    {
+      "name": "FWD_624_xg_per90",
+      "status": "PASS",
+      "expected": 0.131438127090301,
+      "observed": 0.131438127090301
+    },
+    {
+      "name": "FWD_624_xa_per90",
+      "status": "PASS",
+      "expected": 0.16555183946488294,
+      "observed": 0.16555183946488294
+    },
+    {
+      "name": "FWD_624_xgi_per90",
+      "status": "PASS",
+      "expected": 0.29698996655518395,
+      "observed": 0.29698996655518395
+    },
+    {
+      "name": "FWD_500_name",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_500_position",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_500_team",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_500_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_500_points",
+      "status": "PASS",
+      "expected": 53.0,
+      "observed": 53.0
+    },
+    {
+      "name": "FWD_500_minutes",
+      "status": "PASS",
+      "expected": 543.0,
+      "observed": 543.0
+    },
+    {
+      "name": "FWD_500_xg",
+      "status": "PASS",
+      "expected": 3.6400000000000006,
+      "observed": 3.64
+    },
+    {
+      "name": "FWD_500_xa",
+      "status": "PASS",
+      "expected": 0.5800000000000001,
+      "observed": 0.58
+    },
+    {
+      "name": "FWD_500_price_millions",
+      "status": "PASS",
+      "expected": 5.5,
+      "observed": 5.5
+    },
+    {
+      "name": "FWD_500_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "FWD_500_points_per_million",
+      "status": "PASS",
+      "expected": 9.636363636363637,
+      "observed": 9.636363636363637
+    },
+    {
+      "name": "FWD_500_xg_per90",
+      "status": "PASS",
+      "expected": 0.6033149171270719,
+      "observed": 0.6033149171270719
+    },
+    {
+      "name": "FWD_500_xa_per90",
+      "status": "PASS",
+      "expected": 0.09613259668508288,
+      "observed": 0.09613259668508287
+    },
+    {
+      "name": "FWD_500_xgi_per90",
+      "status": "PASS",
+      "expected": 0.6994475138121549,
+      "observed": 0.6994475138121546
+    },
+    {
+      "name": "FWD_526_name",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_526_position",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_526_team",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_526_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_526_points",
+      "status": "PASS",
+      "expected": 48.0,
+      "observed": 48.0
+    },
+    {
+      "name": "FWD_526_minutes",
+      "status": "PASS",
+      "expected": 709.0,
+      "observed": 709.0
+    },
+    {
+      "name": "FWD_526_xg",
+      "status": "PASS",
+      "expected": 2.23,
+      "observed": 2.23
+    },
+    {
+      "name": "FWD_526_xa",
+      "status": "PASS",
+      "expected": 0.36,
+      "observed": 0.36
+    },
+    {
+      "name": "FWD_526_price_millions",
+      "status": "PASS",
+      "expected": 5.9,
+      "observed": 5.9
+    },
+    {
+      "name": "FWD_526_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "FWD_526_points_per_million",
+      "status": "PASS",
+      "expected": 8.135593220338983,
+      "observed": 8.135593220338983
+    },
+    {
+      "name": "FWD_526_xg_per90",
+      "status": "PASS",
+      "expected": 0.28307475317348374,
+      "observed": 0.28307475317348374
+    },
+    {
+      "name": "FWD_526_xa_per90",
+      "status": "PASS",
+      "expected": 0.045698166431593794,
+      "observed": 0.045698166431593794
+    },
+    {
+      "name": "FWD_526_xgi_per90",
+      "status": "PASS",
+      "expected": 0.32877291960507754,
+      "observed": 0.32877291960507754
+    },
+    {
+      "name": "FWD_311_name",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_311_position",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_311_team",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_311_interval",
+      "status": "PASS"
+    },
+    {
+      "name": "FWD_311_points",
+      "status": "PASS",
+      "expected": 48.0,
+      "observed": 48.0
+    },
+    {
+      "name": "FWD_311_minutes",
+      "status": "PASS",
+      "expected": 586.0,
+      "observed": 586.0
+    },
+    {
+      "name": "FWD_311_xg",
+      "status": "PASS",
+      "expected": 2.73,
+      "observed": 2.73
+    },
+    {
+      "name": "FWD_311_xa",
+      "status": "PASS",
+      "expected": 0.07,
+      "observed": 0.07
+    },
+    {
+      "name": "FWD_311_price_millions",
+      "status": "PASS",
+      "expected": 5.1,
+      "observed": 5.1
+    },
+    {
+      "name": "FWD_311_price_gameweek",
+      "status": "PASS",
+      "expected": 38.0,
+      "observed": 38
+    },
+    {
+      "name": "FWD_311_points_per_million",
+      "status": "PASS",
+      "expected": 9.411764705882353,
+      "observed": 9.411764705882353
+    },
+    {
+      "name": "FWD_311_xg_per90",
+      "status": "PASS",
+      "expected": 0.41928327645051194,
+      "observed": 0.41928327645051194
+    },
+    {
+      "name": "FWD_311_xa_per90",
+      "status": "PASS",
+      "expected": 0.01075085324232082,
+      "observed": 0.01075085324232082
+    },
+    {
+      "name": "FWD_311_xgi_per90",
+      "status": "PASS",
+      "expected": 0.4300341296928327,
+      "observed": 0.4300341296928327
+    },
+    {
+      "name": "saved_prose_winner",
+      "status": "PASS"
+    },
+    {
+      "name": "saved_prose_numbers",
+      "status": "PASS"
+    },
+    {
+      "name": "scope_restriction_disclosed",
+      "status": "PASS"
+    }
+  ],
+  "scope_assessment": "PARTIAL_SCOPE: saved prompt asked for all positions; tool searches cover MID/FWD only.",
+  "trace": "results/search_agent/v3/traces/20261119-175418-c46a36cea301482fbba6c3f19b697730.json",
+  "trace_sha256": "e8f436fbe589acaab7e368bd0f6e46ca8a87ff46773e3952573d807d36cdc15d",
+  "original_prompt": "Give me the top performer in terms of points across all positions in gw 29-38. Unlimited budget",
+  "saved_answer": "Bruno Fernandes (Man Utd) was the top performer: 77 points across GW29–38, with 900 minutes. This covers MID and FWD players meeting the 180-minute minimum; his recorded price was £10.4m at GW38. Historical data only—no forecast or injury information.",
+  "original_model_routes": [
+    {
+      "step": 0,
+      "models": [
+        "gpt-5.6-luna"
+      ]
+    },
+    {
+      "step": 1,
+      "models": [
+        "gpt-5.6-luna"
+      ]
+    },
+    {
+      "step": 2,
+      "models": [
+        "gpt-5.6-luna"
+      ]
+    }
+  ],
+  "sampling_and_seed": "not exposed",
+  "reference_shortlists": {
+    "MID": [
+      {
+        "element": "449",
+        "name": "Bruno Borges Fernandes",
+        "position": "MID",
+        "team": "Man Utd",
+        "value": 104,
+        "GW": 38,
+        "points": 77,
+        "minutes": 900,
+        "xg": 1.74,
+        "xa": 5.12,
+        "fixture_count": 10,
+        "price_millions": 10.4,
+        "price_gameweek": 38,
+        "points_per_million": 7.4038461538,
+        "xg_per90": 0.174,
+        "xa_per90": 0.512,
+        "xgi_per90": 0.686
+      },
+      {
+        "element": "515",
+        "name": "Morgan Gibbs-White",
+        "position": "MID",
+        "team": "Nott'm Forest",
+        "value": 76,
+        "GW": 38,
+        "points": 74,
+        "minutes": 713,
+        "xg": 3.9,
+        "xa": 0.82,
+        "fixture_count": 10,
+        "price_millions": 7.6,
+        "price_gameweek": 38,
+        "points_per_million": 9.7368421053,
+        "xg_per90": 0.492286115,
+        "xa_per90": 0.1035063114,
+        "xgi_per90": 0.5957924264
+      },
+      {
+        "element": "517",
+        "name": "Elliot Anderson",
+        "position": "MID",
+        "team": "Nott'm Forest",
+        "value": 57,
+        "GW": 38,
+        "points": 61,
+        "minutes": 826,
+        "xg": 0.59,
+        "xa": 1.7,
+        "fixture_count": 10,
+        "price_millions": 5.7,
+        "price_gameweek": 38,
+        "points_per_million": 10.701754386,
+        "xg_per90": 0.0642857143,
+        "xa_per90": 0.1852300242,
+        "xgi_per90": 0.2495157385
+      },
+      {
+        "element": "387",
+        "name": "Dominik Szoboszlai",
+        "position": "MID",
+        "team": "Liverpool",
+        "value": 71,
+        "GW": 38,
+        "points": 56,
+        "minutes": 900,
+        "xg": 1.22,
+        "xa": 2.4,
+        "fixture_count": 10,
+        "price_millions": 7.1,
+        "price_gameweek": 38,
+        "points_per_million": 7.8873239437,
+        "xg_per90": 0.122,
+        "xa_per90": 0.24,
+        "xgi_per90": 0.362
+      },
+      {
+        "element": "242",
+        "name": "Kiernan Dewsbury-Hall",
+        "position": "MID",
+        "team": "Everton",
+        "value": 53,
+        "GW": 38,
+        "points": 48,
+        "minutes": 891,
+        "xg": 1.92,
+        "xa": 1.38,
+        "fixture_count": 10,
+        "price_millions": 5.3,
+        "price_gameweek": 38,
+        "points_per_million": 9.0566037736,
+        "xg_per90": 0.1939393939,
+        "xa_per90": 0.1393939394,
+        "xgi_per90": 0.3333333333
+      }
+    ],
+    "FWD": [
+      {
+        "element": "64",
+        "name": "Ollie Watkins",
+        "position": "FWD",
+        "team": "Aston Villa",
+        "value": 87,
+        "GW": 38,
+        "points": 68,
+        "minutes": 759,
+        "xg": 5.6,
+        "xa": 0.17,
+        "fixture_count": 10,
+        "price_millions": 8.7,
+        "price_gameweek": 38,
+        "points_per_million": 7.816091954,
+        "xg_per90": 0.6640316206,
+        "xa_per90": 0.0201581028,
+        "xgi_per90": 0.6841897233
+      },
+      {
+        "element": "624",
+        "name": "Jarrod Bowen",
+        "position": "FWD",
+        "team": "West Ham",
+        "value": 78,
+        "GW": 38,
+        "points": 56,
+        "minutes": 897,
+        "xg": 1.31,
+        "xa": 1.65,
+        "fixture_count": 10,
+        "price_millions": 7.8,
+        "price_gameweek": 38,
+        "points_per_million": 7.1794871795,
+        "xg_per90": 0.1314381271,
+        "xa_per90": 0.1655518395,
+        "xgi_per90": 0.2969899666
+      },
+      {
+        "element": "500",
+        "name": "William Osula",
+        "position": "FWD",
+        "team": "Newcastle",
+        "value": 55,
+        "GW": 38,
+        "points": 53,
+        "minutes": 543,
+        "xg": 3.64,
+        "xa": 0.58,
+        "fixture_count": 10,
+        "price_millions": 5.5,
+        "price_gameweek": 38,
+        "points_per_million": 9.6363636364,
+        "xg_per90": 0.6033149171,
+        "xa_per90": 0.0961325967,
+        "xgi_per90": 0.6994475138
+      },
+      {
+        "element": "526",
+        "name": "Igor Jesus Maciel da Cruz",
+        "position": "FWD",
+        "team": "Nott'm Forest",
+        "value": 59,
+        "GW": 38,
+        "points": 48,
+        "minutes": 709,
+        "xg": 2.23,
+        "xa": 0.36,
+        "fixture_count": 10,
+        "price_millions": 5.9,
+        "price_gameweek": 38,
+        "points_per_million": 8.1355932203,
+        "xg_per90": 0.2830747532,
+        "xa_per90": 0.0456981664,
+        "xgi_per90": 0.3287729196
+      },
+      {
+        "element": "311",
+        "name": "Norberto Bercique Gomes Betuncal",
+        "position": "FWD",
+        "team": "Everton",
+        "value": 51,
+        "GW": 38,
+        "points": 48,
+        "minutes": 586,
+        "xg": 2.73,
+        "xa": 0.07,
+        "fixture_count": 10,
+        "price_millions": 5.1,
+        "price_gameweek": 38,
+        "points_per_million": 9.4117647059,
+        "xg_per90": 0.4192832765,
+        "xa_per90": 0.0107508532,
+        "xgi_per90": 0.4300341297
+      }
+    ]
+  },
+  "supported_scope_winner": {
+    "element": "449",
+    "name": "Bruno Borges Fernandes",
+    "position": "MID",
+    "team": "Man Utd",
+    "value": 104,
+    "GW": 38,
+    "points": 77,
+    "minutes": 900,
+    "xg": 1.74,
+    "xa": 5.12,
+    "fixture_count": 10,
+    "price_millions": 10.4,
+    "price_gameweek": 38,
+    "points_per_million": 7.4038461538,
+    "xg_per90": 0.174,
+    "xa_per90": 0.512,
+    "xgi_per90": 0.686
+  },
+  "winner_fixture_rows": "winner_fixture_rows.csv",
+  "raw_rows": 29757,
+  "deduplicated_rows": 29747,
+  "numerical_status": "PASS",
+  "source_sha256_after": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "raw_unchanged": true
+}

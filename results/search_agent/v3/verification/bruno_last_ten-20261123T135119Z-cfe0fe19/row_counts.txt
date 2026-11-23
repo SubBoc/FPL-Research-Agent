@@ -1,0 +1,12 @@
+[inspect repeated player-fixture keys before dropping anything] 29757 -> 20 rows
+[remove fully identical copies only; preserve distinct double-gameweek fixtures] 29757 -> 29747 rows
+[price/context rows at or before interval end] 29747 -> 29747 rows
+[select latest context row per player; not deduplication of measurements] 29747 -> 841 rows
+[inclusive requested interval] 29747 -> 8224 rows
+[aggregate distinct fixture records to player totals] 8224 -> 841 rows
+[join interval totals to end-period player context] 841 -> 841 rows
+[position, minutes and recorded price eligibility for MID] 841 -> 150 rows
+[rank full eligible pool then retain shortlist for MID] 150 -> 5 rows
+[position, minutes and recorded price eligibility for FWD] 841 -> 38 rows
+[rank full eligible pool then retain shortlist for FWD] 38 -> 5 rows
+[export winner fixture rows for owner inspection] 8224 -> 10 rows

@@ -11,10 +11,10 @@ The [requirements checklist](submission/requirements.md) records the latest
 submission email and the syllabus criteria. The [analysis](submission/analysis.md)
 explains the question, method and a traceable worked result.
 
-**The submission is not yet complete:** the owner is writing the
+**The submission still needs owner review and final checks:** the
 [error analysis](submission/error_analysis.md) and
-[one-page reflection](submission/reflection.md). These are explicitly marked
-drafts. [Reflection questions](submission/reflection_questions.md) and a
+[concise personal reflection](submission/reflection.md) are substantive drafts
+organised from the owner's answers. [Working answers](submission/reflection_questions.md) and a
 [final-check worksheet](submission/final_checks.md) support that work.
 
 | Location | What to find |
@@ -98,7 +98,7 @@ The archived study retains its original dependency specification and evidence.
 Prototype evidence is separated by version in [the evidence index](results/search_agent/README.md). The active app is V3; V1 and V2 runtimes and evidence are preserved. See [the version policy](versions/README.md).
 
 V3 raw-data cross-check: `python verification/v3/check_intervals.py` (requires pandas).
-That existing verifier replaces its own report when run directly. To preserve
+That verifier replaces its own report when run directly. To preserve
 earlier evidence and run the checks in an isolated copy, use:
 
 ```powershell
@@ -108,6 +108,11 @@ python verification/shared/audit_submission.py
 This runs local checks without hosted-model calls, preserves new evidence under
 `results/submission/`, and reports unfinished documents separately from code
 checks. It does not grade the owner's writing or establish general model accuracy.
+
+The located Bruno Fernandes result has its own [verification record](results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md).
+Recompute it without a hosted model call using
+`python verification/v3/check_bruno_last_ten.py`; each run preserves new evidence
+and grades numerical agreement separately from the original prompt's position scope.
 
 ## Preparing the Blackboard ZIP
 

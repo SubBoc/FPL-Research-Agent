@@ -21,3 +21,20 @@ python verification/v3/run_development_cases.py
 
 The first script requires pandas from `requirements-verification.txt`. Raw CSVs
 are only read. Use separate untouched requests for final evaluation.
+
+## Located Bruno Fernandes result
+
+`check_bruno_last_ten.py` verifies the saved recent-period result against a
+separate pandas aggregation of the original CSV. It does not import app tools
+or call a hosted model. It reads the recorded criteria first and saves a new
+dated directory on every run, including the report, row counts and the winner's
+fixture rows. It checks the full eligible-pool ranking, not only Bruno's total.
+
+```powershell
+python verification/v3/check_bruno_last_ten.py
+```
+
+See the [test record](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md).
+The saved prompt differs from the owner's approximate recollection; numerical
+agreement is separate from the prompt's unrestricted position request. This is
+retrospective verification of an exposed result, not an untouched final test.

@@ -33,3 +33,9 @@ in `archive/transfer_demo/`. Shared archive verification is under
 `shared/verification/` and is separate from version-specific human checks.
 
 Source CSVs and the GW19 research snapshot stay shared. V3 changes period selection and extends coverage to GW38; the old evidence still records the earlier behaviour. See [the version policy](../../versions/README.md).
+
+The [located V3 Bruno Fernandes result](v3/test_runs/002_bruno_last_ten_verification.md)
+now links the original trace, the owner's later manual-check attestation, and
+a separate retrospective raw-CSV recomputation. Numerical agreement and the
+original request's incomplete position scope are graded separately. No new
+held-out performance or hosted-model rerun is claimed by that record.

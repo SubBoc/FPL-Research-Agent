@@ -1,7 +1,10 @@
 # Focused final checks for the owner
 
-Status: NOT EXECUTED by this worksheet. Existing code and development evidence
-are linked below. Do not turn unchecked boxes into pass claims.
+Status: PARTIALLY EVIDENCED. The owner now reports a manual Bruno Fernandes
+CSV-filter check; the likely matching V3 trace and later separate recomputation
+are [recorded](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md).
+Exact remembered prompt wording and the original detailed filter procedure are
+not preserved. The remaining boxes below are not automatically marked complete.
 
 The course assesses what you checked, how, and against what. It does not require
 testing indefinitely. Complete a defensible current-result check, record a
