@@ -27,3 +27,14 @@ header as if it were executed stdout. The corrected wrapper identifies the
 console-output section explicitly and compares all of it, normalising whitespace
 only. The original transcript, archived check code and saved historical outcomes
 were not changed. The complete audit was rerun after the comparison correction.
+
+## Exported ZIP verification
+
+The full audit also passed from an extracted ZIP without Git metadata. The
+[package record](exported_zip-e1815af/package_check.json) identifies the exact
+tested commit and ZIP fingerprint; the
+[exported-copy audit](exported_zip-e1815af/20261123T144302Z-ba7519a3/audit.json)
+and [console log](exported_zip-e1815af/audit_console.txt) preserve the results.
+This checks the reorganised files after Git export as well as the local working
+copy. Later additions of these logs and navigation links do not change the tested
+app or verification code.

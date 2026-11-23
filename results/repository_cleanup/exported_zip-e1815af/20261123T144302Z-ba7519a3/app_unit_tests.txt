@@ -1,0 +1,19 @@
+[load] 29757 raw fixture rows
+[dedup] 29757 -> 29747; fully identical copies only
+[price cutoff] 29747 -> 29747 fixture rows at/before GW38
+[catalogue] 29747 fixture rows -> 841 player snapshots
+
+STDERR:
+..................127.0.0.1 - - [23/Nov/2026 15:43:06] "POST /api/search HTTP/1.1" 400 -
+127.0.0.1 - - [23/Nov/2026 15:43:06] "POST /api/search HTTP/1.1" 400 -
+127.0.0.1 - - [23/Nov/2026 15:43:06] "POST /api/search HTTP/1.1" 403 -
+.127.0.0.1 - - [23/Nov/2026 15:43:07] "POST /api/search HTTP/1.1" 502 -
+.127.0.0.1 - - [23/Nov/2026 15:43:07] "GET /api/snapshot HTTP/1.1" 200 -
+127.0.0.1 - - [23/Nov/2026 15:43:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [23/Nov/2026 15:43:07] "GET /api/demo HTTP/1.1" 404 -
+.127.0.0.1 - - [23/Nov/2026 15:43:08] "POST /api/search HTTP/1.1" 200 -
+..
+----------------------------------------------------------------------
+Ran 23 tests in 3.680s
+
+OK

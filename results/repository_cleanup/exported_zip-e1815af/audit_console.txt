@@ -1,0 +1,21 @@
+[PASS] submission_files_present
+[PASS] submission_links_resolve
+[PASS] all_original_files_present
+[PASS] preserved_files_unchanged
+[PASS] v3_runtime_unchanged
+[PASS] archived_source_fingerprints
+[PASS] raw_files_match_source_baseline
+[PASS] app_preflight
+[PASS] app_unit_tests
+[PASS] frontend_syntax
+[PASS] pinned_verification_dependency
+[PASS] raw_interval_recomputation
+[PASS] raw_recomputation_cases
+[PASS] preserved_legacy_checks
+[PASS] raw_files_unchanged_by_audit
+[PASS] earlier_verification_report_unchanged
+Report: results\repository_cleanup\20261123T144302Z-ba7519a3\audit.json
+Code/structure: PASS
+Submission: INCOMPLETE_PENDING_OWNER_WORK
+
+STDERR:

@@ -66,3 +66,7 @@ their recorded status.
 Historical records are preserved exactly and may mention old paths. Their
 [relocation index](appendix/FILE_INDEX.md) maps those paths to the current files.
 The evaluation links in this guide and the root documents use the current layout.
+
+The [exported ZIP check](results/repository_cleanup/exported_zip-e1815af/package_check.json)
+also ran the full audit without Git metadata, checking the submission as an
+extracted package rather than relying only on the developer's working directory.

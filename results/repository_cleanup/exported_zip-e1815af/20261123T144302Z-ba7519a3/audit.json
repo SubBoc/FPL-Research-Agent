@@ -1,0 +1,176 @@
+{
+  "producer": "verification/shared/audit_submission.py",
+  "created_utc": "2026-11-23T14:43:02.704506+00:00",
+  "scope": "Code and submission structure; no hosted-model calls or new human verification.",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "prototype_version": {
+    "prototype_version": "v3",
+    "released_on": "2026-11-19",
+    "scope": "Full saved 2025/26 season and explicit inclusive gameweek intervals"
+  },
+  "checks": [
+    {
+      "name": "submission_files_present",
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "name": "submission_links_resolve",
+      "status": "PASS",
+      "broken": []
+    },
+    {
+      "name": "all_original_files_present",
+      "status": "PASS",
+      "source_commit": "f01791140dfc89eab12897e44a408b5996995d32",
+      "original_file_count": 222,
+      "missing": []
+    },
+    {
+      "name": "preserved_files_unchanged",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "name": "v3_runtime_unchanged",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "name": "archived_source_fingerprints",
+      "status": "PASS",
+      "file_count": 116,
+      "mismatches": []
+    },
+    {
+      "name": "raw_files_match_source_baseline",
+      "status": "PASS",
+      "files": [
+        {
+          "path": "data\\raw\\fpl_25_26_all gw_merged.csv",
+          "sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+          "matches_head_or_preservation_baseline": true
+        },
+        {
+          "path": "data\\raw\\fpl_26_27_merged (up to gw 6).csv",
+          "sha256": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551",
+          "matches_head_or_preservation_baseline": true
+        }
+      ]
+    },
+    {
+      "name": "app_preflight",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "app/serve.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "app_preflight.txt"
+    },
+    {
+      "name": "app_unit_tests",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "app",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "log": "app_unit_tests.txt"
+    },
+    {
+      "name": "frontend_syntax",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.EXE",
+        "--check",
+        "app/web/app.js"
+      ],
+      "exit_code": 0,
+      "log": "frontend_syntax.txt"
+    },
+    {
+      "name": "pinned_verification_dependency",
+      "status": "PASS",
+      "expected": "3.0.1",
+      "observed": "3.0.1",
+      "source": "verification/requirements.txt"
+    },
+    {
+      "name": "raw_interval_recomputation",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/v3/check_intervals.py"
+      ],
+      "exit_code": 0,
+      "log": "raw_interval_recomputation.txt"
+    },
+    {
+      "name": "raw_recomputation_cases",
+      "status": "PASS",
+      "case_count": 9,
+      "producer": "verification/v3/check_intervals.py",
+      "report": "raw_recomputation.json"
+    },
+    {
+      "name": "preserved_legacy_checks",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/shared/replay_preserved_checks.py"
+      ],
+      "exit_code": 0,
+      "log": "preserved_legacy_checks.txt"
+    },
+    {
+      "name": "raw_files_unchanged_by_audit",
+      "status": "PASS",
+      "sha256_after": {
+        "data\\raw\\fpl_25_26_all gw_merged.csv": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+        "data\\raw\\fpl_26_27_merged (up to gw 6).csv": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551"
+      }
+    },
+    {
+      "name": "earlier_verification_report_unchanged",
+      "status": "PASS"
+    }
+  ],
+  "source_commit": "f01791140dfc89eab12897e44a408b5996995d32",
+  "working_tree_at_start": "Exported ZIP without Git metadata; original-file manifest used as baseline.",
+  "raw_sha256_before": {
+    "data\\raw\\fpl_25_26_all gw_merged.csv": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+    "data\\raw\\fpl_26_27_merged (up to gw 6).csv": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551"
+  },
+  "taxonomy_version": "1.0",
+  "pandas": "3.0.1",
+  "personal_documents": {
+    "status": "OWNER_REVIEW_REQUIRED",
+    "drafts": [],
+    "note": "File presence and marker checks cannot grade writing or establish personal authorship."
+  },
+  "code_and_structure_status": "PASS",
+  "submission_readiness": "INCOMPLETE_PENDING_OWNER_WORK",
+  "pending_owner_work": [
+    "Review the owner-based error-analysis and reflection drafts.",
+    "Retain the scoped owner manual-check attestation; record a fresh-session comparison.",
+    "Freeze and execute final cases before claiming held-out performance.",
+    "Confirm GitHub access for marker; export final matching committed ZIP for Blackboard."
+  ]
+}

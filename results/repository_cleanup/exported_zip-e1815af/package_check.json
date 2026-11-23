@@ -1,0 +1,11 @@
+{
+  "producer": "verification/shared/audit_submission.py executed from exported ZIP",
+  "exported_commit": "e1815af3094279b24fe532de00ea335b6db1bd3c",
+  "zip_sha256": "36ec2c62c15b74d52dafdbf30520153cfb3ab02b58874847f71b57784f1bfae5",
+  "git_metadata_present_in_export": false,
+  "exported_audit_exit_code": 0,
+  "new_reports": [
+    "results\\repository_cleanup\\exported_zip-e1815af\\20261123T144302Z-ba7519a3",
+    "results\\repository_cleanup\\exported_zip-e1815af\\legacy-20261123T144315Z-34edbcbf"
+  ]
+}
