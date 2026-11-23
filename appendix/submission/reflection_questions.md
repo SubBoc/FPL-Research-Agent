@@ -109,6 +109,24 @@ verify its basics, and add features iteratively. The owner would continue manual
 CSV-filter spot checks. This is a proposed practice, not an executed random-sample
 evaluation or a claim of known error rates.
 
+## Owner's learning about tool calls
+
+In the follow-up conversation on 23 November 2026, the owner stated:
+
+> I now know how a tool call actually works based on a user prompt.
+
+The owner illustrated the learning with this structured request:
+
+```json
+{"tool":"find_players","arguments":{"position":"MID","max_price_millions":15,"metric":"points","start_gameweek":29,"end_gameweek":38,"limit":1}}
+```
+
+After discussing the distinction between the model proposing a request, Python
+validating and executing it, and the model using the returned evidence, the owner
+explicitly asked for this learning to be included in the one-page reflection.
+The added paragraph records conceptual learning from that discussion. It does
+not claim that the owner authored the tool implementation or ran a new test.
+
 ## Current drafting status
 
 The owner's answers now cover motivation, scope choices, initial expectations,
