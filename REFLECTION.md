@@ -7,7 +7,9 @@ I chose Fantasy Premier League because I am a football fan, its data were readil
 available, and FPL added a gamification element. My initial transfer recommender
 and squad-evaluation idea required live retrieval, complex calculations and
 recommendations, making it too ambitious for the course timeframe. I narrowed
-the project to historical player research using an available season CSV.
+the project to a concrete problem: helping FPL users find and compare past
+midfielder and forward performance over a chosen gameweek range and budget,
+using natural-language questions and a saved season CSV.
 
 This was my first agent project, and I expected few problems. Testing exposed
 mistakes involving double gameweeks, restricted coverage and requested periods.

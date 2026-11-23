@@ -1,5 +1,14 @@
 # Historical FPL player research
 
+## Problem statement
+
+The intended user is an FPL player researching past player performance. The
+practical problem is turning fixture-level season records into a shortlist or
+comparison for a chosen gameweek range and budget. This requires selecting the
+right records, aggregating fixtures correctly and applying consistent metrics.
+The project aims to make this task accessible through natural-language questions
+with inspectable tool evidence.
+
 Touchline answers a descriptive question: which saved midfielders or forwards
 meet a user's budget and playing-time requirements, and how do their observed
 results compare over a specified interval? This supports historical player

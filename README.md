@@ -4,6 +4,20 @@ Touchline answers historical player-research questions using a saved Premier
 League season. A model selects validated Python tools; the tools calculate
 statistics from the CSV and save supporting evidence.
 
+## Problem statement
+
+An FPL player researching past performance needs to turn fixture-level season
+data into answers about players over a chosen gameweek range and budget.
+Answering each question manually requires filtering records, aggregating
+fixtures and calculating comparable metrics, including multiple fixtures in
+double gameweeks.
+
+Touchline V3 addresses this research task through natural-language questions
+and validated data tools. It finds and compares midfielders and forwards in the
+saved 2025/26 season and exposes the supporting calculations and tool evidence.
+Its objective is historical research; time savings and decision benefits have
+not been measured.
+
 ## For the evaluator
 
 These are the main project materials, in suggested reading order.
