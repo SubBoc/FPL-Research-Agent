@@ -115,7 +115,14 @@ After completing and reviewing the documents, commit and push them, then export
 the same commit that is on GitHub. From the repository root:
 
 ```powershell
-git archive --format=zip --output=../FPL-Recommender-Agent-submission.zip HEAD
+git -c core.autocrlf=false archive --format=zip --output=../FPL-Recommender-Agent-submission.zip HEAD
+```
+
+The explicit Git setting preserves committed file bytes on Windows. Verify the
+export, including a preflight after extraction, with:
+
+```powershell
+python verification/shared/check_submission_zip.py ../FPL-Recommender-Agent-submission.zip
 ```
 
 The ZIP contains tracked source, data, documents and evidence; it excludes local

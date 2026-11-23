@@ -11,6 +11,9 @@
   [`results/submission/`](../results/submission/README.md). Requires the pinned
   optional pandas requirements and Node.js. Makes no hosted-model calls and
   explicitly reports draft personal documents as incomplete.
+- [`shared/check_submission_zip.py`](shared/check_submission_zip.py): compares a
+  supplied ZIP with every file at the current Git commit and runs the app
+  preflight after extracting into a temporary directory. Does not call a model.
 
 ```powershell
 python verification/v1/01_check_agent_season_points.py
