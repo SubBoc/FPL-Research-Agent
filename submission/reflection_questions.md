@@ -4,18 +4,73 @@ The owner writes the reflection and error analysis. The assistant asks questions
 organises the owner's answers, points to evidence, and checks factual claims.
 It must not convert a suggested explanation into something the owner experienced.
 
-## Current round
+## Owner's initial answers
 
-Questions asked in the chat; answers have not yet been recorded:
+Recorded from the owner's chat response on 23 November 2026. These working
+notes are lightly edited for spelling and organisation. They are the owner's
+account, not a completed reflection or independently established root-cause analysis.
 
-- Why FPL? Who did you want to help, and how did the goal change from the
-  original analysis/transfer idea to the current research app?
-- Which error taught you the most? What did you expect, how did you notice
-  and verify the error, and what did you change in your prompts, standing
-  instructions, handoff files or tool design?
+### Motivation and scope
 
-Owner's answers: pending. The existing Word document beside the repo was locked
-when inspected; no content has been inferred from its filename.
+The owner is a football fan and chose the Premier League because of its data
+availability. FPL added a gamification element. The initial goal was a transfer
+recommender and squad-evaluation agent, involving live data retrieval, complex
+calculation rules and agentic recommendations. The owner judged that scope
+infeasible within the course project's timeframe and narrowed it to historical
+research for FPL players interested in Premier League player data from the saved
+season. A detailed season CSV was readily available online and became the data
+source. The precise download URL is not supplied by this account.
+
+### Initial expectations and encountered problems
+
+This was the owner's first experience building an agent. Initially, the owner
+expected it to work without major issues; more testing exposed more problems:
+
+- Handling double gameweeks.
+- A restricted gameweek interval being returned instead of the intended scope.
+- A request for the first five gameweeks returning a recent trailing interval.
+- During development in OpenCode, the context window filling quickly. The owner
+  repeatedly created handoff files and started new chats. Most context survived,
+  while some details were lost. A concrete example of a lost detail has not yet
+  been supplied.
+
+The owner asked whether the development-process experience belongs in the
+reflection. It does: the lectures explicitly cover both coding agents and
+agents built inside the code. Label the two experiences clearly and do not infer
+that context loss caused the research app's period errors.
+
+### Evidence clarification before writing the error account
+
+Keep these related observations separate:
+
+- [V1 first-ten request](../results/search_agent/v1/test_runs/003_first_ten_gameweeks.md):
+  the saved request asks for GW1–10; the actual trailing-window call returns
+  GW10–19. This is the source of the owner's GW10–19 example.
+- [Full-season request in the V1 follow-up](../results/search_agent/v1/test_runs/002_user_tests_followup.md):
+  the prepared snapshot is capped at GW19, although the raw season contains
+  later gameweeks. This is a different scope problem.
+- [V2 first-five request](../results/search_agent/v2/test_runs/001_first_five_gameweeks.md):
+  GW1–5 was requested but GW15–19 was returned.
+
+Those intervals are recorded in the linked results, produced through the
+version-specific app runners and research tools. The accompanying original
+traces are the execution evidence. They support the mismatches, not a claim
+that the owner personally inspected every trace or independently recomputed
+every statistic.
+
+## Current follow-up questions
+
+Asked in the chat after reviewing the lecture materials; answers pending:
+
+- For the first-five error, what did you personally do to establish it was wrong:
+  notice the returned interval label, inspect a tool call, compare the CSV, or
+  something else? Did you change your prompt, request a code/tool change, or both?
+- Can you recall a specific detail lost or changed after starting a new chat,
+  and what the handoff successfully preserved? If not, record that honestly.
+
+The [lecture connections](lecture_connections.md) identify useful concepts for
+later discussion. The existing Word document beside the repo was locked during
+the earlier review; none of its contents has been inferred.
 
 ## Later rounds
 

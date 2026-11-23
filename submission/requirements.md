@@ -15,7 +15,7 @@ Everything submitted must be inside the repository.
 | Agent code | [`app/`](../app/) | Present; checks recorded by the submission audit |
 | Clear README with structure and locations | [`README.md`](../README.md) | Updated with setup, evidence and assessed-document links |
 | Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](error_analysis.md) | DRAFT; owner must write and review it |
-| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](reflection.md) | DRAFT; owner answers pending |
+| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](reflection.md) | DRAFT; initial owner answers recorded in conversation notes, further discussion pending |
 | All supporting material in the repo | [`analysis.md`](analysis.md), [`results/`](../results/), [`data/`](../data/README.md), [`verification/`](../verification/README.md) | Evidence and data are included; final owner work remains |
 | GitHub link plus matching ZIP | Root README export command | Draft export can be made now; regenerate after the final writing |
 
