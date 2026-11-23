@@ -13,7 +13,7 @@ fulfil the corresponding submission requirements.
 | [Analysis](analysis.md) | Current question, method, worked result, evidence and limits | Evidence-based technical account for owner review |
 | [Error analysis](error_analysis.md) | Owner's explanation of errors and how they were established | Awaiting owner writing |
 | [Reflection](reflection.md) | One-page personal reflection | Awaiting owner writing |
-| [Reflection conversation](reflection_questions.md) | Owner's working notes and questions to answer in stages | Initial answers recorded; follow-ups pending |
+| [Reflection conversation](reflection_questions.md) | Owner's working notes and questions to answer in stages | Motivation, scope discovery and handoff account recorded; final questions pending |
 | [Lecture connections](lecture_connections.md) | Concepts linked to the owner's examples and project evidence | Discussion notes; not a finished personal reflection |
 | [Final checks](final_checks.md) | Focused owner verification and final prompt evaluation | Not executed by this worksheet |
 

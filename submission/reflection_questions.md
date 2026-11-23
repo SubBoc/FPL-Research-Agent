@@ -31,8 +31,8 @@ expected it to work without major issues; more testing exposed more problems:
 - A request for the first five gameweeks returning a recent trailing interval.
 - During development in OpenCode, the context window filling quickly. The owner
   repeatedly created handoff files and started new chats. Most context survived,
-  while some details were lost. A concrete example of a lost detail has not yet
-  been supplied.
+  while some details were lost. The follow-up below identifies remembered
+  transfer-recommender calculation rules as an example, with uncertainty retained.
 
 The owner asked whether the development-process experience belongs in the
 reflection. It does: the lectures explicitly cover both coding agents and
@@ -58,15 +58,46 @@ traces are the execution evidence. They support the mismatches, not a claim
 that the owner personally inspected every trace or independently recomputed
 every statistic.
 
+## Owner's follow-up on scope and handoffs
+
+The [verbatim owner account](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md)
+records the following discoveries and qualifications.
+
+The owner found `"decision_gameweek": 20` in `scenario.json` and asked Codex to
+make all gameweeks accessible. The owner says the CSV source and tool call
+remained the same. The archived scenario and preparation code support the
+configured cutoff explanation: historical rows were restricted to gameweeks
+before the decision week. The source CSV name and configured fingerprint remain
+the same in the current app. The later release also changed the loader, policy
+and interval-tool interface; this account must not imply that editing a single
+JSON value was the entire implemented repair or that identical tool calls have
+been established by a paired trace comparison.
+
+This supplies the owner's detection method for the coverage problem. It does
+not answer exactly how the separate first-five interval error was detected;
+avoid merging the two cases when writing the error analysis.
+
+For the initial transfer-recommender idea, the owner recalls some calculation
+rules being lost across chats, possibly those for goalkeepers and defenders.
+The owner believes the remaining details survived. These are qualified memories;
+the specific omitted formulas and before/after handoff evidence have not been
+identified. The owner later removed the transfer/squad feature, so this is a
+development-process lesson, not a claim that the current research app retains
+that calculation defect.
+
 ## Current follow-up questions
 
-Asked in the chat after reviewing the lecture materials; answers pending:
+Asked in the chat after recording the account above; answers pending:
 
-- For the first-five error, what did you personally do to establish it was wrong:
-  notice the returned interval label, inspect a tool call, compare the CSV, or
-  something else? Did you change your prompt, request a code/tool change, or both?
-- Can you recall a specific detail lost or changed after starting a new chat,
-  and what the handoff successfully preserved? If not, record that honestly.
+- After the full-season change, which question did you personally rerun, and
+  what did you compare it against: the CSV, a separate calculation, the displayed
+  interval, or the apparent plausibility of the response? Further verification
+  can be recorded as pending.
+- How did your supervision change: more specific prompts, a standing rule,
+  reviewing a plan, or inspecting tools? Give an actual example or say if your
+  approach stayed the same.
+- What would you do differently in the next project, and what would you still
+  check yourself? Express your own lesson about scope, context, testing or autonomy.
 
 The [lecture connections](lecture_connections.md) identify useful concepts for
 later discussion. The existing Word document beside the repo was locked during

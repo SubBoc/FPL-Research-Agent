@@ -37,15 +37,20 @@ to carry project state across sessions. Knowledge pages 37 and 40 connect this
 to short standing instructions and loading detailed material only when needed.
 
 The owner reports a rapidly filling context window and handoffs that retained
-most information while losing some details. This is a concrete context-engineering
-experience. Its exact frequency, token volume, cause and lost details have not
-been independently measured. Do not turn it into a quantified claim or attribute
-the research agent's interval failures to it without evidence.
+most information while losing some details. In the
+[follow-up account](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md),
+the owner recalls lost calculation rules in the initial transfer recommender,
+possibly for goalkeepers and defenders. Preserve that uncertainty: exact omitted
+formulas and paired handoff evidence have not been identified. The feature was
+subsequently removed, so this illustrates the building process rather than an
+unresolved defect in the current research app.
 
-Useful next evidence: a particular decision that survived the handoff, a detail
-that did not, and how the owner noticed or corrected the loss. A future practice
-to consider is keeping scope, completed work, unresolved issues and evidence
-paths in concise persistent notes, then retrieving details as needed.
+The experience is relevant to context engineering. Its frequency, token volume
+and technical cause have not been independently measured, and it is not evidence
+that context loss caused the app's period errors. A future practice to consider
+is keeping scope, calculation rules, completed work, unresolved issues and evidence
+paths in persistent notes, then checking important rules after a handoff. The
+owner's own intended future practice remains a question, not an attributed belief.
 
 ## Domain knowledge and the unit of observation
 
@@ -91,6 +96,14 @@ It does not show that any arbitrary prompt revision alone would fix the problem.
 Ask the owner which wording, persistent rule or requested implementation change
 they actually made, and what they checked afterwards. Keep the old snapshot
 cutoff distinct from substituting a trailing interval.
+
+The owner has now reported discovering the decision-gameweek setting in the
+scenario file and asking Codex to broaden access. This is an example of looking
+beyond the visible answer to inspect the system's configured scope. The archived
+code restricts history to before that decision week; the current configuration
+uses the same source CSV with explicit season bounds. Having a complete source
+file and exposing all of it to the tools are different properties. The account
+does not yet establish the owner's post-change numerical check.
 
 ## Verification, autonomy and future reliance
 

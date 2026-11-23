@@ -44,6 +44,23 @@ grading. Do not silently count it as coverage of goalkeeper and defender researc
 
 ## Owner's account
 
-[Write your selected cases here after discussing the questions. Add direct
-links to the evidence, describe your own involvement accurately, and preserve
-uncertainty about root causes. Remove the worksheet prompts when finished.]
+The owner has supplied an account of discovering the configured coverage limit:
+
+> I discovered that the scenario.json file contained this condition: "decision_gameweek": 20
+
+The owner then asked Codex to make all gameweeks accessible and reports that the
+CSV source stayed the same. The [original statement and source pointers](../results/submission/owner_accounts/2026-11-23_scope_and_handoff.md)
+are preserved separately. The archived preparation code filters history to before
+the decision week; this supports a configuration/snapshot explanation for limited
+coverage despite a complete raw file. The later release changed more than the
+configuration value, including the loader and explicit-interval tools.
+
+The owner also recalls losing transfer-recommender calculation rules across
+chats, possibly for goalkeepers and defenders. That uncertainty is retained.
+The feature was removed, so the observation concerns the development process;
+it is not evidence of a current research-app calculation defect.
+
+The owner's post-change verification, supervision choices and future lessons
+are still being discussed in the [conversation notes](reflection_questions.md).
+The final error analysis remains unfinished and should distinguish this coverage
+case from the separate first-versus-last interval failures.

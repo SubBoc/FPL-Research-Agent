@@ -25,3 +25,9 @@ source hashes, commands and exit codes are recorded in each report.
 The report identifies the source commit and working tree at execution time.
 Later documentation-only link additions do not turn it into evidence of new app
 behaviour. The personal writing and owner checks remain unfinished.
+
+## Owner accounts
+
+[Scope discovery and handoff losses](owner_accounts/2026-11-23_scope_and_handoff.md)
+preserves the owner's words and separates personal recollection from repository
+evidence. It is not a new app test or an independently verified handoff comparison.
