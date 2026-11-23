@@ -1,6 +1,6 @@
 # Touchline V3 — current agent specification
 
-Updated 2026-11-19. [Version policy and history](versions/README.md).
+Updated 2026-11-19. [Version policy and history](../appendix/versions/README.md).
 
 ## Purpose
 
@@ -11,7 +11,7 @@ No live data, injury status, squad optimisation or future-point forecasts.
 
 ## Data and periods
 
-[app/config.json](app/config.json) specifies the complete saved 2025/26 CSV,
+[app/config.json](config.json) specifies the complete saved 2025/26 CSV,
 its fingerprint and inclusive available bounds GW1–38. V3 reads all raw rows,
 drops only fully identical copies and rejects conflicting player-fixture keys.
 Raw data remain immutable. Schema and scoring-relevant field checks follow the
@@ -35,11 +35,11 @@ early-season query; unavailable prices/statistics remain unavailable.
 
 ## Runtime
 
-- Version: [app/version.json](app/version.json); next changed prototype is V4.
-- Model policy and bounded loop: [app/run_search_agent.py](app/run_search_agent.py).
-- Tool formulas and constraints: [app/search_tools.py](app/search_tools.py).
-- Read-only data loading: [app/snapshot.py](app/snapshot.py).
-- Period guard: [app/periods.py](app/periods.py).
+- Version: [app/version.json](version.json); next changed prototype is V4.
+- Model policy and bounded loop: [app/run_search_agent.py](run_search_agent.py).
+- Tool formulas and constraints: [app/search_tools.py](search_tools.py).
+- Read-only data loading: [app/snapshot.py](snapshot.py).
+- Period guard: [app/periods.py](periods.py).
 - Four tools: describe snapshot, look up individual player names, find players,
   compare observed IDs. Lookup returns identity, not a potentially misleading
   end-season price. Period-specific prices come from statistics tools.
@@ -70,4 +70,4 @@ verification. The owner can inspect and execute it. Separate untouched final
 cases and grading criteria must be frozen before final evaluation.
 
 The original historical study's frozen plan and pending checks remain separate.
-See [the evidence index](results/search_agent/README.md) for all versions.
+See [the evidence index](../results/search_agent/README.md) for all versions.

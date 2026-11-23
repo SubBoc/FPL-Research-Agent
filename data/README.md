@@ -6,7 +6,7 @@ It reads `fpl_data_taxonomy.json` before processing data. Calculations happen in
 Python; the model receives snapshot metadata and tool results, not the entire CSV.
 
 The retired GW19 history/catalogue is preserved under
-`archive/v2/data/derived/research_snapshot/`, with the original V2 configuration.
+`appendix/archive/v2/data/derived/research_snapshot/`, with the original V2 configuration.
 V3 does not depend on that prepared snapshot or transfer-demo code. Older study
 derived data remain archived separately. The 2026/27 CSV is unchanged and not
 used by V3. Live data access has not been added.

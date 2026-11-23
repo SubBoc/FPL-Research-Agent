@@ -1,0 +1,40 @@
+{
+  "producer": "verification/shared/replay_preserved_checks.py",
+  "source_commit": "f01791140dfc89eab12897e44a408b5996995d32",
+  "checks": [
+    {
+      "name": "archive_runtime",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/shared/check_archive.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "v1_raw_recomputation",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/v1/01_check_agent_season_points.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "interpretation": "Restored legacy runtime comparisons; no new owner verification or repair of historical failures.",
+  "historical_statuses_unchanged": true,
+  "preexisting_nonpassing_historical_statuses": {
+    "V-005": "RED",
+    "D1": "UNVERIFIED",
+    "D2": "UNVERIFIED",
+    "D3": "UNVERIFIED",
+    "M1": "UNVERIFIED",
+    "V-002": "UNVERIFIED",
+    "V-012": "UNVERIFIED"
+  },
+  "v1_output_matches_original_owner_record": false,
+  "status": "FAIL",
+  "error": "ValueError: Restored V1 output differs from the original owner record"
+}

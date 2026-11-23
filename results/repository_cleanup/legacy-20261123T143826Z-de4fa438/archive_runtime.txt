@@ -1,0 +1,7 @@
+Completed archive check: ['src/10_checks.py']
+Completed archive check: ['demo/prepare_demo.py', '--check']
+Completed archive check: ['demo/serve_demo.py', '--check']
+Completed archive check: ['demo/test_frontend.cjs']
+Archive fingerprints and historical statuses match the preserved baseline.
+
+STDERR:

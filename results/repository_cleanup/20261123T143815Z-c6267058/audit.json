@@ -1,0 +1,176 @@
+{
+  "producer": "verification/shared/audit_submission.py",
+  "created_utc": "2026-11-23T14:38:15.669689+00:00",
+  "scope": "Code and submission structure; no hosted-model calls or new human verification.",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+  "prototype_version": {
+    "prototype_version": "v3",
+    "released_on": "2026-11-19",
+    "scope": "Full saved 2025/26 season and explicit inclusive gameweek intervals"
+  },
+  "checks": [
+    {
+      "name": "submission_files_present",
+      "status": "PASS",
+      "missing": []
+    },
+    {
+      "name": "submission_links_resolve",
+      "status": "PASS",
+      "broken": []
+    },
+    {
+      "name": "all_original_files_present",
+      "status": "PASS",
+      "source_commit": "f01791140dfc89eab12897e44a408b5996995d32",
+      "original_file_count": 222,
+      "missing": []
+    },
+    {
+      "name": "preserved_files_unchanged",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "name": "v3_runtime_unchanged",
+      "status": "PASS",
+      "changed": []
+    },
+    {
+      "name": "archived_source_fingerprints",
+      "status": "PASS",
+      "file_count": 116,
+      "mismatches": []
+    },
+    {
+      "name": "raw_files_match_source_baseline",
+      "status": "PASS",
+      "files": [
+        {
+          "path": "data\\raw\\fpl_25_26_all gw_merged.csv",
+          "sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+          "matches_head_or_preservation_baseline": true
+        },
+        {
+          "path": "data\\raw\\fpl_26_27_merged (up to gw 6).csv",
+          "sha256": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551",
+          "matches_head_or_preservation_baseline": true
+        }
+      ]
+    },
+    {
+      "name": "app_preflight",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "app/serve.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "app_preflight.txt"
+    },
+    {
+      "name": "app_unit_tests",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "app",
+        "-p",
+        "test_*.py"
+      ],
+      "exit_code": 0,
+      "log": "app_unit_tests.txt"
+    },
+    {
+      "name": "frontend_syntax",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1112-611-0_26.1112.611.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.EXE",
+        "--check",
+        "app/web/app.js"
+      ],
+      "exit_code": 0,
+      "log": "frontend_syntax.txt"
+    },
+    {
+      "name": "pinned_verification_dependency",
+      "status": "PASS",
+      "expected": "3.0.1",
+      "observed": "3.0.1",
+      "source": "verification/requirements.txt"
+    },
+    {
+      "name": "raw_interval_recomputation",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/v3/check_intervals.py"
+      ],
+      "exit_code": 0,
+      "log": "raw_interval_recomputation.txt"
+    },
+    {
+      "name": "raw_recomputation_cases",
+      "status": "PASS",
+      "case_count": 9,
+      "producer": "verification/v3/check_intervals.py",
+      "report": "raw_recomputation.json"
+    },
+    {
+      "name": "preserved_legacy_checks",
+      "status": "PASS",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "verification/shared/replay_preserved_checks.py"
+      ],
+      "exit_code": 0,
+      "log": "preserved_legacy_checks.txt"
+    },
+    {
+      "name": "raw_files_unchanged_by_audit",
+      "status": "PASS",
+      "sha256_after": {
+        "data\\raw\\fpl_25_26_all gw_merged.csv": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+        "data\\raw\\fpl_26_27_merged (up to gw 6).csv": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551"
+      }
+    },
+    {
+      "name": "earlier_verification_report_unchanged",
+      "status": "PASS"
+    }
+  ],
+  "source_commit": "f01791140dfc89eab12897e44a408b5996995d32",
+  "working_tree_at_start": " M .gitattributes\n M AGENTS.md\n M README.md\n D agent_spec.md\n M app/test_snapshot_regression.py\n D archive/README.md\n D archive/historical_study/data/README.md\n D archive/historical_study/data/derived/02_gameweek_inventory_2025_26.csv\n D archive/historical_study/data/derived/02_gameweek_inventory_2026_27.csv\n D archive/historical_study/data/derived/top10_xg_25_26.csv\n D archive/historical_study/mistakes.md\n D archive/historical_study/notes/comparison_protocol.md\n D archive/historical_study/notes/handoff_to_codex.md\n D archive/historical_study/notes/historical_prototype_handoff.md\n D archive/historical_study/notes/human_checks.md\n D archive/historical_study/notes/model_call_log.md\n D archive/historical_study/notes/taxonomy_rule_status.md\n D archive/historical_study/plan.md\n D archive/historical_study/pyproject.toml\n D archive/historical_study/results/01_top10_xg_25_26.csv\n D archive/historical_study/results/02_data_audit.md\n D archive/historical_study/results/03_baseline_s2025_26_gw13_FWD_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw13_FWD_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw13_MID_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw13_MID_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw19_FWD_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw19_FWD_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw19_MID_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw19_MID_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw25_FWD_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw25_FWD_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw25_MID_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw25_MID_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw31_FWD_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw31_FWD_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw31_MID_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw31_MID_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw7_FWD_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw7_FWD_max60_n5.md\n D archive/historical_study/results/03_baseline_s2025_26_gw7_MID_max60_n5.csv\n D archive/historical_study/results/03_baseline_s2025_26_gw7_MID_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw13_FWD_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw13_FWD_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw13_MID_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw13_MID_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw19_FWD_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw19_FWD_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw19_MID_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw19_MID_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw25_FWD_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw25_FWD_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw25_MID_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw25_MID_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw31_FWD_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw31_FWD_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw31_MID_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw31_MID_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw7_FWD_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw7_FWD_max60_n5.md\n D archive/historical_study/results/03_shortlist_s2025_26_gw7_MID_max60_n5.csv\n D archive/historical_study/results/03_shortlist_s2025_26_gw7_MID_max60_n5.md\n D archive/historical_study/results/04_eval_shortlist_s2025_26_gw13_MID_max60_n5.csv\n D archive/historical_study/results/05_dev_threshold_sensitivity.csv\n D archive/historical_study/results/05_evaluation_summary.csv\n D archive/historical_study/results/05_evaluation_summary.md\n D archive/historical_study/results/10_exception_tracebacks.md\n D archive/historical_study/results/10_verification_report.md\n D archive/historical_study/results/10_verification_table.csv\n D archive/historical_study/results/11_taxonomy_v005_evidence.md\n D archive/historical_study/results/11_v005_26_27_mismatches.csv\n D archive/historical_study/results/archive/2026-11-12_pre_repair/10_checks_pre_repair.py\n D archive/historical_study/results/archive/2026-11-12_pre_repair/10_exception_tracebacks.md\n D archive/historical_study/results/archive/2026-11-12_pre_repair/10_verification_report.md\n D archive/historical_study/results/archive/2026-11-12_pre_repair/10_verification_table.csv\n D archive/historical_study/results/archive/2026-11-12_pre_repair/README.md\n D archive/historical_study/src/01_top10_xg.py\n D archive/historical_study/src/02_profile_data.py\n D archive/historical_study/src/03_shortlist.py\n D archive/historical_study/src/04_evaluate.py\n D archive/historical_study/src/05_run_evaluation.py\n D archive/historical_study/src/10_checks.py\n D archive/historical_study/src/11_taxonomy_v005_evidence.py\n D archive/historical_study/src/fpl_common.py\n D archive/historical_study/src/my_analysis/__init__.py\n D archive/historical_study/uv.lock\n D archive/manifest.json\n D archive/transfer_demo/agent_spec.md\n D archive/transfer_demo/data/derived/demo/fixtures.csv\n D archive/transfer_demo/data/derived/demo/history.csv\n D archive/transfer_demo/data/derived/demo/players.csv\n D archive/transfer_demo/demo/README.md\n D archive/transfer_demo/demo/SEARCH_AGENT_SCOPE.md\n D archive/transfer_demo/demo/SEARCH_SETUP.md\n D archive/transfer_demo/demo/SESSION.md\n D archive/transfer_demo/demo/example_squad.csv\n D archive/transfer_demo/demo/prepare_demo.py\n D archive/transfer_demo/demo/run_search_agent.py\n D archive/transfer_demo/demo/scenario.json\n D archive/transfer_demo/demo/search_tools.py\n D archive/transfer_demo/demo/serve_demo.py\n D archive/transfer_demo/demo/test_frontend.cjs\n D archive/transfer_demo/demo/test_search_agent.py\n D archive/transfer_demo/demo/test_search_tools.py\n D archive/transfer_demo/demo/web/app.js\n D archive/transfer_demo/demo/web/index.html\n D archive/transfer_demo/demo/web/logic.js\n D archive/transfer_demo/demo/web/search.js\n D archive/transfer_demo/demo/web/styles.css\n D archive/transfer_demo/results/demo/01_preparation_report.json\n D archive/v2/README.md\n D archive/v2/app/config.json\n D archive/v2/app/run_search_agent.py\n D archive/v2/app/search_tools.py\n D archive/v2/app/serve.py\n D archive/v2/app/snapshot.py\n D archive/v2/app/test_search_agent.py\n D archive/v2/app/test_search_tools.py\n D archive/v2/app/test_server.py\n D archive/v2/app/test_snapshot_regression.py\n D archive/v2/app/web/app.js\n D archive/v2/app/web/index.html\n D archive/v2/app/web/styles.css\n D archive/v2/data/derived/research_snapshot/history.csv\n D archive/v2/data/derived/research_snapshot/players.csv\n D archive/v2/manifest.json\n M data/README.md\n D requirements-verification.txt\n M results/search_agent/README.md\n D results/search_agent/shared/verification/archive_check.json\n D results/search_agent/v1/test_runs/001_user_test_season_points.md\n D results/search_agent/v1/test_runs/002_user_tests_followup.md\n D results/search_agent/v1/test_runs/003_first_ten_gameweeks.md\n D results/search_agent/v1/traces/20261119-143444-b7310ff14a9d4295b4a91860c417e873.json\n D results/search_agent/v1/traces/20261119-143721-24488c79d5264d0e9a40473d39520562.json\n D results/search_agent/v1/traces/20261119-144120-5a501a5ca6ef4e9cb7fa869bb17be7e4.json\n D results/search_agent/v1/traces/20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json\n D results/search_agent/v1/traces/20261119-153104-7ccdb64d77f748f0abc1333ad6694209.json\n D results/search_agent/v1/traces/20261119-153318-e16982b65bb14d6497bdd22823a26ca3.json\n D results/search_agent/v1/traces/20261119-153710-bcf44ab9273b4c1fbbdd57b926b452d5.json\n D results/search_agent/v1/traces/20261119-153917-860848f418f1432093986b0498354408.json\n D results/search_agent/v1/traces/20261119-160325-e24ccc50601b4f8cbbf63e01e54459be.json\n D results/search_agent/v1/verification/001_human_verification.md\n D results/search_agent/v1/verification/001_human_verification_stdout.txt\n D results/search_agent/v1/verification/001_relocated_script_stdout.txt\n D results/search_agent/v1/verification/001_versioned_script_stdout.txt\n D results/search_agent/v1/verification/README.md\n D results/search_agent/v1/verification/connection_verification.json\n D results/search_agent/v2/cleanup_record.md\n D results/search_agent/v2/test_runs/001_first_five_gameweeks.md\n D results/search_agent/v2/traces/20261119-162049-55facfc9b8c548a5ba976c82915a5261.json\n D results/search_agent/v2/traces/20261119-164134-dc6109a7dcc04fbb98dc436b2988a948.json\n D results/search_agent/v2/traces/20261119-164237-fde4c2a33066449db4b9a4e855c935de.json\n D results/search_agent/v2/verification/README.md\n D results/search_agent/v2/verification/cleanup_tests_stdout.txt\n D results/search_agent/v2/verification/reorganisation_check.json\n D results/search_agent/v2/verification/version_layout_tests_stdout.txt\n D results/search_agent/version_manifest.json\n D results/submission/20261123T122256Z-ec517ef8/app_preflight.txt\n D results/submission/20261123T122256Z-ec517ef8/app_unit_tests.txt\n D results/submission/20261123T122256Z-ec517ef8/audit.json\n D results/submission/20261123T122256Z-ec517ef8/frontend_syntax.txt\n D results/submission/20261123T122256Z-ec517ef8/raw_interval_recomputation.txt\n D results/submission/20261123T122256Z-ec517ef8/raw_recomputation.json\n D results/submission/README.md\n D results/submission/owner_accounts/2026-11-23_scope_and_handoff.md\n D results/submission/owner_accounts/2026-11-23_verification_and_lessons.md\n D submission/README.md\n D submission/analysis.md\n D submission/error_analysis.md\n D submission/final_checks.md\n D submission/lecture_connections.md\n D submission/reflection.md\n D submission/reflection_questions.md\n D submission/requirements.md\n M verification/README.md\n M verification/shared/audit_submission.py\n D verification/shared/check_archive.py\n D verification/v1/01_check_agent_season_points.py\n D verification/v1/README.md\n D verification/v2/README.md\n M verification/v3/README.md\n D versions/README.md\n?? ANALYSIS.md\n?? ERROR_ANALYSIS.md\n?? REFLECTION.md\n?? VERIFICATION.md\n?? app/agent_spec.md\n?? appendix/\n?? results/README.md\n?? results/repository_cleanup/\n?? verification/requirements.txt\n?? verification/shared/layout_support.py\n?? verification/shared/replay_preserved_checks.py\n",
+  "raw_sha256_before": {
+    "data\\raw\\fpl_25_26_all gw_merged.csv": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+    "data\\raw\\fpl_26_27_merged (up to gw 6).csv": "0582c8e138db90af4513610e42d850556572833bb6a1308f48e81eac12c0d551"
+  },
+  "taxonomy_version": "1.0",
+  "pandas": "3.0.1",
+  "personal_documents": {
+    "status": "OWNER_REVIEW_REQUIRED",
+    "drafts": [],
+    "note": "File presence and marker checks cannot grade writing or establish personal authorship."
+  },
+  "code_and_structure_status": "PASS",
+  "submission_readiness": "INCOMPLETE_PENDING_OWNER_WORK",
+  "pending_owner_work": [
+    "Review the owner-based error-analysis and reflection drafts.",
+    "Retain the scoped owner manual-check attestation; record a fresh-session comparison.",
+    "Freeze and execute final cases before claiming held-out performance.",
+    "Confirm GitHub access for marker; export final matching committed ZIP for Blackboard."
+  ]
+}

@@ -5,3 +5,7 @@
 /archive/** -text
 /archive/README.md text eol=lf
 /archive/manifest.json text eol=lf
+# The same frozen bytes after the assessment-layout move.
+/appendix/archive/** -text
+/appendix/archive/README.md text eol=lf
+/appendix/archive/manifest.json text eol=lf

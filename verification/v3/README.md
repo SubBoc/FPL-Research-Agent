@@ -19,7 +19,7 @@ python app/serve.py
 python verification/v3/run_development_cases.py
 ```
 
-The first script requires pandas from `requirements-verification.txt`. Raw CSVs
+The first script requires pandas from `verification/requirements.txt`. Raw CSVs
 are only read. Use separate untouched requests for final evaluation.
 
 ## Located Bruno Fernandes result

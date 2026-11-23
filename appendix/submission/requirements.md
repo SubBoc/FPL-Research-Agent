@@ -12,11 +12,11 @@ Everything submitted must be inside the repository.
 
 | Required item | Location | Readiness |
 | --- | --- | --- |
-| Agent code | [`app/`](../app/) | Present; checks recorded by the submission audit |
-| Clear README with structure and locations | [`README.md`](../README.md) | Updated with setup, evidence and assessed-document links |
-| Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](error_analysis.md) | Substantive draft from owner accounts and evidence; owner review pending |
-| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](reflection.md) | Concise draft organised from the owner's interview answers; owner review pending |
-| All supporting material in the repo | [`analysis.md`](analysis.md), [`results/`](../results/), [`data/`](../data/README.md), [`verification/`](../verification/README.md) | Evidence and data are included; final owner work remains |
+| Agent code | [`app/`](../../app) | Present; checks recorded by the submission audit |
+| Clear README with structure and locations | [`README.md`](../../README.md) | Updated with setup, evidence and assessed-document links |
+| Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](../../ERROR_ANALYSIS.md) | Substantive draft from owner accounts and evidence; owner review pending |
+| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](../../REFLECTION.md) | Concise draft organised from the owner's interview answers; owner review pending |
+| All supporting material in the repo | [`analysis.md`](../../ANALYSIS.md), [`results/`](../../results), [`data/`](../../data/README.md), [`verification/`](../../verification/README.md) | Evidence and data are included; final owner work remains |
 | GitHub link plus matching ZIP | Root README export command | Draft export can be made now; regenerate after the final writing |
 
 A file existing is a structural check, not proof that the assessed requirement
@@ -38,7 +38,7 @@ external path.
 The verification method is assessed whether or not it finds an error.
 The syllabus does not prescribe a numerical test count or require a predictive
 model, a new statistical study, or an accuracy guarantee for this research app.
-The current question and worked result are in [analysis.md](analysis.md).
+The current question and worked result are in [analysis.md](../../ANALYSIS.md).
 
 ## Course brief and remaining evidence
 
@@ -56,20 +56,20 @@ graded; only the final project is. Relevant activities include:
 
 The earlier owner-verification record covers a historical V1 query. The owner
 now also reports manually filtering the CSV and matching a remembered Bruno
-Fernandes result. A [likely matching V3 trace and later recomputation](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+Fernandes result. A [likely matching V3 trace and later recomputation](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
 are linked, with the different prompt wording and incomplete position scope
 disclosed. The exact manual filtering procedure is not preserved. This supports
 a scoped owner attestation, not verification of every V3 answer.
 V3 also has same-author pandas cross-checks, code tests and exposed development
 replays. A fresh-session comparison and untouched final cases remain separate
 activities. See the
-[versioned evidence index](../results/search_agent/README.md) and
+[versioned evidence index](../../results/search_agent/README.md) and
 [V1 owner-verification record](../results/search_agent/v1/verification/001_human_verification.md).
 
 The [final-check worksheet](final_checks.md) focuses the remaining work on a
 current headline result, a repeat/fresh-session comparison, and a small varied
 prompt evaluation frozen before it is run. The last is recommended evaluation
-practice from the [current specification](../agent_spec.md), not an invented
+practice from the [current specification](../../app/agent_spec.md), not an invented
 minimum imposed by the syllabus. Reopening the archived historical study is
 not necessary to evaluate the current app. Its pending checks remain pending;
 any claims reused from it need their own appropriately scoped verification.

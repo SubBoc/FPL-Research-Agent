@@ -1,6 +1,6 @@
 # Submission audit evidence
 
-Producer: [`verification/shared/audit_submission.py`](../../verification/shared/audit_submission.py).
+Producer: [`verification/shared/audit_submission.py`](../../../verification/shared/audit_submission.py).
 
 Each run writes a new dated directory containing the audit JSON, command logs,
 and the separate raw-data cross-check output. Earlier app evidence is left

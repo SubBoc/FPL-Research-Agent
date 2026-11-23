@@ -62,9 +62,9 @@ repeated player-gameweek rows are not automatically duplicate observations.
 
 The [historical mistake log](../archive/historical_study/mistakes.md) records an
 incorrect duplicate-handling step. The
-[project taxonomy](../fpl_data_taxonomy.json) now documents fixture-level keys
+[project taxonomy](../../fpl_data_taxonomy.json) now documents fixture-level keys
 and double-gameweek rules. The standing duplicate-inspection rule is in
-[`AGENTS.md`](../AGENTS.md). These provide material for explaining how domain
+[`AGENTS.md`](../../AGENTS.md). These provide material for explaining how domain
 knowledge becomes instructions and checks.
 
 The filename `fpl_data_taxonomy.json` does not mean every part of that file is a
@@ -82,14 +82,14 @@ Page 26 brings prompt, context and the surrounding harness together.
 For this project, distinguish:
 
 - The owner's question to the research app.
-- The runtime `POLICY` in [`app/run_search_agent.py`](../app/run_search_agent.py).
-- The coding agent's project instructions in [`AGENTS.md`](../AGENTS.md).
+- The runtime `POLICY` in [`app/run_search_agent.py`](../../app/run_search_agent.py).
+- The coding agent's project instructions in [`AGENTS.md`](../../AGENTS.md).
 - Tool parameters, validation and deterministic calculations in Python.
 
 The [first-five failure](../results/search_agent/v2/test_runs/001_first_five_gameweeks.md)
 records a trailing-window action where an early interval was requested; the old
 tool interface lacked explicit start/end arguments. The
-[V3 replay record](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
+[V3 replay record](../../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
 documents later explicit-interval tools and checks. This supports discussing
 why clear wording must be matched by capabilities the tools actually expose.
 It does not show that any arbitrary prompt revision alone would fix the problem.

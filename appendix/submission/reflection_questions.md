@@ -93,7 +93,7 @@ preserves the owner's latest answers.
 The owner remembers asking for the top midfielder by points over the last ten
 gameweeks. Bruno Fernandes was returned, and the owner reports manually filtering
 the CSV and finding an exact match with the response. The precise original
-prompt could not be recalled. A [likely matching saved test](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+prompt could not be recalled. A [likely matching saved test](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
 has the corresponding winner and interval but asks for the top performer across
 all positions. Do not silently substitute that wording for the remembered
 midfielder question or claim that the owner's manual filter procedure is logged.
@@ -116,7 +116,7 @@ specific problems, detection of the coverage cutoff, a manual verification
 experience, context handoffs, traceability and future reliance. No additional
 interview answer is required to assemble a personal draft from this material.
 
-The [reflection](reflection.md) and [error analysis](error_analysis.md) are now
+The [reflection](../../REFLECTION.md) and [error analysis](../../ERROR_ANALYSIS.md) are now
 reviewable drafts based on those answers and the linked evidence. The owner
 must review their accuracy and voice before submission. Remaining evaluation
 activities are listed in [final_checks.md](final_checks.md); missing tests are
@@ -181,7 +181,7 @@ Use one only when the owner wants to expand or revise a particular point.
 
 ## Evidence and authorship
 
-Use the [error worksheet](error_analysis.md) and
+Use the [error worksheet](../../ERROR_ANALYSIS.md) and
 [requirements](requirements.md) to locate records. Distinguish what you checked
 personally from code written or checks run by Codex. Preserve your rough answers
-here before condensing them into [the one-page reflection](reflection.md).
+here before condensing them into [the one-page reflection](../../REFLECTION.md).

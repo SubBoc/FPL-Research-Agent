@@ -11,7 +11,7 @@ class SnapshotRegressionTests(unittest.TestCase):
         tools=ResearchTools()
         self.assertEqual(tools.describe_snapshot()['last_completed_gameweek'],38)
         self.assertEqual({int(r['GW']) for r in tools.history},set(range(1,39)))
-        trace=json.loads((ROOT/'results/search_agent/v1/traces/20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json').read_text(encoding='utf-8'))
+        trace=json.loads((ROOT/'appendix/results/search_agent/v1/traces/20261119-144223-292e1ef6d6c24dd4a5ee038d51eaa29b.json').read_text(encoding='utf-8'))
         expected=next(s['observation'] for s in trace['steps'] if s.get('action',{}).get('tool')=='find_players')
         with contextlib.redirect_stdout(io.StringIO()):
             observed=tools.find_players('MID',6,metric='points',start_gameweek=1,end_gameweek=19)

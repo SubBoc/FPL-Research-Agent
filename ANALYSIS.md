@@ -9,17 +9,17 @@ effectiveness.
 
 ## Data and method
 
-The active data are the saved season CSV under [`data/raw/`](../data/raw/).
-The [configuration](../app/config.json) pins its fingerprint; the
-[taxonomy](../fpl_data_taxonomy.json) defines fields, units and validation rules.
+The active data are the saved season CSV under [`data/raw/`](data/raw).
+The [configuration](app/config.json) pins its fingerprint; the
+[taxonomy](fpl_data_taxonomy.json) defines fields, units and validation rules.
 A record describes a player in a fixture. Different fixtures in the same
 gameweek must remain separate. The loader removes only fully identical copies
 and rejects conflicting player-fixture keys.
 
-[`app/run_search_agent.py`](../app/run_search_agent.py) sends the policy, question,
+[`app/run_search_agent.py`](app/run_search_agent.py) sends the policy, question,
 snapshot description and earlier tool observations to the model. The model
 chooses JSON actions. Python validates them and executes the allowlisted
-functions in [`app/search_tools.py`](../app/search_tools.py). Calculations use
+functions in [`app/search_tools.py`](app/search_tools.py). Calculations use
 the CSV; they are not estimated from model memory. Each new request starts
 with no previous user's question history.
 
@@ -28,7 +28,7 @@ per ninety minutes divides the summed underlying quantity by total minutes
 and multiplies by ninety. Price and team context use the latest recorded row
 at or before the interval end. Eligible players are ranked on the requested
 metric, with deterministic tie-breaking. The
-[current specification](../agent_spec.md) documents defaults and missing-data
+[current specification](app/agent_spec.md) documents defaults and missing-data
 handling; prices are historical recordings, not verified deadline snapshots.
 
 ## Full-season worked result
@@ -45,10 +45,10 @@ saved 2025/26 season, with a budget of at most £6m and a minimum of 180 minutes
 | Kiernan Dewsbury-Hall | 151 | 5.3 |
 
 All numerical entries and settings here come from
-[`raw_recomputation.json`](../results/search_agent/v3/verification/raw_recomputation.json),
+[`raw_recomputation.json`](results/search_agent/v3/verification/raw_recomputation.json),
 the full-season MID shortlist case produced by
-[`verification/v3/check_intervals.py`](../verification/v3/check_intervals.py),
-and the saved [V3 development replay](../results/search_agent/v3/test_runs/001_period_and_season_replays.md)
+[`verification/v3/check_intervals.py`](verification/v3/check_intervals.py),
+and the saved [V3 development replay](results/search_agent/v3/test_runs/001_period_and_season_replays.md)
 produced through `verification/v3/run_development_cases.py` and the app runner.
 The raw recomputation compares an independent calculation path in pandas with
 the standard-library tools, including ordering across the eligible pool.
@@ -60,7 +60,7 @@ headline in the repository.
 
 The owner reports manually filtering the CSV and matching a Bruno Fernandes
 answer to a remembered top-midfielder/last-ten question. The
-[located trace and verification record](../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+[located trace and verification record](results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
 have the corresponding winner and GW29–38 interval. The exact saved prompt
 asks for the top performer across all positions with unlimited budget; this is
 different wording from the owner's recollection.
@@ -68,8 +68,8 @@ different wording from the owner's recollection.
 For this interval, the separate raw-CSV reference calculation places Bruno
 Borges Fernandes first among eligible midfielders: **77 points, 900 minutes,
 recorded price £10.4m at GW38**. These values come from
-[`report.json`](../results/search_agent/v3/verification/bruno_last_ten-20261123T135119Z-cfe0fe19/report.json),
-produced by [`verification/v3/check_bruno_last_ten.py`](../verification/v3/check_bruno_last_ten.py).
+[`report.json`](results/search_agent/v3/verification/bruno_last_ten-20261123T135119Z-cfe0fe19/report.json),
+produced by [`verification/v3/check_bruno_last_ten.py`](verification/v3/check_bruno_last_ten.py).
 The report compares both traced MID and FWD shortlists with rankings of their
 complete eligible pools, including the recorded minimum of 180 minutes.
 
@@ -96,8 +96,8 @@ the underlying tools calculate correctly. Actual model IDs are saved in traces;
 Auto routing and unavailable sampling controls limit exact model reproducibility.
 The app does not implement the entire taxonomy validation specification.
 
-The owner's [final checks](final_checks.md), [error analysis](error_analysis.md)
-and [reflection](reflection.md) should state precisely what was checked and what
+The owner's [final checks](appendix/submission/final_checks.md), [error analysis](ERROR_ANALYSIS.md)
+and [reflection](REFLECTION.md) should state precisely what was checked and what
 remains uncertain. Earlier historical-study findings are separately preserved
-under [`archive/historical_study/`](../archive/historical_study/); they are not
+under [`archive/historical_study/`](appendix/archive/historical_study); they are not
 silently adopted as validation of this app.
