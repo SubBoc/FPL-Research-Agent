@@ -16,5 +16,5 @@ This folder contains the supporting preparation material:
 | [reflection_questions.md](reflection_questions.md) | Recorded owner answers and optional editing prompts |
 | [lecture_connections.md](lecture_connections.md) | Concepts connected to the owner's examples |
 
-The personal documents remain drafts for owner review. The working notes preserve
+The error analysis remains a draft for owner review. The working notes preserve
 the account behind them and are not additional submission requirements.

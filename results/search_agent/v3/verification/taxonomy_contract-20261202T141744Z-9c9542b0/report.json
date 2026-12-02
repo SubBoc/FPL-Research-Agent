@@ -1,0 +1,1305 @@
+{
+  "producer": "verification/v3/check_taxonomy_contract.py",
+  "created_utc": "2026-12-02T14:17:44.441854+00:00",
+  "taxonomy_version": "1.1",
+  "prototype_version": "v3",
+  "taxonomy_sha256": "6129132f2b744a53f89e1c352b9144c08fd92ceb18c33886c10fd5ba66267e81",
+  "source_csv": "data/raw/fpl_25_26_all gw_merged.csv",
+  "source_sha256_before": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "scope": "Current data-contract consistency and synthetic behaviour; no new model request or general accuracy claim.",
+  "checks": [
+    {
+      "name": "archived_dictionary_fingerprint",
+      "source_frame": "exact original dictionary bytes versus archived manifest",
+      "expected": "a66aad182ff107b41ae3c9dad14cf2fb9fe77271271d283fa65d8552e014937f",
+      "observed": "a66aad182ff107b41ae3c9dad14cf2fb9fe77271271d283fa65d8552e014937f",
+      "status": "PASS"
+    },
+    {
+      "name": "ordered_input_schema_unchanged",
+      "source_frame": "archived dictionary 1.0 versus current dictionary",
+      "expected": [
+        "name",
+        "position",
+        "team",
+        "xP",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "creativity",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "yellow_cards",
+        "clearances_blocks_interceptions",
+        "defensive_contribution",
+        "recoveries",
+        "tackles",
+        "GW"
+      ],
+      "observed": [
+        "name",
+        "position",
+        "team",
+        "xP",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "creativity",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "yellow_cards",
+        "clearances_blocks_interceptions",
+        "defensive_contribution",
+        "recoveries",
+        "tackles",
+        "GW"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "raw_position_validation_unchanged",
+      "source_frame": "archived dictionary 1.0 versus current dictionary",
+      "expected": [
+        "GK",
+        "DEF",
+        "MID",
+        "FWD"
+      ],
+      "observed": [
+        "GK",
+        "DEF",
+        "MID",
+        "FWD"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "all_source_fields_defined_once",
+      "source_frame": "ordered source schema versus current field definitions",
+      "expected": [
+        "GW",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "clearances_blocks_interceptions",
+        "creativity",
+        "defensive_contribution",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "name",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "position",
+        "recoveries",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "tackles",
+        "team",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "xP",
+        "yellow_cards"
+      ],
+      "observed": [
+        "GW",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "clearances_blocks_interceptions",
+        "creativity",
+        "defensive_contribution",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "name",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "position",
+        "recoveries",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "tackles",
+        "team",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "xP",
+        "yellow_cards"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "field_roles_cover_schema_once",
+      "source_frame": "current field-role partition",
+      "expected": [
+        "GW",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "clearances_blocks_interceptions",
+        "creativity",
+        "defensive_contribution",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "name",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "position",
+        "recoveries",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "tackles",
+        "team",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "xP",
+        "yellow_cards"
+      ],
+      "observed": [
+        "GW",
+        "assists",
+        "bonus",
+        "bps",
+        "clean_sheets",
+        "clearances_blocks_interceptions",
+        "creativity",
+        "defensive_contribution",
+        "element",
+        "expected_assists",
+        "expected_goal_involvements",
+        "expected_goals",
+        "expected_goals_conceded",
+        "fixture",
+        "goals_conceded",
+        "goals_scored",
+        "ict_index",
+        "influence",
+        "kickoff_time",
+        "minutes",
+        "modified",
+        "name",
+        "opponent_team",
+        "own_goals",
+        "penalties_missed",
+        "penalties_saved",
+        "position",
+        "recoveries",
+        "red_cards",
+        "round",
+        "saves",
+        "selected",
+        "starts",
+        "tackles",
+        "team",
+        "team_a_score",
+        "team_h_score",
+        "threat",
+        "total_points",
+        "transfers_balance",
+        "transfers_in",
+        "transfers_out",
+        "value",
+        "was_home",
+        "xP",
+        "yellow_cards"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "application_version",
+      "source_frame": "app/version.json",
+      "expected": "v3",
+      "observed": "v3",
+      "status": "PASS"
+    },
+    {
+      "name": "active_season",
+      "source_frame": "app/config.json",
+      "expected": "2025_26",
+      "observed": "2025_26",
+      "status": "PASS"
+    },
+    {
+      "name": "active_first_gameweek",
+      "source_frame": "app/config.json",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "name": "active_last_gameweek",
+      "source_frame": "app/config.json",
+      "expected": 38,
+      "observed": 38,
+      "status": "PASS"
+    },
+    {
+      "name": "active_source_csv",
+      "source_frame": "app/config.json",
+      "expected": "data/raw/fpl_25_26_all gw_merged.csv",
+      "observed": "data/raw/fpl_25_26_all gw_merged.csv",
+      "status": "PASS"
+    },
+    {
+      "name": "supported_positions",
+      "source_frame": "executed tool vocabulary",
+      "expected": [
+        "MID",
+        "FWD"
+      ],
+      "observed": [
+        "MID",
+        "FWD"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "active_position_subset",
+      "source_frame": "executed tool vocabulary",
+      "expected": [
+        "MID",
+        "FWD"
+      ],
+      "observed": [
+        "MID",
+        "FWD"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "ranking_metrics",
+      "source_frame": "executed tool vocabulary",
+      "expected": [
+        "points_per_million",
+        "points",
+        "xg_per90",
+        "xa_per90",
+        "xgi_per90"
+      ],
+      "observed": [
+        "points_per_million",
+        "points",
+        "xg_per90",
+        "xa_per90",
+        "xgi_per90"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "active_ranking_metrics",
+      "source_frame": "executed tool vocabulary",
+      "expected": [
+        "points_per_million",
+        "points",
+        "xg_per90",
+        "xa_per90",
+        "xgi_per90"
+      ],
+      "observed": [
+        "points_per_million",
+        "points",
+        "xg_per90",
+        "xa_per90",
+        "xgi_per90"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "raw_position_vocabulary",
+      "source_frame": "current source-field definition",
+      "expected": [
+        "GK",
+        "DEF",
+        "MID",
+        "FWD"
+      ],
+      "observed": [
+        "GK",
+        "DEF",
+        "MID",
+        "FWD"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "parameters_describe_snapshot",
+      "source_frame": "Python method signature versus declared tool parameters",
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "name": "parameters_lookup_players",
+      "source_frame": "Python method signature versus declared tool parameters",
+      "expected": [
+        "query",
+        "limit"
+      ],
+      "observed": [
+        "query",
+        "limit"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "parameters_find_players",
+      "source_frame": "Python method signature versus declared tool parameters",
+      "expected": [
+        "position",
+        "max_price_millions",
+        "metric",
+        "window_gameweeks",
+        "minimum_minutes",
+        "limit",
+        "price_inclusive",
+        "start_gameweek",
+        "end_gameweek"
+      ],
+      "observed": [
+        "position",
+        "max_price_millions",
+        "metric",
+        "window_gameweeks",
+        "minimum_minutes",
+        "limit",
+        "price_inclusive",
+        "start_gameweek",
+        "end_gameweek"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "parameters_compare_players",
+      "source_frame": "Python method signature versus declared tool parameters",
+      "expected": [
+        "player_ids",
+        "window_gameweeks",
+        "start_gameweek",
+        "end_gameweek"
+      ],
+      "observed": [
+        "player_ids",
+        "window_gameweeks",
+        "start_gameweek",
+        "end_gameweek"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "controller_tool_allowlist",
+      "source_frame": "literal allowlist in the executed controller versus declared tool vocabulary",
+      "expected": [
+        "describe_snapshot",
+        "lookup_players",
+        "find_players",
+        "compare_players"
+      ],
+      "observed": [
+        "describe_snapshot",
+        "lookup_players",
+        "find_players",
+        "compare_players"
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "default_ranking_metric",
+      "source_frame": "current method defaults versus declared query defaults",
+      "expected": "points_per_million",
+      "observed": "points_per_million",
+      "status": "PASS"
+    },
+    {
+      "name": "price_cap_inclusive_default",
+      "source_frame": "current method defaults versus declared query defaults",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "default_shortlist_limit",
+      "source_frame": "current method defaults versus declared query defaults",
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS"
+    },
+    {
+      "name": "configured_default_window",
+      "source_frame": "app/config.json",
+      "expected": 5,
+      "observed": 5,
+      "status": "PASS"
+    },
+    {
+      "name": "configured_minutes_floor",
+      "source_frame": "app/config.json",
+      "expected": 180,
+      "observed": 180,
+      "status": "PASS"
+    },
+    {
+      "name": "runtime_loader_accepts_configured_source",
+      "source_frame": "fingerprinted raw CSV, executed loader schema/type/key/coverage validation",
+      "expected": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+      "observed": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+      "status": "PASS"
+    },
+    {
+      "name": "UTC_kickoff_timestamps",
+      "source_frame": "cleaned fixture rows returned by the fingerprinted raw loader; exact-copy removal already reported",
+      "expected": [],
+      "observed": [],
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_price_millions",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_price_gameweek",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_minutes",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_points",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_xg",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_xa",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_points_per_million",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_xg_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_xa_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "double_gameweek_and_early_price_xgi_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_price_millions",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_price_gameweek",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_minutes",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_points",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_xg",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_xa",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_points_per_million",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_xg_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_xa_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "zero_minutes_xgi_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_price_millions",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_price_gameweek",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_minutes",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_points",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_xg",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_xa",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_points_per_million",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_xg_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_xa_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "no_record_at_interval_end_xgi_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_price_millions",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_price_gameweek",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_minutes",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_points",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_xg",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_xa",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_points_per_million",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_xg_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_xa_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "missing_measurement_xgi_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_price_millions",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_price_gameweek",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_minutes",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_points",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_xg",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_xa",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_points_per_million",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_xg_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_xa_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "known_player_without_interval_rows_xgi_per90",
+      "source_frame": "named synthetic fixture frame evaluated with current dictionary aggregation definitions",
+      "expected": true,
+      "observed": true,
+      "status": "PASS"
+    },
+    {
+      "name": "executed_minutes_default",
+      "source_frame": "synthetic tool execution with omitted minutes argument",
+      "expected": 180,
+      "observed": 180,
+      "status": "PASS"
+    },
+    {
+      "name": "accepted_limit_1",
+      "source_frame": "declared inclusive shortlist limit boundaries",
+      "expected": 1,
+      "observed": 1,
+      "status": "PASS"
+    },
+    {
+      "name": "accepted_limit_10",
+      "source_frame": "declared inclusive shortlist limit boundaries",
+      "expected": 10,
+      "observed": 10,
+      "status": "PASS"
+    },
+    {
+      "name": "limit_below_declared_range",
+      "source_frame": "declared shortlist limit boundaries",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "limit_above_declared_range",
+      "source_frame": "declared shortlist limit boundaries",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "default_period",
+      "source_frame": "configured defaults versus executed resolver",
+      "expected": [
+        34,
+        38
+      ],
+      "observed": [
+        34,
+        38
+      ],
+      "status": "PASS"
+    },
+    {
+      "name": "mixed_period_forms",
+      "source_frame": "documented mutually exclusive interval forms",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "out_of_bounds_period",
+      "source_frame": "configured inclusive season bounds",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "missing_interval_end",
+      "source_frame": "complete explicit interval requirement",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported_research_position",
+      "source_frame": "raw GK label is valid but research support is MID/FWD only",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "unsupported_comparison_position",
+      "source_frame": "raw GK label is valid but research support is MID/FWD only",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    },
+    {
+      "name": "unknown_metric",
+      "source_frame": "declared ranking-metric vocabulary",
+      "expected": "ValueError",
+      "observed": "ValueError",
+      "status": "PASS"
+    }
+  ],
+  "metric_cases": [
+    {
+      "case": "double_gameweek_and_early_price",
+      "player_id": "1",
+      "period": [
+        1,
+        2
+      ],
+      "expected": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 270.0,
+        "points": 12.0,
+        "xg": 1.0,
+        "xa": 0.6,
+        "points_per_million": 2.1818181818181817,
+        "xg_per90": 0.3333333333333333,
+        "xa_per90": 0.2,
+        "xgi_per90": 0.5333333333333333
+      },
+      "observed": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 270.0,
+        "points": 12.0,
+        "xg": 1.0,
+        "xa": 0.6,
+        "points_per_million": 2.1818181818181817,
+        "xg_per90": 0.3333333333333333,
+        "xa_per90": 0.2,
+        "xgi_per90": 0.5333333333333333
+      },
+      "warnings": []
+    },
+    {
+      "case": "zero_minutes",
+      "player_id": "2",
+      "period": [
+        1,
+        2
+      ],
+      "expected": {
+        "price_millions": 4.0,
+        "price_gameweek": 1,
+        "minutes": 0.0,
+        "points": 0.0,
+        "xg": 0.0,
+        "xa": 0.0,
+        "points_per_million": 0.0,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "observed": {
+        "price_millions": 4.0,
+        "price_gameweek": 1,
+        "minutes": 0.0,
+        "points": 0.0,
+        "xg": 0.0,
+        "xa": 0.0,
+        "points_per_million": 0.0,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "warnings": [
+        "latest recorded price predates interval end"
+      ]
+    },
+    {
+      "case": "no_record_at_interval_end",
+      "player_id": "3",
+      "period": [
+        1,
+        2
+      ],
+      "expected": {
+        "price_millions": null,
+        "price_gameweek": null,
+        "minutes": null,
+        "points": null,
+        "xg": null,
+        "xa": null,
+        "points_per_million": null,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "observed": {
+        "price_millions": null,
+        "price_gameweek": null,
+        "minutes": null,
+        "points": null,
+        "xg": null,
+        "xa": null,
+        "points_per_million": null,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "warnings": [
+        "no record at/before interval end; future prices/statistics not substituted"
+      ]
+    },
+    {
+      "case": "missing_measurement",
+      "player_id": "1",
+      "period": [
+        1,
+        2
+      ],
+      "expected": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 270.0,
+        "points": 12.0,
+        "xg": null,
+        "xa": 0.6,
+        "points_per_million": 2.1818181818181817,
+        "xg_per90": null,
+        "xa_per90": 0.2,
+        "xgi_per90": null
+      },
+      "observed": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 270.0,
+        "points": 12.0,
+        "xg": null,
+        "xa": 0.6,
+        "points_per_million": 2.1818181818181817,
+        "xg_per90": null,
+        "xa_per90": 0.2,
+        "xgi_per90": null
+      },
+      "warnings": [
+        "missing or invalid expected_goals; aggregate unavailable"
+      ]
+    },
+    {
+      "case": "known_player_without_interval_rows",
+      "player_id": "1",
+      "period": [
+        3,
+        4
+      ],
+      "expected": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 0,
+        "points": 0,
+        "xg": 0,
+        "xa": 0,
+        "points_per_million": 0.0,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "observed": {
+        "price_millions": 5.5,
+        "price_gameweek": 2,
+        "minutes": 0,
+        "points": 0,
+        "xg": 0,
+        "xa": 0,
+        "points_per_million": 0.0,
+        "xg_per90": null,
+        "xa_per90": null,
+        "xgi_per90": null
+      },
+      "warnings": [
+        "no fixture rows in interval; absent gameweeks contribute zero totals",
+        "latest recorded price predates interval end"
+      ]
+    }
+  ],
+  "cleaned_fixture_rows_checked": 29747,
+  "synthetic_source_frame": [
+    {
+      "element": "1",
+      "GW": "1",
+      "fixture": "101",
+      "minutes": "90",
+      "total_points": "2",
+      "expected_goals": "0.2",
+      "expected_assists": "0.1",
+      "value": "50",
+      "name": "Alpha",
+      "position": "MID",
+      "team": "Club",
+      "kickoff_time": "2025-08-01T12:00:00Z"
+    },
+    {
+      "element": "1",
+      "GW": "2",
+      "fixture": "102",
+      "minutes": "90",
+      "total_points": "4",
+      "expected_goals": "0.3",
+      "expected_assists": "0.2",
+      "value": "55",
+      "name": "Alpha",
+      "position": "MID",
+      "team": "Club",
+      "kickoff_time": "2025-08-02T12:00:00Z"
+    },
+    {
+      "element": "1",
+      "GW": "2",
+      "fixture": "103",
+      "minutes": "90",
+      "total_points": "6",
+      "expected_goals": "0.5",
+      "expected_assists": "0.3",
+      "value": "55",
+      "name": "Alpha",
+      "position": "MID",
+      "team": "Club",
+      "kickoff_time": "2025-08-02T12:00:00Z"
+    },
+    {
+      "element": "1",
+      "GW": "6",
+      "fixture": "104",
+      "minutes": "90",
+      "total_points": "100",
+      "expected_goals": "9",
+      "expected_assists": "9",
+      "value": "120",
+      "name": "Alpha",
+      "position": "MID",
+      "team": "Club",
+      "kickoff_time": "2025-08-06T12:00:00Z"
+    },
+    {
+      "element": "2",
+      "GW": "1",
+      "fixture": "101",
+      "minutes": "0",
+      "total_points": "0",
+      "expected_goals": "0",
+      "expected_assists": "0",
+      "value": "40",
+      "name": "Beta",
+      "position": "FWD",
+      "team": "Club",
+      "kickoff_time": "2025-08-01T12:00:00Z"
+    },
+    {
+      "element": "3",
+      "GW": "6",
+      "fixture": "104",
+      "minutes": "90",
+      "total_points": "10",
+      "expected_goals": "1",
+      "expected_assists": "1",
+      "value": "60",
+      "name": "Gamma",
+      "position": "MID",
+      "team": "Club",
+      "kickoff_time": "2025-08-06T12:00:00Z"
+    },
+    {
+      "element": "4",
+      "GW": "1",
+      "fixture": "101",
+      "minutes": "90",
+      "total_points": "15",
+      "expected_goals": "0",
+      "expected_assists": "0",
+      "value": "45",
+      "name": "Keeper",
+      "position": "GK",
+      "team": "Club",
+      "kickoff_time": "2025-08-01T12:00:00Z"
+    }
+  ],
+  "status": "PASS",
+  "source_sha256_after": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+  "raw_unchanged": true
+}

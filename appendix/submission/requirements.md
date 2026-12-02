@@ -15,7 +15,7 @@ Everything submitted must be inside the repository.
 | Agent code | [`app/`](../../app) | Present; checks recorded by the submission audit |
 | Clear README with structure and locations | [`README.md`](../../README.md) | Updated with setup, evidence and assessed-document links |
 | Error analysis explaining errors, locations and method of analysis, Markdown or PDF | [`error_analysis.md`](../../ERROR_ANALYSIS.md) | Substantive draft from owner accounts and evidence; owner review pending |
-| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](../../REFLECTION.md) | Concise draft organised from the owner's interview answers; owner review pending |
+| One-page personal reflection, Markdown or PDF, following syllabus | [`reflection.md`](../../REFLECTION.md) | Revised by the owner; factual corrections and confirmed manual-check account incorporated |
 | All supporting material in the repo | [`analysis.md`](../../ANALYSIS.md), [`results/`](../../results), [`data/`](../../data/README.md), [`verification/`](../../verification/README.md) | Evidence and data are included; final owner work remains |
 | GitHub link plus matching ZIP | Root README export command | Draft export can be made now; regenerate after the final writing |
 
@@ -55,10 +55,11 @@ graded; only the final project is. Relevant activities include:
 - Keep a record of errors and how they were established.
 
 The earlier owner-verification record covers a historical V1 query. The owner
-now also reports manually filtering the CSV and matching a remembered Bruno
-Fernandes result. A [likely matching V3 trace and later recomputation](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
-are linked, with the different prompt wording and incomplete position scope
-disclosed. The exact manual filtering procedure is not preserved. This supports
+has also [confirmed](../../results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+the exact Bruno Fernandes run checked by manually filtering the CSV immediately
+after use and matching the answer. The [V3 trace and later recomputation](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+are linked, with the incomplete position scope disclosed. The detailed manual
+filtering procedure was not documented at the time. This supports
 a scoped owner attestation, not verification of every V3 answer.
 V3 also has same-author pandas cross-checks, code tests and exposed development
 replays. A fresh-session comparison and untouched final cases remain separate
@@ -78,8 +79,9 @@ any claims reused from it need their own appropriately scoped verification.
 
 The owner requested that the error analysis and reflection be their own work.
 The assistant asked questions, preserved the owner's answers, checked source
-records and organised the supplied material into drafts. The owner should review
-those drafts for factual accuracy and personal voice. No missing personal
+records and organised the supplied material into drafts. The owner has revised
+the reflection; the error analysis still needs owner review for factual accuracy
+and personal voice. No missing personal
 experience or completed evaluation is invented.
 An existing `Reflection AI_Project.docx` beside the repo could not be read
 because it was locked. No claim about its contents is made; incorporate relevant

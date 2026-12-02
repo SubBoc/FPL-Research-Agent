@@ -88,15 +88,15 @@ that calculation defect.
 ## Owner's answers on verification, supervision and future reliance
 
 The [verbatim account](../results/submission/owner_accounts/2026-11-23_verification_and_lessons.md)
-preserves the owner's latest answers.
+preserves the owner's answers recorded on 23 November 2026.
 
-The owner remembers asking for the top midfielder by points over the last ten
-gameweeks. Bruno Fernandes was returned, and the owner reports manually filtering
-the CSV and finding an exact match with the response. The precise original
-prompt could not be recalled. A [likely matching saved test](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
-has the corresponding winner and interval but asks for the top performer across
-all positions. Do not silently substitute that wording for the remembered
-midfielder question or claim that the owner's manual filter procedure is logged.
+The owner has since [confirmed](../../results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+that the [saved test](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+is the exact run checked manually. They ran the prompt in Touchline, immediately
+filtered the source CSV and found that the Bruno Fernandes result matched the
+response. They did not document the check at the time, so could not recall the
+exact prompt when preparing the reflection. The saved prompt asks for the top
+performer across all positions; the detailed manual filter procedure is not logged.
 
 The owner improved traceability by recording errors, introducing verification,
 keeping changed prototypes under distinct versions, and archiving retired work.

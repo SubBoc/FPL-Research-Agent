@@ -67,12 +67,14 @@ headline in the repository.
 
 ## Recent-period result and owner verification
 
-The owner reports manually filtering the CSV and matching a Bruno Fernandes
-answer to a remembered top-midfielder/last-ten question. The
+The owner confirms that the
 [located trace and verification record](results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
-have the corresponding winner and GW29–38 interval. The exact saved prompt
-asks for the top performer across all positions with unlimited budget; this is
-different wording from the owner's recollection.
+are the exact run they checked manually. They ran the question in Touchline,
+immediately filtered the source CSV and found that the Bruno Fernandes result
+matched the answer. The [dated confirmation](results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+explains that the check was not documented at the time, so the exact prompt
+was not recalled when preparing the reflection. The saved prompt asks for the
+top performer across all positions over GW29–38 with unlimited budget.
 
 For this interval, the separate raw-CSV reference calculation places Bruno
 Borges Fernandes first among eligible midfielders: **77 points, 900 minutes,
@@ -83,8 +85,8 @@ The report compares both traced MID and FWD shortlists with rankings of their
 complete eligible pools, including the recorded minimum of 180 minutes.
 
 This gives a current-version result with a reported owner manual check and a
-separate automated computation. The original manual filters were not recorded,
-and the link to the exact trace is probable rather than established. The app
+separate automated computation. The original manual filters were not recorded;
+the owner has confirmed the identity of the saved run. The app
 searched MID and FWD only, so the original all-position task has partial scope
 even though the restriction is disclosed and the checked numbers agree. The
 case is retrospective verification, not a new held-out test.

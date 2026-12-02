@@ -9,7 +9,7 @@ checks, automated calculations and model behaviour.
 | Check | Method and evidence | What it establishes |
 | --- | --- | --- |
 | Bruno Fernandes result | [Readable record](results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md), [separate CSV computation](results/search_agent/v3/verification/bruno_last_ten-20261123T135943Z-0da53a39/report.json) | Numerical agreement for the saved MID/FWD result; original all-position task has partial scope |
-| Owner manual check | [Owner's own account](appendix/results/submission/owner_accounts/2026-11-23_verification_and_lessons.md) | Owner reports filtering the CSV and matching a remembered Bruno result; exact original filters were not recorded |
+| Owner manual check | [Owner's confirmation](results/search_agent/v3/verification/owner_confirmation_2026-12-02.md) | Owner confirms immediately filtering the CSV to check the exact saved Bruno run and matching the answer; detailed original filters were not recorded |
 | Early, recent and full-season calculations | [Raw recomputation](results/search_agent/v3/verification/raw_recomputation.json), produced by [check_intervals.py](verification/v3/check_intervals.py) | A separate pandas calculation agrees with the app tools for the recorded cases |
 | Period and coverage repairs | [Development replays](results/search_agent/v3/test_runs/001_period_and_season_replays.md) | Previously exposed cases execute their requested intervals in V3; not a held-out evaluation |
 | Current data dictionary and codified rules | [Contract checker](verification/v3/check_taxonomy_contract.py), [alignment record](results/search_agent/v3/verification/taxonomy_alignment_2026-11-23.md) | Dictionary labels, tool interfaces and declared calculations agree with the unchanged V3 runtime for the checked data and synthetic cases |
@@ -25,8 +25,11 @@ saved values, not the model's internal reasoning.
 
 The saved prompt asked for all positions; the app searched MID and FWD and
 disclosed that restriction. Numerical agreement is therefore recorded separately
-from task completion. The owner's remembered midfielder prompt has different
-wording, so its identity with the located trace is probable rather than proven.
+from task completion. The owner has since
+[confirmed](results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+that this is the exact run checked manually, immediately after receiving the
+answer. The check was not documented at the time, which explains the earlier
+uncertainty about the prompt wording.
 
 ## Reproduce the checks
 
@@ -66,7 +69,7 @@ owner's manual-check attestation; they are not independent human authorship or
 validation against an external data supplier. Development replays and the
 retrospective Bruno check do not establish general accuracy.
 
-The personal documents need owner review. A fresh-session comparison and
+The error analysis still needs owner review. A fresh-session comparison and
 separately frozen final cases remain uncompleted in the
 [final-check worksheet](appendix/submission/final_checks.md). No claim of
 untouched final performance is made. Earlier historical-study limitations retain

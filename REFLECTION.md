@@ -12,13 +12,13 @@ This was my first agent project, and I did not expect to encounter many problems
 mistakes involving edge cases such as double gameweeks, restricted coverage and requested periods.
 Multiple fixtures in a gameweek are valid observations, while a complete CSV
 does not guarantee access to every row. I discovered `"decision_gameweek": 20`
-in the scenario configuration and changed it to '38' to make all gameweeks accessible.
+in the scenario configuration and asked Codex to update the app to make all gameweeks accessible.
 The CSV source stayed the same. I learned to inspect configuration and tool
 capabilities alongside the prompt.
 
 I now understand how a user question becomes a tool call. The model uses the
 prompt, policy instructions and available tool definitions to propose a structured
-request, including the position, metric (fpl points, xG, goals etc.) and gameweek range. Python validates
+request, including the position, metric (FPL points, points per £m, xGI/90 etc.) and gameweek range. Python validates
 that request, executes the calculation on the CSV, and returns evidence for the
 model's answer. A well-formed request can still contain the wrong arguments, so
 I need to check what was executed as well as the final response.

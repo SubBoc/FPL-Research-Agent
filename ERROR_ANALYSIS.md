@@ -96,12 +96,15 @@ has that calculation defect or that context loss caused its interval errors.
 
 ## A checked result and a remaining scope distinction
 
-The owner now reports manually filtering the CSV and finding an exact match
-for a remembered Bruno Fernandes answer. The closest
+The owner confirms that the
 [saved run](results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
-has the corresponding interval and winner, but its prompt asks for the top
-performer across all positions rather than specifically for a midfielder.
-The exact remembered prompt and original filtering procedure are not available.
+is the exact run they manually checked. Immediately after running the prompt
+in Touchline, they filtered the source CSV and found that the Bruno Fernandes
+result matched the answer. They did not document the check at the time, which
+explains why they could not recall the exact prompt when preparing the
+reflection. This [later confirmation](results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+establishes which run they checked; the original detailed filtering procedure
+was not recorded.
 
 Codex subsequently used a separate raw-CSV pandas calculation, without importing
 the app's tools, to compare the full eligible-pool ordering and every returned

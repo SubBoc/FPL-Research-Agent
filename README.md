@@ -31,7 +31,7 @@ These are the main project materials, in suggested reading order.
 | Personal reflection | [REFLECTION.md](REFLECTION.md) | The owner's experience and lessons |
 | Optional supporting history | [appendix/](appendix/README.md) | Earlier prototypes, preserved failures, study and working notes |
 
-The personal documents remain drafts for owner review. The verification guide
+The error analysis remains a draft for owner review. The verification guide
 identifies remaining evaluation activities; passing code checks is not a general
 accuracy guarantee.
 

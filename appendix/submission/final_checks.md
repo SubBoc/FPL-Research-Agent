@@ -1,10 +1,11 @@
 # Focused final checks for the owner
 
-Status: PARTIALLY EVIDENCED. The owner now reports a manual Bruno Fernandes
-CSV-filter check; the likely matching V3 trace and later separate recomputation
-are [recorded](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md).
-Exact remembered prompt wording and the original detailed filter procedure are
-not preserved. The remaining boxes below are not automatically marked complete.
+Status: PARTIALLY EVIDENCED. The owner has
+[confirmed](../../results/search_agent/v3/verification/owner_confirmation_2026-12-02.md)
+that the [saved V3 run](../../results/search_agent/v3/test_runs/002_bruno_last_ten_verification.md)
+is the one checked by manually filtering the CSV immediately after use. The
+prompt is preserved; the detailed manual filter procedure was not documented
+at the time. The remaining boxes below are not automatically marked complete.
 
 The course assesses what you checked, how, and against what. It does not require
 testing indefinitely. Complete a defensible current-result check, record a

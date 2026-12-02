@@ -17,6 +17,8 @@ Old failures retain their original outcomes. Current development replays do not
 retroactively turn them into successes. The
 [located Bruno result](v3/test_runs/002_bruno_last_ten_verification.md) distinguishes
 numerical agreement from the original request's incomplete position scope.
+The owner's [later confirmation](v3/verification/owner_confirmation_2026-12-02.md)
+identifies that saved run as the one manually checked immediately after use.
 
 Historical records preserve original text and producer paths; the
 [relocation index](../../appendix/FILE_INDEX.md) resolves old paths. New runtime
