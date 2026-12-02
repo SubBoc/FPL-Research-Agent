@@ -6,7 +6,7 @@ statistics from the CSV and save supporting evidence.
 
 ## Problem statement
 
-An FPL player researching past performance needs to turn fixture-level season
+A player of the Fantasy Premier League (FPL) game interested in researching past performance needs to turn fixture-level season
 data into answers about players over a chosen gameweek range and budget.
 Answering each question manually requires filtering records, aggregating
 fixtures and calculating comparable metrics, including multiple fixtures in
