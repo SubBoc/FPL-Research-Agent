@@ -186,8 +186,3 @@ push the final state, then export that same commit:
 
     git -c core.autocrlf=false archive --format=zip --output=../FPL-Recommender-Agent-submission.zip HEAD
     python verification/shared/check_submission_zip.py ../FPL-Recommender-Agent-submission.zip
-
-Submit the [GitHub repository link](https://github.com/SubBoc/FPL-Recommender-Agent)
-and the ZIP in Blackboard by the date in the
-[submission instructions](appendix/submission/requirements.md). Everything
-needed to inspect the project is in this repository.
