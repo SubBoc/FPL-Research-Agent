@@ -1,9 +1,6 @@
 # Error analysis
 
-**Draft for owner review.** This account combines the owner's reported experience
-with preserved configurations, code and traces. Repository inspection and new
-automated calculations were performed by Codex; they are distinguished from the
-owner's reported manual checks. Review this account before submission.
+In the below section, I describe the errors that came up during the project and use saved configurations, code and run logs to explain what happened. I have indicated which checks I did by hand and where I used Codex to inspect the repository or run additional calculations.
 
 ## Data coverage restricted by an inherited scenario
 
